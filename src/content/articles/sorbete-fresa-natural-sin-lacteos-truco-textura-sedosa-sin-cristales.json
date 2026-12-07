@@ -4,131 +4,128 @@
   "path": "/recetas-de-sorbetes-y-frutas-naturales/sorbete-fresa-natural-sin-lacteos-truco-textura-sedosa-sin-cristales/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "sorbete de fresa 100% natural proporción de azúcar y goma guar sin cristales",
   "title": "Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales",
-  "seoTitle": "Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales: receta de sorbete de fresa 100% natural (proporción de azúcar y goma guar sin cristales) adaptada a vasos Ninja y tazón Cuisinart.",
-  "quickAnswer": "Para aplicar con éxito Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta de sorbete de fresa 100% natural (proporción de azúcar y goma guar sin cristales) adaptada a vasos Ninja y tazón Cuisinart para lograr textura suave sin cristales.",
+  "seoTitle": "Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales | heladoencasa.com",
+  "metaDescription": "Proporción exacta de azúcar y goma guar para sorbete de fresa natural sin cristales de hielo en Ninja CREAMi o Cuisinart: tabla de gramos y pasos.",
+  "excerpt": "Domina la proporción exacta de azúcar, glucosa y goma guar en gramos para lograr un sorbete de fresa sedoso y libre de cristales tanto en Ninja CREAMi como en Cuisinart.",
+  "quickAnswer": "Para un sorbete de fresa sin cristales, combina un 24–26 % de azúcares (sacarosa más un 15 % de glucosa) con 0.7 g de goma guar por pinta de 473 ml (o 1.5 g para 1.4 L en Cuisinart). Mezcla la goma en seco con el azúcar, licúa en frío y reposa 1 hora a 4 °C antes de procesar.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Eye-level realistic home kitchen action photo scooping smooth homemade dessert: bright fruit sorbet bowl of Sorbete de Fresa 100% Natural garnished with fresh sliced fruit in sunlit kitchen, on a white quartz kitchen countertop beside stainless steel scoops and measuring cups, clean bright culinary studio daylight highlighting authentic ice cream textures. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales' (sorbete de fresa 100% natural proporción de azúcar y goma guar sin cristales) for heladoencasa.com, featuring equipment in warm sand beige with matte black hardware, on a light terrazzo surface in a contemporary living space, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta de sorbete de fresa 100% natural (proporción de azúcar y goma guar sin cristales) adaptada a vasos Ninja y tazón Cuisinart** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Incluso un sorbete de fresa con buen almíbar puede volverse áspero al segundo día en el congelador si el agua libre de la fruta migra y forma cristales grandes. Combinar una **proporción exacta de azúcares (24–26° Brix)** con una pizca medida de **goma guar** atrapa esa humedad y entrega una textura de heladería artesanal en **Cuisinart** y **Ninja CREAMi**. Consulta más técnicas en el [hub de recetas de sorbetes y frutas naturales](/recetas-de-sorbetes-y-frutas-naturales/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales (Ninja CREAMi vs Cuisinart)"
-    },
-    {
-      "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Equilibrio técnico entre Brix y goma guar por tamaño de tanda"
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Parámetro / Ingrediente",
+        "1 pinta Ninja (473 ml)",
+        "Tazón Cuisinart (1.4 L)",
+        "Función física en la base"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "360 g fresas maduras + 50 g azúcar + 15 ml limón + 40 ml agua",
-          "24 h a -18 °C + 2–3 min (Sorbet)",
-          "2 a 3 bolas por pinta"
+          "Fresas limpias trituradas",
+          "330 g",
+          "650 g",
+          "Aporte aromático y pulpa vegetal"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Sorbet)",
-          "4 a 5 bolas por vaso XL"
+          "Azúcar blanco (sacarosa)",
+          "75 g",
+          "160 g",
+          "Sólidos totales y dulzor base"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "800 g fresas trituradas + 150 g azúcar + 30 ml limón + 100 ml agua",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Azúcar invertido o glucosa líquida",
+          "15 g",
+          "35 g",
+          "Frena la recristalización en frío"
+        ],
+        [
+          "Goma guar en polvo",
+          "0.7 g (1/4 cdta rasa)",
+          "1.5 g (1/2 cdta rasa)",
+          "Espesante en frío que liga agua libre"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Dosificación precisa para sorbete de fresa sedoso sin cristales"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales"
+      "text": "Cómo hidratar la goma guar sin formar grumos gomosos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Mezclar la goma guar en seco con el azúcar",
+          "text": "Nunca viertas goma guar directamente sobre el puré de fresa porque encapsula al instante; mézclala en un cuenco seco con todo el azúcar blanco durante **30 segundos**."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Incorporar en licuadora a velocidad media-alta",
+          "text": "Vierte las fresas, el agua (**80 ml** en pinta o **180 ml** en Cuisinart) y la glucosa en el vaso de la batidora, y añade la mezcla seca en forma de lluvia mientras gira **40 segundos**."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Sorbet. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Reposar en frío para activar el hidrocoloide",
+          "text": "Refrigera la base a **4 °C** al menos **1 hora** antes de congelar o batir; la goma guar se hidrata por completo en frío sin necesidad de cocción."
+        },
+        {
+          "name": "Procesar según el sistema de tu máquina",
+          "text": "Bate **22 minutos** en **Cuisinart ICE-70** o **ICE-100**, o congela **24 horas** para procesar en **Ninja CREAMi NC301** o **NC501** en modo **Sorbet**."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Pasarse de 2 gramos de goma guar por litro convierte el sorbete en una masa elástica y pegajosa al paladar. Mide siempre con cuchara medidora rasa o báscula de precisión de 0.1 g.",
+      "title": "Dosificación estricta de hidrocoloides"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "h2",
+      "text": "Por qué combinar azúcar común con azúcar invertido mejora el resultado"
+    },
+    {
+      "type": "p",
+      "text": "Reemplazar alrededor del **15 al 20 %** de la sacarosa por glucosa o miel suave reduce el dulzor empalagoso y evita que el sorbete se endurezca en exceso tras varias noches en el freezer. Si quieres experimentar con combinaciones aromáticas sobre esta misma base sedosa, revisa el [sorbete de arándanos y limón con cítricos y hierbas](/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-combinacion-gourmet-con-hierbas-o-citricos/). También puedes aplicar esta técnica exacta en la receta de [sorbete de piña y hierbabuena con almíbar para Cuisinart](/recetas-de-sorbetes-y-frutas-naturales/sorbete-pina-hierbabuena-limon-con-almibar-en-cuisinart-y-compresor/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Comprueba la disponibilidad actual de Ninja CREAMi y Cuisinart en las tarjetas de Amazon de esta página, o consulta a nuestro Asesor IA para ajustar recetas a tu equipo."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Sorbete de Fresa 100% Natural: Proporción de Azúcar y Goma Guar Sin Cristales sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Por qué usar goma guar en lugar de maicena o gelatina?",
+      "a": "Porque la goma guar hidrata perfectamente en frío sin necesidad de hervir la mezcla a 85 °C. Eso te permite trabajar la fresa completamente cruda, conservando su color rojo vivo y su aroma fresco intacto frente a otros estabilizantes que requieren calor."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Puedo reemplazar la glucosa líquida por miel o jarabe de agave?",
+      "a": "Sí, puedes sustituir los 15 a 35 gramos de glucosa líquida por miel suave de flores o jarabe de agave en la misma cantidad; ambos aportan fructosa libre que frena la formación de cristales grandes de hielo."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Qué hago si me pasé con la goma guar y quedó viscoso?",
+      "a": "Si ya congelaste la base y quedó algo gomosa por exceso de goma guar, puedes agregar un chorrito de puré de fresa fresco sin estabilizante al momento de procesar en Ninja CREAMi para diluir ligeramente la viscosidad."
     }
   ],
   "related": [
-    "/recetas-de-sorbetes-y-frutas-naturales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-frutos-del-bosque-mix-combinacion-gourmet-con-hierbas-o-citricos/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-frutos-del-bosque-mix-preparacion-conservacion-y-raciones/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-mandarina-naranja-fresca-solo-fruta-en-ninja-creami/"
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-combinacion-gourmet-con-hierbas-o-citricos/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-melon-cantalupo-jengibre-con-almibar-en-cuisinart-y-compresor/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-melon-cantalupo-jengibre-combinacion-gourmet-con-hierbas-o-citricos/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-pina-hierbabuena-limon-con-almibar-en-cuisinart-y-compresor/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/sorbete-fresa-natural-sin-lacteos-truco-textura-sedosa-sin-cristales.webp"
 }

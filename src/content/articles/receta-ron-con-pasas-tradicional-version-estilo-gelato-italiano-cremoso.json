@@ -4,131 +4,123 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-ron-con-pasas-tradicional-version-estilo-gelato-italiano-cremoso/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado clásico de ron con pasas versión gelato italiano sin cristales",
   "title": "Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales",
-  "seoTitle": "Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales: receta casera paso a paso de helado clásico de ron con pasas (versión gelato italiano sin cristales) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado clásico de ron con pasas (versión gelato italiano sin cristales) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales | heladoencasa.com",
+  "metaDescription": "Gelato italiano de ron con pasas (Málaga) sin cristales: fórmula de crema inglesa a 82 °C, control de alcohol y ajuste en Ninja CREAMi o Cuisinart ICE-100.",
+  "excerpt": "Prepara gelato italiano Málaga de ron con pasas sin cristales: crema inglesa a 82 °C, control de alcohol y azúcares para lograr elasticidad perfecta en Ninja CREAMi o Cuisinart ICE-100.",
+  "quickAnswer": "Para un gelato italiano de ron con pasas sin cristales, cocina una crema inglesa con 260 ml de leche, 75 ml de crema, 20 g de leche en polvo, 3 yemas y 45 g de azúcar hasta 82 °C; añade 15 ml de ron añejo fuera del fuego, madura 6 horas a 4 °C y procesa en modo Gelato añadiendo las pasas maceradas al final.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Overhead flat-lay knolling view showcasing the ice cream maker, compatible pints and fresh ingredients (35mm lens): rich artisan scoop of Helado Clásico de Ron con Pasas served in a chilled bowl with garnish, beside a marble dessert station with insulated double-wall storage containers, cozy warm evening dessert bar lighting with natural contrast. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales' (receta helado clásico de ron con pasas versión gelato italiano sin cristales) for heladoencasa.com, featuring equipment in graphite gray with subtle amber indicator details, inside a bright contemporary apartment with minimalist decor, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado clásico de ron con pasas (versión gelato italiano sin cristales) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "En las heladerías italianas tradicionales, el equivalente del ron con pasas —conocido como **gelato Málaga**— no sabe a crema pesada con licor crudo: ofrece una textura sedosa de **crema inglesa**, notas cálidas de huevo cocido y pasas suaves en suspensión. Conseguir esa densidad sin cristales de hielo exige controlar con precisión el **PAC** (poder anticongelante) cuando conviven **yemas**, **azúcares** y **ron añejo**."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales (Ninja CREAMi vs Cuisinart)"
+      "text": "Formulación de crema inglesa Málaga y equilibrio anticongelante (PAC)"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Como el **ron** ya rebaja por sí solo el punto de congelación de la mezcla, en un **gelato italiano de ron con pasas** debes evitar añadir demasiada dextrosa o miel, o la crema nunca tomará cuerpo. Formula la base con **260 ml de leche entera**, **75 ml de crema espesa**, **20 g de leche descremada en polvo**, **45 g de azúcar blanca**, **10 g de glucosa o azúcar invertido** y **3 yemas de huevo**. Cocina al baño María o a fuego bajo hasta **82 °C**, retira del calor y añade **15 ml de ron añejo** (en una pinta de **16 oz**) mientras aún está tibia para evaporar una mínima fracción del alcohol más volátil y fundir el aroma en la grasa. Puedes comparar esta cocción de crema inglesa con nuestro [gelato italiano de coco tostado sin cristales](/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-version-estilo-gelato-italiano-cremoso/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Componente de fórmula",
+        "Helado americano de ron con pasas",
+        "Gelato italiano Málaga sin cristales"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "220 ml leche + 140 ml nata + 60 g azúcar + 2 cdas ron oscuro + 40 g pasas",
-          "24 h a -18 °C + 2–3 min (Ice Cream + Mix-In)",
-          "2 a 3 bolas por pinta"
+          "Base láctea y grasa",
+          "Crema fría sin cocción (40 % crema)",
+          "Crema inglesa a 82 °C (22 % crema + 3 yemas)"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Ice Cream + Mix-In)",
-          "4 a 5 bolas por vaso XL"
+          "Sólidos lácteos añadidos",
+          "No requiere",
+          "20 g leche descremada en polvo por pinta 16 oz"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "520 ml leche + 350 ml nata + 150 g azúcar + 50 ml ron + 100 g pasas",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Temperatura de servicio óptima",
+          "-16 °C a -18 °C",
+          "-12 °C a -14 °C para máxima elasticidad"
+        ],
+        [
+          "Ciclo recomendado",
+          "Ice Cream / paleta estándar",
+          "Gelato (Ninja CREAMi) / paleta Gelato (ICE-100)"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Comparativa de formulación entre helado estándar y gelato Málaga italiano sin cristales"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales"
+      "text": "Maceración de pasas y mantecado de bajo overrun"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Maceración y escurrido riguroso",
+          "text": "Hidrata **50 g de pasas sultanas** en **25 ml de ron oscuro** durante **8 horas**; escúrrelas muy bien y sécalas ligeramente con papel de cocina para no introducir licor libre que rompa la estructura del gelato."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Maduración en frío de 6 horas",
+          "text": "Cuela la crema inglesa cocida a **82 °C** sobre un recipiente frío, cubre a piel con film plástico y refrigera **6 horas** a **4 °C** para que las proteínas de la yema y la leche en polvo hidraten por completo."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Ice Cream + Mix-In. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Procesado en modo Gelato",
+          "text": "En **Ninja CREAMi NC301** o **Deluxe NC501**, congela **24 horas** a **-18 °C**, procesa con el botón **Gelato** y añade las pasas en **Mix-In**. En **Cuisinart ICE-100**, usa la paleta de gelato y detén cuando espese a punto de cinta."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Nunca agregues el ron directamente sobre las yemas crudas antes de cocinar la crema inglesa: el alcohol desnaturaliza la proteína del huevo en frío y genera grumos antes de llegar al fuego. Añádelo siempre cuando la crema ya alcanzó 82 °C y se apartó de la hornilla.",
+      "title": "Orden de adición del ron en crema inglesa"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "h2",
+      "text": "Temperatura de servicio y combinación con otros sabores italianos"
+    },
+    {
+      "type": "p",
+      "text": "Un error frecuente al probar el **gelato de ron con pasas** es servirlo directo a **-18 °C**, donde la grasa de la yema oculta parte del perfume del ron. Déjalo reposar **5 minutos** en copa fría (o sírvelo recién salido del modo **Gelato** de tu **Ninja CREAMi**) para alcanzar los **-13 °C** ideales. Si te gusta este perfil denso y sin cristales, explora el [gelato italiano de caramelo salado](/recetas-de-helados-cremosos-y-gelatos/receta-caramelo-salado-tostado-version-estilo-gelato-italiano-cremoso/) o descubre más variaciones en el [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Revisa la disponibilidad actual de las máquinas Ninja CREAMi con modo Gelato y la Cuisinart ICE-100 en las tarjetas de Amazon integradas, o pide al Asesor IA ayuda para calibrar tu receta."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado Clásico de Ron con Pasas: Versión Gelato Italiano Sin Cristales sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿En qué se diferencia el gelato Málaga de ron con pasas del helado tradicional?",
+      "a": "El gelato tradicional de ron con pasas (conocido como gelato Málaga) se elabora con crema inglesa con yemas y menor porcentaje de crema batida, logrando una textura más densa, elástica y menos aireada que el helado americano."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Puedo hacer esta versión de gelato italiano sin usar yemas de huevo?",
+      "a": "Sí, aunque sin yemas ni goma xantana el gelato pierde elasticidad y tarda más en suavizar. Si evitas el huevo, añade 1/4 cucharadita de goma guar o xantana y 25 g de leche en polvo."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿A qué temperatura se disfruta mejor el gelato de ron con pasas?",
+      "a": "Dejando el vaso recién salido de la Ninja CREAMi reposar 3 minutos o madurando la tanda de Cuisinart en un freezer ajustado, buscando servir entre -12 °C y -14 °C para liberar todo el aroma del ron añejo."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-fior-di-latte-puro-como-conservar-suave-en-congelador/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-matcha-te-verde-japones-paso-a-paso-ninja-creami-y-cuisinart/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-matcha-te-verde-japones-version-estilo-gelato-italiano-cremoso/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-mantequilla-mani-chocolate-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-caramelo-salado-tostado-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-caramelo-salado-tostado-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-version-estilo-gelato-italiano-cremoso/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-ron-con-pasas-tradicional-version-estilo-gelato-italiano-cremoso.webp"
 }

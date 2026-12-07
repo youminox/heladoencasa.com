@@ -4,131 +4,118 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-caramelo-salado-tostado-version-estilo-gelato-italiano-cremoso/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado de caramelo salado (salted caramel) versión gelato italiano sin cristales",
   "title": "Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales",
-  "seoTitle": "Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales: receta casera paso a paso de helado de caramelo salado (salted caramel) (versión gelato italiano sin cristales) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado de caramelo salado (salted caramel) (versión gelato italiano sin cristales) con pesos exactos para lograr textura suave sin cristales.",
-  "readingMinutes": 6,
+  "seoTitle": "Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales | heladoencasa.com",
+  "metaDescription": "Receta de gelato italiano de caramelo salado sin cristales. Fórmula baja en grasa con leche en polvo, dextrosa y ajustes para Ninja CREAMi y Cuisinart ICE-100.",
+  "excerpt": "Prepara un auténtico gelato italiano de caramelo salado sin cristales de hielo: proporción exacta de leche, dextrosa, cocción a 82 °C y modo Gelato en Ninja y Cuisinart.",
+  "quickAnswer": "Para lograr un gelato italiano de caramelo salado sin cristales, reduce la crema a **110 ml**, sube la leche entera a **280 ml** con **25 g de leche en polvo** y **30 g de dextrosa**, y cuece con **2 yemas** a **82 °C**. Madura **12 horas** y procesa en modo **Gelato** en **Ninja CREAMi** o con paleta de gelato en **Cuisinart ICE-100**.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Bright sunlit dining counter composition with chilled glass bowls and spoons: rich artisan scoop of Helado de Caramelo Salado (Salted Caramel) served in a chilled bowl with garnish, beside a marble dessert station with insulated double-wall storage containers, bright balanced sunlit apartment kitchen illumination with gentle highlights. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales' (receta helado de caramelo salado (salted caramel) versión gelato italiano sin cristales) for heladoencasa.com, featuring equipment in warm sand beige with matte black hardware, on a solid oak workbench in a tidy modern home space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado de caramelo salado (salted caramel) (versión gelato italiano sin cristales) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "A diferencia del helado americano rico en crema batida e incorporación de aire, el **gelato italiano de caramelo salado** exige menor porcentaje graso, mayor proporción de leche fluida y una temperatura de servicio algo más cálida para liberar el aroma tostado de inmediato en el paladar sin sensación cerosa ni cristales perceptibles."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales (Ninja CREAMi vs Cuisinart)"
+      "text": "Arquitectura láctea del gelato: menos grasa, más sólidos y cero hielo"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Para replicar la densidad elástica de una gelatería artesanal, reduce la crema espesa a **110 ml** y sube la leche entera a **280 ml**, reforzada con **25 g de leche en polvo descremada**. Esta proteína láctea atrapa el agua libre que de otro modo formaría agujas de hielo. Sustituye **30 g** del azúcar de caña por **dextrosa en polvo** (o glucosa líquida) para aportar dulzor moderado y frescura sin empalagar. Si te interesa aplicar esta misma técnica a otros sabores intensos, consulta la versión de [gelato italiano de café espresso y mascarpone](/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-version-estilo-gelato-italiano-cremoso/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Componente de la fórmula",
+        "Helado americano clásico",
+        "Gelato italiano sin cristales"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "75 g azúcar caramelizado + 200 ml leche + 160 ml nata + 1/2 cdta sal marina",
-          "24 h a -18 °C + 2–3 min (Gelato / Ice Cream)",
-          "2 a 3 bolas por pinta"
+          "Porcentaje de grasa láctea",
+          "14 % – 16 %",
+          "6 % – 8 %"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Gelato / Ice Cream)",
-          "4 a 5 bolas por vaso XL"
+          "Leche en polvo descremada",
+          "Opcional (0 – 10 g)",
+          "25 g (obligatoria para cuerpo)"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "180 g caramelo + 480 ml leche + 380 ml nata + 1 cdta sal marina",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Azúcar invertido / Dextrosa",
+          "0 – 15 g",
+          "30 g para textura sedosa"
+        ],
+        [
+          "Overrun (aire incorporado)",
+          "35 % – 50 %",
+          "15 % – 22 % (denso y elástico)"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Diferencias técnicas entre helado estándar y gelato italiano de caramelo salado (base 500 ml)"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales"
+      "text": "Cocción de la crema inglesa caramelizada y maduración de 12 horas"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Gelato / Ice Cream. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "p",
+      "text": "Tuesta **95 g de azúcar** en seco hasta lograr un ámbar oscuro con ligero humo aromático, detén la cocción con **110 ml de crema tibia** y mezcla con **280 ml de leche entera**, **25 g de leche en polvo**, **30 g de dextrosa** y **2 yemas de huevo**. Cocina la crema inglesa a fuego suave hasta alcanzar exactamente **82 °C** (sin hervir para no cuajar el huevo), cuela de inmediato y añade **2.5 g de flor de sal**. Enfría en baño de hielo y deja madurar en refrigerador entre **8 y 12 horas** antes de llevar a la máquina."
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "En **Ninja CREAMi NC301** o **NC501**, utiliza exclusivamente el programa **Gelato**, que aplica mayor presión de avance y menor velocidad final para reducir el aire.",
+        "En **Cuisinart ICE-100** (compresor), utiliza la **paleta específica de Gelato** incluida en la caja para limitar el *overrun* por debajo del **20 %**.",
+        "En **Cuisinart ICE-70**, selecciona el botón **Gelato** en la pantalla LCD para que el temporizador ajuste el giro lento de forma automática."
       ]
     },
     {
+      "type": "h2",
+      "text": "Temperatura de servicio y manejo en Ninja CREAMi o Cuisinart ICE-100"
+    },
+    {
+      "type": "p",
+      "text": "Un gelato recién mantecado en **Cuisinart ICE-100** sale listo para servir alrededor de **-10 °C** con brillo satinado. En **Ninja CREAMi**, tras el ciclo **Gelato** de **3 minutos**, notarás una masa compacta y maleable; si deseas sumarle inclusiones crocantes más adelante, puedes inspirarte en la guía de [Cookies & Cream con toppings y mix-ins](/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-con-toppings-y-salsas-mix-in/) o regresar al [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "El punto crítico de una crema inglesa con caramelo es **82 °C – 84 °C**. Superar los **85 °C** coagula las proteínas de la yema y deja textura granulosa imposible de corregir en el mantecado. Usa termómetro digital de sonda.",
+      "title": "Control térmico de la crema inglesa"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Revisa la disponibilidad y especificaciones de la Ninja CREAMi con programa Gelato o la Cuisinart ICE-100 con paleta dedicada en las tarjetas de Amazon integradas, o pregunta al Asesor IA cuál se adapta a tu cocina."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado de Caramelo Salado (Salted Caramel): Versión Gelato Italiano Sin Cristales sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Es imprescindible usar yemas de huevo en el gelato de caramelo salado?",
+      "a": "No es obligatorio; aporta **lecitina natural** que estabiliza la emulsión. Si prefieres evitar huevo, sustituye las **2 yemas** por **1.5 g de goma guar** disuelta en frío junto con la leche en polvo para mantener la elasticidad."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Qué diferencia logra la dextrosa frente al azúcar común en esta receta?",
+      "a": "La **dextrosa** tiene un poder anticongelante superior al azúcar de mesa y apenas aporta **70 %** de su dulzor. Esto permite bajar el punto de congelación del gelato sin volverlo empalagoso al paladar."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Por qué usar el programa Gelato en lugar de Ice Cream en Ninja CREAMi?",
+      "a": "El ciclo **Gelato** de la **NC301** y la **NC501** gira con un perfil de descenso calibrado para bases más densas y dulces, dejando menos microburbujas de aire y una textura más compacta y brillante que el modo **Ice Cream**."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-como-conservar-suave-en-congelador/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-paso-a-paso-ninja-creami-y-cuisinart/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-version-estilo-gelato-italiano-cremoso/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-menta-granizada-chips-version-estilo-gelato-italiano-cremoso/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-caramelo-salado-tostado-version-estilo-gelato-italiano-cremoso.webp"
 }

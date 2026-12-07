@@ -3,142 +3,115 @@
   "pillar": "textura-ciencia-del-helado-y-tecnicas",
   "path": "/textura-ciencia-del-helado-y-tecnicas/que-es-el-overrun-aire-incorporado-gelato-vs-helado-despues-de-volver-al-congelador/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "qué es el overrun: por qué el gelato lleva menos aire que el helado americano al volver a guardar el sobrante en freezer",
   "title": "Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer",
-  "seoTitle": "Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer: técnica gastronómica y física del frío aplicada a qué es el overrun: por qué el gelato lleva menos aire que el helado americano al volver a guardar el sobrante en freezer.",
-  "quickAnswer": "Para aplicar con éxito Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta técnica gastronómica y física del frío aplicada a qué es el overrun: por qué el gelato lleva menos aire que el helado americano al volver a guardar el sobrante en freezer para lograr textura suave sin cristales.",
+  "seoTitle": "Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer | heladoencasa.com",
+  "metaDescription": "Aprende qué le ocurre al overrun del gelato y el helado americano al volver al congelador a -18 °C y cómo evitar el colapso de textura en tus sobrantes.",
+  "excerpt": "Descubre por qué el gelato de bajo overrun se endurece más a -18 °C que el helado americano aireado y cómo conservar o recuperar los sobrantes sin cristales.",
+  "quickAnswer": "Al volver a un congelador a -18 °C, el gelato de bajo overrun (20%–30%) se endurece mucho más que el helado americano aireado (45%–60%) porque contiene menos burbujas aislantes. Para evitar cristales o colapso de volumen, alisa y sella la superficie sin dejar que se derrita antes de guardar.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Detailed close-up focusing on pint locking notches, snap-on lids and double-walled freezer bowl: culinary texture demonstration showing smooth ice cream consistency for Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano, on a sunlit light oak dining table with chilled ceramic dessert bowls and waffle cones, soft diffused overcast window light with realistic appliance reflections. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer' (qué es el overrun: por qué el gelato lleva menos aire que el helado americano al volver a guardar el sobrante en freezer) for heladoencasa.com, featuring equipment in olive sage green with anodized silver accents, in a clean modern garage or studio corner with slate flooring, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **técnica gastronómica y física del frío aplicada a qué es el overrun: por qué el gelato lleva menos aire que el helado americano al volver a guardar el sobrante en freezer** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "El helado que salía sedoso de la máquina a **-6 °C** puede convertirse en un bloque impenetrable al día siguiente en un congelador doméstico a **-18 °C**. La forma en que reacciona ese sobrante no depende solo del azúcar o la grasa: el nivel de **overrun** que incorporaste al principio define si podrás servirlo con cuchara o si necesitarás reprocesarlo."
     },
     {
       "type": "h2",
-      "text": "Análisis práctico y técnico: Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer"
+      "text": "Por qué el gelato se endurece más que el helado aireado a -18 °C"
     },
     {
       "type": "p",
-      "text": "Al trabajar con máquinas de helado domésticas, cada detalle dimensional, térmico o mecánico influye directamente en el resultado final y la durabilidad de las piezas. Esta **técnica gastronómica y física del frío aplicada a qué es el overrun: por qué el gelato lleva menos aire que el helado americano al volver a guardar el sobrante en freezer** te permite tomar decisiones exactas sobre temperatura de congelación (`-18 °C / 0 °F`), dimensiones reales, códigos de compatibilidad y mantenimiento."
-    },
-    {
-      "type": "callout",
-      "variant": "fabricante",
-      "title": "Verificación rápida antes de actuar",
-      "text": "Confirma siempre la referencia exacta en la etiqueta inferior de tu máquina (ej. NC301 vs NC501 Deluxe vs Breeze vs Swirl, o ICE-21 vs ICE-30BC vs ICE-100) antes de pedir vasos, tapas, cuchillas o tazones extra."
+      "text": "El aire es un aislante térmico y un separador físico entre cristales de hielo. Un helado americano con **50% o 60% de overrun** tiene suficientes microburbujas separando los cristales como para que la cuchara pueda atravesarlo incluso a **-18 °C**, siempre que la emulsión sea estable. En cambio, un gelato artesanal o un lote de **Ninja CREAMi** con **20% de overrun** posee mucha más agua y sólidos compactados por centímetro cúbico; al bajar de **-12 °C** (su temperatura real de vitrina) a **-18 °C** en casa, se endurece notablemente. Puedes consultar otras variables de conservación en nuestro [hub de textura y ciencia del helado](/textura-ciencia-del-helado-y-tecnicas/)."
     },
     {
       "type": "h2",
-      "text": "Comparativa de comportamiento entre Ninja CREAMi, Cuisinart y Compresores"
+      "text": "Colapso de burbujas y pérdida de volumen tras recongelar"
     },
     {
       "type": "table",
-      "caption": "Referencia técnica por sistema aplicada a Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer",
       "headers": [
-        "Tipo de Máquina",
-        "Modelos Clave en Amazon",
-        "Espacio Freezer y Tiempo",
-        "Repuestos y Compatibilidad"
+        "Overrun inicial",
+        "Estado tras 24 h en freezer (-18 °C)",
+        "Riesgo principal al almacenar",
+        "Solución recomendada"
       ],
       "rows": [
         [
-          "**Cuchilla Vertical 16 oz**",
-          "[Ninja CREAMi NC301](/resenas-maquinas-de-helado/ninja-creami-nc301-resena-precio-porciones-espacio-freezer/) · NC300 · NC299AMZ",
-          "Vaso 4.4\"×4.5\" · 24h + 2 min",
-          "Vasos 16 oz de 4 muescas + Cuchilla Creamerizer"
+          "Bajo (15%–25%, tipo gelato)",
+          "Muy duro y compacto",
+          "Difícil de bolear directo del freezer",
+          "Templar 10 min en nevera o re-procesar en CREAMi"
         ],
         [
-          "**Cuchilla Vertical 24 oz XL**",
-          "[Ninja Deluxe NC501](/resenas-maquinas-de-helado/ninja-creami-deluxe-nc501-resena-completa/) · NC500",
-          "Vaso XL 4.7\"×5.7\" · 24h + 3 min",
-          "Exclusivos vasos XL 24 oz (no mezclar con 16 oz)"
+          "Medio (35%–45%)",
+          "Firme pero cuchareable tras 5 min",
+          "Formación de escarcha en la superficie",
+          "Cubrir al ras con papel film o tapa hermética"
         ],
         [
-          "**Tazón Congelador**",
-          "[Cuisinart ICE-21](/resenas-maquinas-de-helado/cuisinart-ice-21p1-resena-precio-porciones-espacio/) (1.5 Qt) · ICE-30BC (2.0 Qt)",
-          "7.5\"×6.2\" o 8.3\"×7.0\" · 24h + 20–25 min",
-          "Tazones ICE-21RFB / ICE-30RFB + Botes Tovolo"
-        ],
-        [
-          "**Compresor Autónomo**",
-          "[Cuisinart ICE-100](/resenas-maquinas-de-helado/cuisinart-ice-100-compresor-resena-gelato-helado-sin-freezer/) · Whynter ICM-200LS",
-          "0 cm³ en freezer · 40–50 min",
-          "Cubeta desmontable + 2 paletas (gelato / helado)"
+          "Alto (55%+, muy aireado)",
+          "Ligero pero frágil ante cambios térmicos",
+          "Encogimiento (colapso de burbujas) si se derrite algo",
+          "Guardar en el fondo del freezer, nunca en la puerta"
         ]
-      ]
+      ],
+      "caption": "Comportamiento tras 24 horas a -18 °C según el overrun inicial de la tanda"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer"
+      "text": "Cómo recuperar la cremosidad sin arruinar la estructura"
     },
     {
-      "type": "steps",
+      "type": "p",
+      "text": "Si guardas un sobrante batido en una **Cuisinart ICE-21** o **ICE-30BC**, evita que se derrita parcialmente en la mesa antes de volver al congelador; cuando el helado se ablanda y vuelve a congelarse, las burbujas de aire escapan y el agua libre forma cristales gruesos. En equipos **Ninja CREAMi NC301** o **NC501**, la ventaja es total: puedes aplanar la superficie del sobrante en la tarrina, congelarlo de nuevo y volver a procesarlo en un minuto, recuperando la micro-cremosidad inicial. Si te interesa ver cómo varía esto según el tipo de mezcla o máquina, revisa nuestras guías de [overrun en sorbetes de fruta](/textura-ciencia-del-helado-y-tecnicas/que-es-el-overrun-aire-incorporado-gelato-vs-helado-en-sorbetes-de-fruta-pura/) y [overrun en máquinas Ninja CREAMi](/textura-ciencia-del-helado-y-tecnicas/que-es-el-overrun-aire-incorporado-gelato-vs-helado-en-ninja-creami-nc301-y-deluxe/), o aprende por qué conviene [reposar la base en nevera 4 horas antes de batir](/textura-ciencia-del-helado-y-tecnicas/reposo-maduracion-base-en-nevera-antes-de-batir-en-helados-cremosos-con-nata/)."
+    },
+    {
+      "type": "ol",
       "items": [
-        {
-          "name": "Revisa el código de serie y la temperatura del congelador",
-          "text": "Comprueba con termómetro que tu freezer esté entre -18 °C y -21 °C (0 °F a -5 °F) y anota el modelo exacto de tu máquina."
-        },
-        {
-          "name": "Aplica la técnica o ajuste específico",
-          "text": "Sigue las especificaciones de esta técnica gastronómica y física del frío aplicada a qué es el overrun: por qué el gelato lleva menos aire que el helado americano al volver a guardar el sobrante en freezer, respetando siempre las marcas MAX FILL y la superficie plana de apoyo."
-        },
-        {
-          "name": "Verifica el resultado y conserva adecuadamente",
-          "text": "Comprueba textura, ausencia de vibraciones anómalas y guarda el sobrante nivelado con tapa hermética anti-escarcha."
-        }
+        "**Usa envases planos y herméticos:** minimizan la cámara de aire superior donde se acumula escarcha por sublimación.",
+        "**Presiona film plástico directo sobre el helado:** bloquea el contacto con el oxígeno en tandas de Cuisinart.",
+        "**Alisa siempre el sobrante en vasos Ninja CREAMi:** nunca vuelvas a procesar una tarrina con cráter o pendiente inclinada.",
+        "**No recongeles helado totalmente derretido:** perderá su overrun y desarrollará textura arenosa irreversible."
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si vas a guardar media pinta en tu Ninja CREAMi, aplana la crema con una cuchara antes de devolverla al congelador; así la cuchilla bajará nivelada la próxima vez que la proceses.",
+      "title": "Cuidado del eje al recongelar en CREAMi"
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Descubre qué capacidad de vasos extra o heladeras Ninja y Cuisinart se ajustan a tu congelador en las tarjetas de Amazon integradas en esta página, o consulta con nuestro Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Qué Es el Overrun: Por Qué el Gelato Lleva Menos Aire que el Helado Americano al Volver a Guardar el Sobrante en Freezer sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Por qué mi gelato casero queda más duro en el freezer que el helado comercial?",
+      "a": "Porque el gelato tiene menos aire (20%–30%) separando las moléculas de agua y azúcar. A -18 °C, la temperatura estándar de un congelador doméstico, esa masa compacta se vuelve mucho más rígida que un helado con 50% de aire."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Por qué el helado se encoge y se separa de las paredes del envase al volver al congelador?",
+      "a": "Se conoce como encogimiento o colapso de overrun: ocurre cuando el helado se ablanda demasiado antes de volver al congelador o sufre fluctuaciones de temperatura que rompen las burbujas de aire internas."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Puedo volver a procesar sobrantes en la Ninja CREAMi al día siguiente?",
+      "a": "Sí. En lugar de servirlo duro, alisa la superficie, congélalo de nuevo y pásalo por el programa Ice Cream o Gelato (o Re-Spin si no se congeló del todo, aunque se recomienda congelado firme para proteger la cuchilla)."
     }
   ],
   "related": [
-    "/textura-ciencia-del-helado-y-tecnicas/",
-    "/textura-ciencia-del-helado-y-tecnicas/como-hacer-vetas-swirl-de-caramelo-o-mermelada-despues-de-volver-al-congelador/",
-    "/textura-ciencia-del-helado-y-tecnicas/congelacion-en-tanda-con-ninja-deluxe-mitad-superior-en-helados-cremosos-con-nata/",
-    "/textura-ciencia-del-helado-y-tecnicas/congelacion-en-tanda-con-ninja-deluxe-mitad-superior-en-sorbetes-de-fruta-pura/"
+    "/textura-ciencia-del-helado-y-tecnicas/cuando-incorporar-mix-ins-chocolate-y-nueces-en-heladeras-con-compresor/",
+    "/textura-ciencia-del-helado-y-tecnicas/que-es-el-overrun-aire-incorporado-gelato-vs-helado-en-sorbetes-de-fruta-pura/",
+    "/textura-ciencia-del-helado-y-tecnicas/que-es-el-overrun-aire-incorporado-gelato-vs-helado-en-ninja-creami-nc301-y-deluxe/",
+    "/textura-ciencia-del-helado-y-tecnicas/reposo-maduracion-base-en-nevera-antes-de-batir-en-helados-cremosos-con-nata/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-es-el-overrun-aire-incorporado-gelato-vs-helado-despues-de-volver-al-congelador.webp"
 }

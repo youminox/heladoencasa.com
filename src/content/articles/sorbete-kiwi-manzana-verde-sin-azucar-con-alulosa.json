@@ -4,131 +4,123 @@
   "path": "/recetas-de-sorbetes-y-frutas-naturales/sorbete-kiwi-manzana-verde-sin-azucar-con-alulosa/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "sorbete ácido de kiwi y manzana verde versión sin azúcar añadida (suave con alulosa)",
   "title": "Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa)",
-  "seoTitle": "Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa) | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa): medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa): receta de sorbete ácido de kiwi y manzana verde (versión sin azúcar añadida (suave con alulosa)) adaptada a vasos Ninja y tazón Cuisinart.",
-  "quickAnswer": "Para aplicar con éxito Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa), adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta de sorbete ácido de kiwi y manzana verde (versión sin azúcar añadida (suave con alulosa)) adaptada a vasos Ninja y tazón Cuisinart para lograr textura suave sin cristales.",
+  "seoTitle": "Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa) | heladoencasa.com",
+  "metaDescription": "Sorbete de kiwi y manzana verde sin azúcar añadida con alulosa: dosis exactas para Ninja CREAMi y Cuisinart que mantienen la textura suave sin cristales.",
+  "excerpt": "Formula un sorbete ácido de kiwi y manzana verde sin azúcar añadida usando alulosa para mantener textura suave en Ninja CREAMi y Cuisinart sin cristalización.",
+  "quickAnswer": "Para lograr un sorbete ácido de kiwi y manzana verde sin azúcar añadida y con textura suave, sustituye el almíbar clásico por 55 g de alulosa disuelta en 40 ml de agua por cada pinta de 16 oz (140 g en 160 ml para tazón Cuisinart de 1.4 L). La alulosa reduce el punto de congelación igual que la sacarosa, evitando bloques duros.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Overhead flat-lay knolling view showcasing the ice cream maker, compatible pints and fresh ingredients (35mm lens): bright fruit sorbet bowl of Sorbete Ácido de Kiwi y Manzana Verde garnished with fresh sliced fruit in sunlit kitchen, on a minimalist Scandinavian kitchen counter next to fresh berries, mango slices and mint, bright balanced sunlit apartment kitchen illumination with gentle highlights. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating 'Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa)' (sorbete ácido de kiwi y manzana verde versión sin azúcar añadida (suave con alulosa)) for heladoencasa.com, featuring equipment in warm sand beige with matte black hardware, on a matte dark-gray technical mat with measuring tools nearby, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa)** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta de sorbete ácido de kiwi y manzana verde (versión sin azúcar añadida (suave con alulosa)) adaptada a vasos Ninja y tazón Cuisinart** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Eliminar la sacarosa en un sorbete de **kiwi** y **manzana verde** suele terminar en un bloque impenetrable que dobla cucharas si se sustituye el azúcar por edulcorantes sin poder anticongelante como la estevia pura. La **alulosa** resuelve este problema técnico porque imita casi por completo la depresión del punto de congelación del azúcar común, manteniendo el sorbete manejable tanto al salir de la **Ninja CREAMi** como tras varias horas en el congelador."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa) (Ninja CREAMi vs Cuisinart)"
-    },
-    {
-      "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Balance de alulosa y fibra vegetal para un sorbete sin azúcar añadida"
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa)",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Componente",
+        "Ninja CREAMi (Pinta 16 oz / 473 ml)",
+        "Cuisinart ICE-21P1 / ICE-70P1 (1.4 L)"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "320 g kiwi sin piel + manzana + 60 g azúcar + 45 ml agua + lima",
-          "24 h a -18 °C + 2–3 min (Sorbet)",
-          "2 a 3 bolas por pinta"
+          "Kiwi verde maduro pelado",
+          "230 g",
+          "500 g"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Sorbet)",
-          "4 a 5 bolas por vaso XL"
+          "Manzana Granny Smith sin corazón",
+          "160 g",
+          "340 g"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "720 g kiwi/manzana + 155 g azúcar + 120 ml agua + 25 ml lima",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Alulosa granulada pura",
+          "55 g (aprox. 1/3 taza)",
+          "140 g (aprox. 3/4 taza)"
+        ],
+        [
+          "Agua fría o jugo de manzana sin azúcar",
+          "40 ml",
+          "160 ml"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Equivalencias de alulosa según sistema de preparación y volumen del recipiente"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa)"
+      "text": "Pasos clave para disolver la alulosa sin grumos y evitar el efecto hielo"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Premezcla líquida con alulosa",
+          "text": "Disuelve la alulosa en el agua o jugo de manzana tibio (sin superar los 50 °C) removiendo 60 segundos hasta que el líquido quede transparente, y deja enfriar antes de tocar la fruta fresca."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Combinación en frío con pulpa ácida",
+          "text": "Tritura el kiwi y la manzana Granny Smith junto con 10 ml de jugo de limón y el jarabe de alulosa frío; la acidez natural del kiwi realza el dulzor limpio de la alulosa (que endulza cerca de un 70% respecto al azúcar)."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Sorbet. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Procesado según máquina elegida",
+          "text": "En Ninja CREAMi NC301 o NC299AMZ congela 24 horas y usa el modo Lite Ice Cream o Sorbet; en Cuisinart ICE-70P1 selecciona Sorbet en la pantalla LCD para ajustar automáticamente la velocidad de giro."
+        },
+        {
+          "name": "Control del brillo superficial",
+          "text": "Si preparas en Cuisinart y guardas el sobrante, cubre la superficie a piel con papel film para frenar la sublimación de humedad superficial, ya que la alulosa retiene agua de forma distinta a la sacarosa."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Evita combinar alulosa con eritritol en proporciones altas para sorbetes ácidos: el eritritol recristaliza al bajar de -12 °C y deja una sensación arenosa y fría en el paladar que apaga el sabor del kiwi.",
+      "title": "Advertencia sobre mezclas de polioles"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "h2",
+      "text": "Comparativa de textura y enlaces a otras formulaciones sin cristales"
+    },
+    {
+      "type": "p",
+      "text": "Gracias a su bajo índice glucémico y a su comportamiento coligativo en frío, la alulosa permite que una pinta procesada en **Ninja CREAMi Breeze** o **Deluxe NC501** se sirva con cuchara apenas minutos después de volver al freezer. Si quieres profundizar en el control de cristales con estabilizantes naturales, consulta nuestra guía de [proporción de azúcar y goma guar en sorbete de limón](/recetas-de-sorbetes-y-frutas-naturales/sorbete-limon-cremoso-menta-truco-textura-sedosa-sin-cristales/), compara con el [sorbete de maracuyá solo fruta en Ninja CREAMi](/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-solo-fruta-en-ninja-creami/) o explora más opciones en el [hub de recetas de sorbetes y frutas naturales](/recetas-de-sorbetes-y-frutas-naturales/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Revisa las fichas técnicas y disponibilidad actual de los modelos Ninja CREAMi y Cuisinart en las tarjetas de Amazon integradas, o solicita al Asesor IA una conversión exacta para tu pinta o tazón."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Sorbete Ácido de Kiwi y Manzana Verde: Versión Sin Azúcar Añadida (Suave con Alulosa) sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿El sorbete con alulosa queda igual de dulce que la versión tradicional?",
+      "a": "La alulosa tiene alrededor del 70% del poder edulcorante de la sacarosa, pero la acidez del kiwi verde y la manzana Granny Smith potencia la percepción dulce. Con 55 g por pinta de 16 oz lograrás un equilibrio refrescante y nada empalagoso."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Puedo sustituir la alulosa por gotas de estevia pura?",
+      "a": "La estevia líquida o en polvo no aporta volumen ni baja el punto de congelación del agua libre de la fruta. Si la usas sola en tazón Cuisinart, el sorbete se congelará en placas duras imposibles de servir con cuchara."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Qué programa de Ninja CREAMi conviene más para esta receta con alulosa?",
+      "a": "En Ninja CREAMi es indistinto usar Sorbet o Lite Ice Cream porque la alulosa ya ablanda el bloque congelado; si notas la superficie muy firme tras congelar, el ciclo Lite Ice Cream aplica una velocidad de descenso adaptada a bases bajas en azúcar."
     }
   ],
   "related": [
-    "/recetas-de-sorbetes-y-frutas-naturales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-pina-hierbabuena-limon-truco-textura-sedosa-sin-cristales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-pina-hierbabuena-limon-combinacion-gourmet-con-hierbas-o-citricos/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-pina-hierbabuena-limon-preparacion-conservacion-y-raciones/"
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-limon-cremoso-menta-truco-textura-sedosa-sin-cristales/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-solo-fruta-en-ninja-creami/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-truco-textura-sedosa-sin-cristales/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-fresa-natural-sin-lacteos-solo-fruta-en-ninja-creami/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/sorbete-kiwi-manzana-verde-sin-azucar-con-alulosa.webp"
 }

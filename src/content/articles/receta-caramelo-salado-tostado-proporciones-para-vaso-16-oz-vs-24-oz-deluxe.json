@@ -3,132 +3,130 @@
   "pillar": "recetas-de-helados-cremosos-y-gelatos",
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-caramelo-salado-tostado-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado de caramelo salado (salted caramel) proporciones exactas para vaso 16 oz vs deluxe 24 oz",
   "title": "Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz",
-  "seoTitle": "Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz: receta casera paso a paso de helado de caramelo salado (salted caramel) (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado de caramelo salado (salted caramel) (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz | heladoencasa.com",
+  "metaDescription": "Proporciones exactas de helado de caramelo salado para vaso Ninja CREAMi de 16 oz vs Deluxe 24 oz (NC501). Tabla en gramos, rendimientos y uso Dual-Processing.",
+  "excerpt": "Convierte tu receta de helado de caramelo salado del vaso estándar de 16 oz al vaso XL de 24 oz de la Ninja CREAMi Deluxe NC501 sin desbordes ni errores de textura.",
+  "quickAnswer": "Para adaptar el helado de caramelo salado del vaso de **16 oz (473 ml)** al **Deluxe 24 oz (709 ml)**, multiplica cada ingrediente exactamente por **1.5**: pasa de **95 g** a **142 g de azúcar**, **170 ml** a **255 ml de crema** y **150 ml** a **225 ml de leche**, dejando **1.2 cm** bajo la línea **MAX FILL**.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Oblique dessert bar shot with crisp natural frost condensation on glassware: rich artisan scoop of Helado de Caramelo Salado (Salted Caramel) served in a chilled bowl with garnish, on a dark slate pastry mat beside a 0.1g digital precision scale and glass jar, cozy warm evening dessert bar lighting with natural contrast. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz' (receta helado de caramelo salado (salted caramel) proporciones exactas para vaso 16 oz vs deluxe 24 oz) for heladoencasa.com, featuring equipment in arctic white with warm stone-gray details, in a clean modern garage or studio corner with slate flooring, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado de caramelo salado (salted caramel) (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Escalar una receta de caramelo salado de una pinta estándar (**16 oz / 473 ml**) al vaso XL de la **Ninja CREAMi Deluxe NC501** (**24 oz / 709 ml**) multiplicando ingredientes a ojo suele provocar derrames sobre la tapa o bases demasiado blandas en el centro. La densidad del caramelo varía la expansión al congelar y exige una conversión matemática limpia."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz (Ninja CREAMi vs Cuisinart)"
+      "text": "Conversión exacta 1:1.5 para evitar desbordes en la línea MAX FILL"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "La diferencia real de volumen útil entre los vasos de **NC301 / NC300 / NC299AMZ** y los vasos **Deluxe NC501** es exactamente **50 % superior** (**473 ml** frente a **709 ml**). Sin embargo, como el caramelo salado contiene alta carga de sólidos disueltos, conviene dejar **1.2 cm** libres bajo la marca **MAX FILL** porque la expansión térmica en el congelador puede crear un domo central pronunciado. Si manejas varios sabores a la vez, compara estas medidas con las [proporciones de café espresso para 16 oz vs 24 oz](/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Ingrediente",
+        "Vaso Estándar 16 oz (473 ml)",
+        "Vaso Deluxe 24 oz (709 ml)",
+        "Peso % aprox."
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "75 g azúcar caramelizado + 200 ml leche + 160 ml nata + 1/2 cdta sal marina",
-          "24 h a -18 °C + 2–3 min (Gelato / Ice Cream)",
-          "2 a 3 bolas por pinta"
+          "Azúcar para caramelizar",
+          "95 g",
+          "142 g",
+          "22 %"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Gelato / Ice Cream)",
-          "4 a 5 bolas por vaso XL"
+          "Mantequilla con sal",
+          "25 g",
+          "38 g",
+          "6 %"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "180 g caramelo + 480 ml leche + 380 ml nata + 1 cdta sal marina",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Crema para batir (35 %)",
+          "170 ml",
+          "255 ml",
+          "38 %"
+        ],
+        [
+          "Leche entera fluida",
+          "150 ml",
+          "225 ml",
+          "33 %"
+        ],
+        [
+          "Sal marina + vainilla",
+          "2.5 g + 5 ml",
+          "3.8 g + 7.5 ml",
+          "1 %"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Tabla de conversión exacta de Salted Caramel para vasos Ninja CREAMi 16 oz vs Deluxe 24 oz"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz"
+      "text": "Cómo aprovechar el Dual-Processing de la NC501 en porciones familiares"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Gelato / Ice Cream. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "p",
+      "text": "Quienes compran la **Ninja CREAMi Deluxe NC501** no solo ganan **50 % más capacidad** por vaso, sino también la función **Dual-Processing (Top / Bottom)**. Esto permite preparar **709 ml** de helado de caramelo salado, triturar únicamente la mitad superior (**Top**) para servir dos o tres porciones nocturnas y dejar la mitad inferior intacta para el día siguiente. En modelos de **16 oz** como la **NC301** o la **NC300**, la cuchilla recorre siempre el vaso completo hasta el fondo."
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "Usa **báscula digital** en gramos en lugar de tazas medidoras, ya que **142 g de azúcar** tostado pierden humedad de forma variable al caramelizar.",
+        "Si congelas el vaso **Deluxe 24 oz** sin tapa durante los primeros **30 minutos** y luego tapas, reduces la condensación en la cara interna de la cubierta.",
+        "Cuando uses el modo **Bottom** en la **NC501**, verifica que la superficie media haya quedado plana antes de guardar el vaso."
       ]
     },
     {
+      "type": "h2",
+      "text": "Qué modelo Ninja CREAMi elegir según tu consumo semanal de helado"
+    },
+    {
+      "type": "p",
+      "text": "Si vives solo o en pareja y prefieres rotar sabores pequeños en el congelador, la **NC301**, la **NC300** (exclusiva de Amazon con motor de **800 W**) o la compacta **NC299AMZ** optimizan espacio con vasos de **16 oz**. Si preparas postres para tres o cuatro personas o quieres conservar reservas suaves por más tiempo, la **NC501** reduce a la mitad los ciclos de preparación. Puedes revisar también cómo conservar la cremosidad en [nuestra guía de Cookies & Cream en congelador](/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-como-conservar-suave-en-congelador/) o explorar el [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Los vasos de **16 oz** de la **NC301 / NC300** y los de **24 oz** de la **Deluxe NC501** NO son intercambiables entre sí ni comparten tapa exterior; verifica siempre el modelo exacto antes de pedir tarrinas de repuesto.",
+      "title": "Incompatibilidad física entre vasos de 16 oz y 24 oz"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Compara las configuraciones actuales, juegos de vasos extra y disponibilidad de la Ninja CREAMi NC301, NC300 y Deluxe NC501 en las tarjetas de Amazon de esta página, o consulta al Asesor IA para elegir capacidad."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado de Caramelo Salado (Salted Caramel): Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Puedo usar los vasos de 16 oz de la NC301 dentro de la Ninja CREAMi Deluxe NC501?",
+      "a": "No, cada vaso está diseñado para un diámetro y altura de eje distintos. Si intentas colocar un vaso de **16 oz** en la **NC501** o viceversa, la cubierta exterior no cerrará ni activará el seguro magnético."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Cuántas porciones salen de un vaso de 16 oz frente a uno de 24 oz?",
+      "a": "Con un vaso de **16 oz (473 ml)** obtienes **3 a 4 bolas** generosas (dos porciones estándar). El vaso **Deluxe de 24 oz (709 ml)** rinde **5 a 6 bolas**, ideal para compartir entre tres o cuatro personas."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Las proporciones de 16 oz aplican igual para la Ninja CREAMi NC300 y la NC299AMZ?",
+      "a": "Sí, la **NC300** y la **NC301** comparten exactamente los mismos vasos de **16 oz**, tapas y cuchilla; la diferencia está en que la **NC300** ofrece **5 programas** esenciales frente a los **7** de la **NC301**."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-paso-a-paso-ninja-creami-y-cuisinart/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-version-estilo-gelato-italiano-cremoso/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-como-conservar-suave-en-congelador/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-como-conservar-suave-en-congelador/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-menta-granizada-chips-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-caramelo-salado-tostado-proporciones-para-vaso-16-oz-vs-24-oz-deluxe.webp"
 }

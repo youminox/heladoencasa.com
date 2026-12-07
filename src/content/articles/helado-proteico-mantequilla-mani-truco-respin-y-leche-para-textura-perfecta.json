@@ -4,131 +4,122 @@
   "path": "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-mantequilla-mani-truco-respin-y-leche-para-textura-perfecta/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "helado proteico de mantequilla de maní truco re-spin y chorrito líquido para textura sedosa",
   "title": "Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa",
-  "seoTitle": "Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa: guía nutricional y receta práctica de helado proteico de mantequilla de maní (truco re-spin y chorrito líquido para textura sedosa).",
-  "quickAnswer": "Para aplicar con éxito Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta guía nutricional y receta práctica de helado proteico de mantequilla de maní (truco re-spin y chorrito líquido para textura sedosa) para lograr textura suave sin cristales.",
-  "readingMinutes": 6,
+  "seoTitle": "Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa | heladoencasa.com",
+  "metaDescription": "Truco Re-Spin y cantidad exacta de leche para lograr textura sedosa en el helado proteico de mantequilla de maní en Ninja CREAMi.",
+  "excerpt": "Domina el ciclo Re-Spin y la dosis exacta de chorrito líquido para transformar un helado proteico de maní polvoriento en textura sedosa con Ninja CREAMi.",
+  "quickAnswer": "Si el helado proteico de mantequilla de maní sale polvoriento tras el primer ciclo en Ninja CREAMi, despega los bordes con cuchara, añade 15 a 25 ml de leche fría en el centro y ejecuta un ciclo Re-Spin para obtener textura sedosa sin derretir la base.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Eye-level realistic home kitchen action photo scooping smooth homemade dessert: creamy healthy low-sugar homemade scoop of Helado Proteico de Mantequilla de Maní on a minimalist bright kitchen table, on a sunlit light oak dining table with chilled ceramic dessert bowls and waffle cones, crisp natural morning kitchen window daylight with soft shadows. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa' (helado proteico de mantequilla de maní truco re-spin y chorrito líquido para textura sedosa) for heladoencasa.com, featuring equipment in terracotta copper accent with matte slate body, on a clean stone countertop with neatly arranged accessories, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **guía nutricional y receta práctica de helado proteico de mantequilla de maní (truco re-spin y chorrito líquido para textura sedosa)** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Es habitual abrir la tapa de la **Ninja CREAMi NC301** o **NC299AMZ** tras el primer ciclo **Lite Ice Cream** y encontrar el helado proteico de mantequilla de maní convertido en migas secas o polvo congelado. Lejos de ser un fallo de la receta, es la respuesta normal de una mezcla baja en azúcar y alta en proteínas tras rasparse a **-18 °C**, y se corrige en menos de **90 segundos** con el ciclo **Re-Spin**."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa (Ninja CREAMi vs Cuisinart)"
+      "text": "Por qué el helado de maní sale polvoriento tras el primer raspado"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
-    },
-    {
-      "type": "table",
-      "caption": "Proporciones exactas para Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa",
-      "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
-      ],
-      "rows": [
-        [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "320 ml leche + 30 g proteína + 20 g harina maní desgrasada + 1/4 cdta goma guar",
-          "24 h a -18 °C + 2–3 min (Lite Ice Cream)",
-          "2 a 3 bolas por pinta"
-        ],
-        [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Lite Ice Cream)",
-          "4 a 5 bolas por vaso XL"
-        ],
-        [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "750 ml leche + 70 g proteína + 45 g polvo maní + 45 g alulosa + goma guar",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
-        ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      "text": "A temperaturas de congelación doméstica, las grasas del maní se solidifican por completo y la proteína en polvo forma una red rígida con poca agua libre. Al descender la cuchilla **Creamerizer**, pulveriza el bloque en escamas frías sin llegar a emulsionarlas por falta de fricción térmica. En ese instante, añadir un **chorrito líquido de 15 a 25 ml** eleva ligeramente la temperatura superficial y lubrica las partículas de proteína para que el **Re-Spin** las funda en una crema continua. Puedes ver cómo varía este punto en otras bases consultando el [hub de helados saludables proteicos keto y sin lactosa](/helados-saludables-proteicos-keto-y-sin-lactosa/) y la guía de [macros y calorías en cookies & cream](/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cookies-and-cream-macros-calorias-y-porciones-exactas/)."
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa"
+      "text": "Cantidad exacta de líquido según el aspecto tras el primer ciclo"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Aspecto al abrir la tapa",
+        "Líquido recomendado (16 oz)",
+        "Líquido recomendado (24 oz NC501)",
+        "Acción siguiente"
+      ],
+      "rows": [
+        [
+          "Polvo muy seco en todo el vaso",
+          "25 ml de leche o bebida vegetal",
+          "35–40 ml de leche fría",
+          "1 Re-Spin completo"
+        ],
+        [
+          "Migas grandes que empiezan a unirse",
+          "10–15 ml (1 cucharada)",
+          "20 ml",
+          "1 Re-Spin corto o Mix-In directo"
+        ],
+        [
+          "Cremoso en el centro, seco en bordes",
+          "0 ml (solo raspar bordes con cuchara)",
+          "0 ml (bajar bordes hacia el centro)",
+          "1 Re-Spin sin líquido extra"
+        ]
+      ],
+      "caption": "Diagnóstico visual tras el primer programa Lite Ice Cream en vaso de 16 oz (473 ml) o 24 oz (709 ml)"
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo de Re-Spin perfecto en cuatro movimientos"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Inspección y raspado perimetral",
+          "text": "Usa una cuchara fina para despegar la fina capa dura que suele quedar pegada a la pared del vaso translúcido de la **Ninja CREAMi Breeze NC201 / NC101** o **NC300**, llevándola hacia el centro."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Dosificación del chorrito líquido",
+          "text": "Vierte **15 ml** (una cucharada sopera) de leche descremada, leche evaporada ligera o bebida de almendras justo en el hueco central; evita usar agua pura porque diluye el sabor del maní. Si usas **Ninja Swirl NC701**, este punto es clave antes de pasar a la palanca de cono."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Lite Ice Cream. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Ejecución del ciclo Re-Spin",
+          "text": "Coloca de nuevo el vaso y pulsa **Re-Spin**. Este programa dura menos de **2 minutos** y aplica una velocidad optimizada para compactar y airear la mezcla sin derretirla."
+        },
+        {
+          "name": "Ajuste final antes de Mix-In",
+          "text": "Si tras el primer **Re-Spin** aún ves textura granulada (frecuente con proteína vegetal), repite un segundo **Re-Spin** sin añadir más líquido; la fricción mecánica terminará de alisar la grasa del maní. Para comparar cómo responde cada suplemento, revisa la [comparativa de proteína whey vs vegetal en yogur y fruta](/helados-saludables-proteicos-keto-y-sin-lactosa/helado-infantil-yogur-fresa-platano-variaciones-con-proteina-whey-vs-vegetal/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si añades más de **35 ml** de líquido de golpe en un vaso de **16 oz** antes del **Re-Spin**, la parte superior se convertirá en un batido líquido tipo milkshake mientras el fondo sigue duro. Dosifica siempre de **15 ml en 15 ml**.",
+      "title": "Riesgo de exceso líquido en el Re-Spin"
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Consulta la disponibilidad actual de los modelos Ninja CREAMi compatibles con Re-Spin en las tarjetas de Amazon integradas, o pide al Asesor IA recomendaciones según el tipo de textura que prefieras."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado Proteico de Mantequilla de Maní: Truco Re-Spin y Chorrito Líquido Para Textura Sedosa sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Qué líquido funciona mejor para el Re-Spin del helado de maní?",
+      "a": "Leche descremada, bebida de almendras o leche evaporada ligera ofrecen mejor sabor y cuerpo; evita el agua porque forma microcristales fríos en los bordes al volver a batir."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Es normal necesitar dos Re-Spin en algunos casos?",
+      "a": "Sí, sobre todo cuando el congelador trabaja por debajo de -20 °C o usas proteína vegetal espesa; sin embargo, no añadas líquido en el segundo Re-Spin para no licuar la base."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Para qué sirve el Re-Spin si tengo una Ninja Swirl NC701?",
+      "a": "En la Ninja CREAMi NC701 (Swirl), conseguir la viscosidad sedosa exacta tras el Re-Spin permite que el helado fluya de forma continua por la palanca lateral hacia el cono sin atascarse."
     }
   ],
   "related": [
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/",
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-leche-coco-vainilla-variaciones-con-proteina-whey-vs-vegetal/",
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-chocolate-avena-en-ninja-creami-sin-cristales/",
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-chocolate-avena-adaptacion-para-tazon-cuisinart-y-compresor/"
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-infantil-yogur-fresa-platano-variaciones-con-proteina-whey-vs-vegetal/",
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cookies-and-cream-macros-calorias-y-porciones-exactas/",
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cookies-and-cream-variaciones-con-proteina-whey-vs-vegetal/",
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-mango-coco-cremoso-macros-calorias-y-porciones-exactas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/helado-proteico-mantequilla-mani-truco-respin-y-leche-para-textura-perfecta.webp"
 }

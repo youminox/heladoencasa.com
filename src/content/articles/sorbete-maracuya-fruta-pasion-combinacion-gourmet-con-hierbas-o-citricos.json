@@ -4,131 +4,128 @@
   "path": "/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-combinacion-gourmet-con-hierbas-o-citricos/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "sorbete tropical de maracuyá toque gourmet con cítricos y hierbas frescas",
   "title": "Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas",
-  "seoTitle": "Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas: receta de sorbete tropical de maracuyá (toque gourmet con cítricos y hierbas frescas) adaptada a vasos Ninja y tazón Cuisinart.",
-  "quickAnswer": "Para aplicar con éxito Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta de sorbete tropical de maracuyá (toque gourmet con cítricos y hierbas frescas) adaptada a vasos Ninja y tazón Cuisinart para lograr textura suave sin cristales.",
+  "seoTitle": "Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas | heladoencasa.com",
+  "metaDescription": "Prepara un sorbete tropical de maracuyá gourmet con lima, jengibre o albahaca fresca en Ninja CREAMi o Cuisinart sin perder aroma ni cremosidad.",
+  "excerpt": "Domina las proporciones exactas de albahaca, hierbabuena, jengibre y ralladura de lima para elevar tu sorbete de maracuyá sin amargor ni cristales de hielo.",
+  "quickAnswer": "Para lograr un sorbete de maracuyá gourmet, mezcla 220 ml de pulpa colada con ralladura de lima macerada en azúcar o una infusión de albahaca a 65 °C. Mantén la base entre 24° y 26° Brix y procesa en programa Sorbet en Ninja CREAMi o durante 22 minutos en tazón Cuisinart para conservar todos los aceites aromáticos.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Bright sunlit dining counter composition with chilled glass bowls and spoons: bright fruit sorbet bowl of Sorbete Tropical de Maracuyá garnished with fresh sliced fruit in sunlit kitchen, on a warm walnut island beside colorful BPA-free pint containers with snap lids, soft diffused overcast window light with realistic appliance reflections. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas' (sorbete tropical de maracuyá toque gourmet con cítricos y hierbas frescas) for heladoencasa.com, featuring equipment in deep navy blue with satin metallic trim, in a well-organized domestic utility area with natural plants nearby, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta de sorbete tropical de maracuyá (toque gourmet con cítricos y hierbas frescas) adaptada a vasos Ninja y tazón Cuisinart** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "La pulpa de maracuyá posee una acidez punzante (**pH cercano a 2.9**) capaz de saturar el paladar si no se equilibra con matices aromáticos precisos. Al incorporar **hierbas frescas o ralladura cítrica**, transformas un sorbete plano en un postre de restaurante, tanto en una **Ninja CREAMi NC301** como en un tazón clásico de **Cuisinart ICE-21**. Descubre más bases frutales en nuestro [hub de recetas de sorbetes y frutas naturales](/recetas-de-sorbetes-y-frutas-naturales/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas (Ninja CREAMi vs Cuisinart)"
-    },
-    {
-      "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Combinaciones aromáticas que resisten el congelado a -18 °C"
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Ingrediente gourmet",
+        "Dosis exacta",
+        "Método de extracción",
+        "Perfil en boca"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "160 ml pulpa maracuyá + 180 ml agua + 80 g azúcar + pizca sal",
-          "24 h a -18 °C + 2–3 min (Sorbet)",
-          "2 a 3 bolas por pinta"
+          "Albahaca fresca (hojas)",
+          "6 a 8 g",
+          "Infusión en almíbar tibio 15 min",
+          "Dulce, herbal y anisado suave"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Sorbet)",
-          "4 a 5 bolas por vaso XL"
+          "Hierbabuena o menta",
+          "5 g sin tallo",
+          "Licuado en frío con el almíbar",
+          "Fresco y limpio al retrogusto"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "380 ml pulpa maracuyá + 420 ml agua + 200 g azúcar + 1/4 cdta goma guar",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Ralladura de lima Tahití",
+          "4 g (1 lima mediana)",
+          "Macerado 2 horas en azúcar",
+          "Cítrico brillante sin amargor"
+        ],
+        [
+          "Jengibre fresco rallado",
+          "8 a 10 g",
+          "Prensado en jugo antes de mezclar",
+          "Picante cálido que alarga la acidez"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Proporciones aromáticas por cada 500 ml de base de maracuyá"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas"
+      "text": "Cómo infusionar hierbas y cítricos sin oxidar el sabor"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Macerar los aceites esenciales en seco",
+          "text": "Frota la ralladura de lima o naranja directamente sobre **110 g de azúcar** durante 60 segundos antes de hidratar; los aceites cítricos quedan encapsulados y no se volatilizan en el congelador."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Controlar la temperatura de las hierbas",
+          "text": "Si usas albahaca o romero, infusiónalos en el almíbar a **65 °C** durante **12 minutos** y cuela de inmediato; hervir las hojas oscurece la clorofila y deja notas amargas."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Sorbet. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Filtrar la pulpa de maracuyá sin triturar semillas",
+          "text": "Pulsa la fruta fresca solo **3 segundos** en licuadora o presiona con espátula sobre colador fino para obtener **220 ml de jugo puro** libre de fragmentos duros de pepita."
+        },
+        {
+          "name": "Procesar según el equipo elegido",
+          "text": "En **Ninja CREAMi NC501** congela **24 horas** en vaso de **709 ml** y usa el programa **Sorbet**; en **Cuisinart ICE-100** de compresor enfría la mezcla a **4 °C** antes de batir **22 minutos**."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Evita añadir jugo de limón en exceso sobre el maracuyá: su acidez natural ya es elevada y sumar ácido cítrico líquido puede endurecer en exceso la estructura del sorbete. Usa únicamente la piel rallada para sumar aroma sin alterar el punto de congelación.",
+      "title": "Regla de acidez con cítricos"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "h2",
+      "text": "Ajuste de dulzor y textura según el perfil de la mezcla"
+    },
+    {
+      "type": "p",
+      "text": "Cuando combinas maracuyá con hierbas amargas o jengibre, conviene mantener los sólidos solubles entre **24° y 26° Brix** para que el sorbete resulte cremoso y no cristalice al tacto. Si buscas comparar tiempos de reposo en mezclas tropicales dobles, revisa nuestra guía de [sorbete combinado de mango y maracuyá](/recetas-de-sorbetes-y-frutas-naturales/sorbete-mango-maracuya-mix-preparacion-conservacion-y-raciones/). Para quienes prefieren omitir la sacarosa y mantener suavidad inmediata en **Ninja CREAMi NC300**, funciona muy bien aplicar la técnica del [sorbete sin azúcar añadida con alulosa](/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-sin-azucar-con-alulosa/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Consulta la disponibilidad actual de las máquinas Ninja CREAMi y Cuisinart en las tarjetas de Amazon de esta página, o pregúntale a nuestro Asesor IA qué modelo encaja mejor con tu congelador."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Sorbete Tropical de Maracuyá: Toque Gourmet con Cítricos y Hierbas Frescas sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Es mejor licuar las hierbas en frío o infusionarlas en almíbar tibio?",
+      "a": "La menta o hierbabuena licuada en frío conserva un verde vibrante y aroma mentolado limpio si se procesa justo antes de congelar. En cambio, la albahaca o el tomillo rinden mejor en infusión tibia a 65 °C durante 12 minutos para liberar sus aceites esenciales sin sabor vegetal crudo."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Puedo dejar algunas semillas de maracuyá para darle textura crujiente?",
+      "a": "Sí, puedes dejar entre 10 y 15 gramos de semillas limpias para añadirlas únicamente al final usando la función Mix-In de Ninja CREAMi NC301 o en los últimos 3 minutos de batido de una Cuisinart. Congelarlas desde el inicio dentro del bloque puede dañar las cuchillas o resultar molesto al morder."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Qué aporta la ralladura de cítricos frente al jugo exprimido?",
+      "a": "Una cucharadita de ralladura de lima o naranja aporta aceites esenciales aromáticos sin sumar agua libre ni ácido extra. Si agregas demasiado jugo cítrico adicional, elevarás la acidez total y desequilibrarás el dulzor natural necesario para mantener el sorbete manejable."
     }
   ],
   "related": [
-    "/recetas-de-sorbetes-y-frutas-naturales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-durazno-melocoton-maduro-preparacion-conservacion-y-raciones/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-frutos-del-bosque-mix-solo-fruta-en-ninja-creami/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-frutos-del-bosque-mix-con-almibar-en-cuisinart-y-compresor/"
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-mango-maracuya-mix-preparacion-conservacion-y-raciones/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-sin-azucar-con-alulosa/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-preparacion-conservacion-y-raciones/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-melon-cantalupo-jengibre-sin-azucar-con-alulosa/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/sorbete-maracuya-fruta-pasion-combinacion-gourmet-con-hierbas-o-citricos.webp"
 }

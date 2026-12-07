@@ -4,131 +4,112 @@
   "path": "/recetas-de-sorbetes-y-frutas-naturales/sorbete-cereza-negra-oscura-combinacion-gourmet-con-hierbas-o-citricos/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "sorbete intenso de cereza negra toque gourmet con cítricos y hierbas frescas",
   "title": "Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas",
-  "seoTitle": "Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas: receta de sorbete intenso de cereza negra (toque gourmet con cítricos y hierbas frescas) adaptada a vasos Ninja y tazón Cuisinart.",
-  "quickAnswer": "Para aplicar con éxito Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta de sorbete intenso de cereza negra (toque gourmet con cítricos y hierbas frescas) adaptada a vasos Ninja y tazón Cuisinart para lograr textura suave sin cristales.",
-  "readingMinutes": 6,
+  "seoTitle": "Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas | heladoencasa.com",
+  "metaDescription": "Combina cereza negra con romero, albahaca, lima o naranja sanguina en sorbete casero. Dosis exactas para Ninja CREAMi y Cuisinart sin perder cremosidad.",
+  "excerpt": "Aprende a combinar cereza negra oscura con romero, albahaca, lima o naranja sanguina usando proporciones exactas para pintas Ninja CREAMi de 16 oz y tazones Cuisinart.",
+  "quickAnswer": "Para lograr un sorbete intenso de cereza negra con perfil gourmet, mezcla **380 g** de pulpa deshuesada con la ralladura de **1/2 naranja sanguina** o **1 lima** y una infusión breve de **2 ramitas de romero** o **6 hojas de albahaca**. Infusiona en **80 ml** de agua tibia durante **8 minutos**, cuela y congela **24 horas** antes de procesar en modo **Sorbet**.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Overhead flat-lay knolling view showcasing the ice cream maker, compatible pints and fresh ingredients (35mm lens): bright fruit sorbet bowl of Sorbete Intenso de Cereza Negra garnished with fresh sliced fruit in sunlit kitchen, on a bright modern apartment counter beside a freezer thermometer and clean microfiber cloth, cozy warm evening dessert bar lighting with natural contrast. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Low-angle dramatic hero perspective with soft background bokeh on 35mm lens: realistic scene illustrating 'Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas' (sorbete intenso de cereza negra toque gourmet con cítricos y hierbas frescas) for heladoencasa.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a clean modern garage or studio corner with slate flooring, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta de sorbete intenso de cereza negra (toque gourmet con cítricos y hierbas frescas) adaptada a vasos Ninja y tazón Cuisinart** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Al preparar **sorbete intenso de cereza negra** en casa, el mayor obstáculo es que la fruta madura aporta un dulzor denso y notas casi avinagradas que pueden resultar planas tras la congelación a **-18 °C**. Si procesas únicamente pulpa triturada, el resultado pierde frescura en el paladar; en cambio, una infusión breve de hierbas aromáticas y ralladura cítrica transforma la pinta de **16 oz (473 ml)** o el tazón de **1.4 litros** en un postre equilibrado de heladería artesanal."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas (Ninja CREAMi vs Cuisinart)"
+      "text": "Equilibrio aromático entre cereza negra, cítricos y hierbas"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
-    },
-    {
-      "type": "table",
-      "caption": "Proporciones exactas para Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas",
-      "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
-      ],
-      "rows": [
-        [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "350 g cerezas deshuesadas + 50 g azúcar + 45 ml agua + limón",
-          "24 h a -18 °C + 2–3 min (Sorbet)",
-          "2 a 3 bolas por pinta"
-        ],
-        [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Sorbet)",
-          "4 a 5 bolas por vaso XL"
-        ],
-        [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "780 g cerezas + 140 g azúcar + 120 ml agua + 25 ml limón",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
-        ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      "text": "La cereza negra oscura (variedades como Bing o Lapins) contiene cerca de **82 % de agua** y un perfil tánico que responde de forma distinta según el elemento aromático elegido. Para evitar sabores medicinales al usar el programa **Sorbet** de la **Ninja CREAMi NC301** o **NC300**, conviene infusionar las hojas enteras en un almíbar ligero de **80 ml** durante **8 minutos** fuera del fuego y colarlas antes de mezclar con **380 g** de cereza deshuesada. Si prefieres explorar otras frutas con alta acidez natural, puedes revisar cómo ajustamos los tiempos en nuestra [guía de sorbete tropical de maracuyá](/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-preparacion-conservacion-y-raciones/) o navegar por el [hub de recetas de sorbetes y frutas naturales](/recetas-de-sorbetes-y-frutas-naturales/)."
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas"
+      "text": "Proporciones exactas para pinta de 16 oz y tazón de 1.4 L"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Combinación gourmet",
+        "Dosis en Ninja CREAMi (473 ml)",
+        "Dosis en Cuisinart (1.4 L)",
+        "Momento de adición"
+      ],
+      "rows": [
+        [
+          "Romero fresco + naranja sanguina",
+          "2 ramitas + ralladura de 1/2 naranja",
+          "4 ramitas + ralladura de 1 naranja",
+          "Infusión tibia y colado previo"
+        ],
+        [
+          "Albahaca dulce + lima persa",
+          "6 hojas + 15 ml jugo de lima",
+          "12 hojas + 30 ml jugo de lima",
+          "Licuado directo con la pulpa"
+        ],
+        [
+          "Tomillo limón + limón amarillo",
+          "3 ramitas + ralladura de 1/2 limón",
+          "6 ramitas + ralladura de 1 limón",
+          "Infusión de 8 min sin hervir"
+        ]
+      ],
+      "caption": "Dosis recomendadas de hierbas frescas y cítricos para sorbete de cereza negra"
+    },
+    {
+      "type": "h2",
+      "text": "Técnica de infusión y centrifugado sin amargor"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Macera la ralladura con el endulzante",
+          "text": "Frota la ralladura fina de limón o naranja sanguina con **45 g** de azúcar o **50 g** de alulosa antes de disolver en agua tibia; esto libera los aceites esenciales sin arrastrar humedad extra. Si buscas reducir carbohidratos por completo, aplica el método descrito en la [receta de sorbete de fresa sin azúcar con alulosa](/recetas-de-sorbetes-y-frutas-naturales/sorbete-fresa-natural-sin-lacteos-sin-azucar-con-alulosa/)."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Infusiona las hierbas en frío o en tibio",
+          "text": "Para romero o tomillo, calienta **80 ml** de agua a **75 °C** y retira las ramas tras **8 minutos**. Para albahaca o menta, licúa directamente las hojas blanqueadas **5 segundos** junto con las cerezas para conservar el color rubí intenso."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Sorbet. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Congela plano y procesa en ciclo Sorbet",
+          "text": "Vierte la mezcla en la pinta **NC301** hasta la línea **MAX FILL**, congela **24 horas** en posición horizontal y ejecuta un ciclo **Sorbet** más un **Re-spin** con **15 ml** de jugo de limón fresco si notas textura quebradiza."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Quieres saber qué modelo de **Ninja CREAMi** o **Cuisinart** se adapta mejor al espacio de tu congelador? Consulta al **Asesor IA** de heladoencasa.com o revisa la disponibilidad y formatos actuales en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Sorbete Intenso de Cereza Negra: Toque Gourmet con Cítricos y Hierbas Frescas sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿El jugo de cítricos impide que el sorbete de cereza negra endurezca bien?",
+      "a": "Sí, los aceites esenciales de la ralladura reducen ligeramente el punto de congelación superficial, pero el jugo de limón aporta acidez y agua libre. Limita el jugo cítrico a **15 ml** por pinta de **16 oz** para que la cuchilla de la **Ninja CREAMi** mantenga una textura firme y sin hielo suelto."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Qué hierba funciona mejor con cereza negra: romero o albahaca?",
+      "a": "La albahaca genovesa aporta notas dulces y frescas ideales para el verano, mientras que el romero combina mejor con cereza negra y cáscara de naranja sanguina. En ambos casos usa hojas frescas sin tallos leñosos y retíralas tras infusionar para evitar puntos oscuros al triturar."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Cómo adapto estas dosis a la pinta XL de la Ninja CREAMi Deluxe NC501?",
+      "a": "En una **Ninja CREAMi Deluxe NC501** de **24 oz (709 ml)** multiplica los ingredientes por **1.5**. Puedes aprovechar su función **Dual-Processing** para procesar solo la mitad superior si deseas probar primero la intensidad del toque cítrico antes de servir toda la tarrina."
     }
   ],
   "related": [
-    "/recetas-de-sorbetes-y-frutas-naturales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-naranja-sanguina-italiana-preparacion-conservacion-y-raciones/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-papaya-naranja-suave-solo-fruta-en-ninja-creami/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-papaya-naranja-suave-con-almibar-en-cuisinart-y-compresor/"
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-preparacion-conservacion-y-raciones/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-fresa-natural-sin-lacteos-sin-azucar-con-alulosa/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-fresa-natural-sin-lacteos-preparacion-conservacion-y-raciones/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-frambuesa-sin-semillas-sin-azucar-con-alulosa/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/sorbete-cereza-negra-oscura-combinacion-gourmet-con-hierbas-o-citricos.webp"
 }

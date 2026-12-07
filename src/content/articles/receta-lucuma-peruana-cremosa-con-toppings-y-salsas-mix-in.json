@@ -4,131 +4,115 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-lucuma-peruana-cremosa-con-toppings-y-salsas-mix-in/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado artesanal de lúcuma cremosa versión con toppings, swirl y mix-ins crujientes",
   "title": "Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes",
-  "seoTitle": "Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes: receta casera paso a paso de helado artesanal de lúcuma cremosa (versión con toppings, swirl y mix-ins crujientes) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado artesanal de lúcuma cremosa (versión con toppings, swirl y mix-ins crujientes) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes | heladoencasa.com",
+  "metaDescription": "Aprende a añadir toppings crujientes, stracciatella y swirl a tu helado de lúcuma en Ninja CREAMi NC301, Swirl NC701 y Cuisinart sin derretir la textura.",
+  "excerpt": "Descubre cómo integrar chocolate bitter, pecanas tostadas y salsas en swirl al helado de lúcuma peruana usando Ninja CREAMi Mix-In, Swirl NC701 y heladeras Cuisinart.",
+  "quickAnswer": "Para integrar toppings en helado de lúcuma sin arruinar su cremosidad, utiliza **35–45 g** de trozos de **4–6 mm** en el modo **Mix-In** de la **Ninja CREAMi**, añade la stracciatella en los últimos **2 minutos** de la **Cuisinart** o sirve frutos secos desde los compartimentos externos de la **Swirl NC701**.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Three-quarter editorial kitchen angle slightly from above (50mm lens): rich artisan scoop of Helado Artesanal de Lúcuma Cremosa served in a chilled bowl with garnish, on a sunlit light oak dining table with chilled ceramic dessert bowls and waffle cones, bright balanced sunlit apartment kitchen illumination with gentle highlights. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes' (receta helado artesanal de lúcuma cremosa versión con toppings, swirl y mix-ins crujientes) for heladoencasa.com, featuring equipment in terracotta copper accent with matte slate body, on a clean stone countertop with neatly arranged accessories, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado artesanal de lúcuma cremosa (versión con toppings, swirl y mix-ins crujientes) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "El sabor acaramelado y terroso de la lúcuma peruana pide a gritos un contrapunto crujiente o ácido al servir, pero añadir trozos duros o salsas calientes en el momento equivocado arruina la emulsión. Tanto si procesas en vasos individuales como si sirves en cono, dominar el punto exacto de integración transforma una base clásica del [catálogo de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/) en un postre de heladería."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes (Ninja CREAMi vs Cuisinart)"
+      "text": "Elección de inclusiones según el sistema de procesado"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "No todas las máquinas trituran o distribuyen los agregados de la misma manera. En la **Ninja CREAMi NC301** y **NC300** (vaso de **16 oz**), así como en la **Deluxe NC501** (**24 oz**), el programa **Mix-In** gira más lento para repartir trozos sin pulverizarlos, siempre que excaves un pozo central de **3.5 cm** de diámetro. Si trabajas con la **Ninja Swirl NC701** o la **Cuisinart ICE-48**, el sistema dispensa el topping desde sus **3 compartimentos** externos sobre el helado ya servido, evitando atascos en la boquilla."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Agregado o salsa",
+        "Tamaño / Estado ideal",
+        "Equipo recomendado y modo"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "120 g pulpa lúcuma + 180 ml leche evaporada/entera + 120 ml nata + 55 g azúcar",
-          "24 h a -18 °C + 2–3 min (Gelato / 22m)",
-          "2 a 3 bolas por pinta"
+          "Chocolate bitter 70 % picado",
+          "Láminas finas de 4–6 mm",
+          "Ninja CREAMi NC301 / NC501 (Mix-In)"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Gelato / 22m)",
-          "4 a 5 bolas por vaso XL"
+          "Pecanas tostadas caramelizadas",
+          "Trozos de 5–8 mm fríos",
+          "Cuisinart ICE-21 (últimos 2 min) o ICE-48"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "320 g pulpa lúcuma + 420 ml leche + 300 ml nata + 140 g azúcar",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Salsa de algarrobina o fudge",
+          "Fluida a 15–18 °C (sin calentar)",
+          "Swirl manual al envasar en capas"
+        ],
+        [
+          "Chispas o almendras fileteadas",
+          "Secas, menores a 4 mm",
+          "Ninja Swirl NC701 (dispensador lateral)"
         ]
-      ]
+      ],
+      "caption": "Guía de compatibilidad de toppings y salsas por equipo"
+    },
+    {
+      "type": "h2",
+      "text": "Técnica para lograr un swirl definido sin derretir la base"
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      "text": "Regla térmica para salsas antes del Mix-In",
+      "title": "Nunca viertas fudge tibio en el vaso"
+    },
+    {
+      "type": "p",
+      "text": "Cuando agregas una salsa de chocolate o caramelo por encima de **25 °C**, el calor local funde los cristales finos de la lúcuma y crea vetas aguadas que luego se congelan como hielo duro. Enfría siempre tu salsa de chocolate a temperatura ambiente o en nevera hasta que espese ligeramente, aplicándola en capas alternas como se hace en el [helado de chocolate belga con toppings y mix-ins](/recetas-de-helados-cremosos-y-gelatos/receta-chocolate-belga-intenso-con-toppings-y-salsas-mix-in/) o en preparaciones frutales como el [helado de fresa natural con salsas crujientes](/recetas-de-helados-cremosos-y-gelatos/receta-fresa-natural-cremosa-con-toppings-y-salsas-mix-in/)."
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Gelato / 22m. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Combinaciones equilibradas para resaltar la lúcuma"
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "**Stracciatella de cacao al 70 %:** Derrite **40 g** de chocolate con **5 g** de aceite de coco y viértelo en hilo fino mientras la **Cuisinart ICE-21** gira en el minuto **18**, creando lascas crocantes instantáneas.",
+        "**Pecanas saladas al horno:** Tuesta **35 g** de pecanas picadas con una pizca de sal marina a **160 °C** por **8 minutos**; la sal corta el dulzor natural de la lúcuma y evita que se ablanden rápido.",
+        "**Veteado de algarrobina y café:** Mezcla **30 ml** de algarrobina con **10 ml** de espresso frío para aportar notas tostadas sin añadir agua libre al vaso de **16 oz**.",
+        "**Galleta de vainilla triturada:** Añade **25 g** justo en el ciclo **Mix-In** de la **Ninja CREAMi**; si la agregas antes de congelar **24 horas**, absorberá humedad y perderá el crujiente."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Quieres comprobar qué modelos Ninja CREAMi con función Mix-In o dispensadores soft-serve se adaptan mejor a tu cocina? Consulta al Asesor IA o revisa las tarjetas de Amazon integradas en la página para ver disponibilidad actual."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado Artesanal de Lúcuma Cremosa: Versión Con Toppings, Swirl y Mix-Ins Crujientes sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Cuántos gramos de toppings soporta un vaso de 16 oz en el modo Mix-In?",
+      "a": "Lo ideal es no superar los **35 a 45 g** de ingredientes sólidos por vaso de **16 oz (473 ml)** en la Ninja CREAMi NC301. Exceder esa cantidad impide que las cuchillas distribuyan el relleno de forma pareja y puede saturar el fondo del vaso."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Puedo pasar pecanas picadas por el dispensador de la Ninja Swirl NC701?",
+      "a": "Para servir con la palanca lateral de la Ninja Swirl NC701, la base debe quedar libre de trozos duros que obstruyan el cabezal. Las chispas, grageas y almendras se colocan exclusivamente en los **3 compartimentos** superiores para caer al servir el cono."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Cómo evito que las pecanas se humedezcan si sobra helado en el congelador?",
+      "a": "La humedad del helado migra hacia los frutos secos si se guardan juntos durante varios días. Tostar las pecanas y cubrirlas con una fina capa de chocolate derretido actúa como barrera impermeable y prolonga su textura crocante."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-en-heladera-con-compresor-y-tazon-1-5-qt/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-con-toppings-y-salsas-mix-in/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-chocolate-belga-intenso-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-chocolate-belga-intenso-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-fresa-natural-cremosa-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-fresa-natural-cremosa-con-toppings-y-salsas-mix-in/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-lucuma-peruana-cremosa-con-toppings-y-salsas-mix-in.webp"
 }

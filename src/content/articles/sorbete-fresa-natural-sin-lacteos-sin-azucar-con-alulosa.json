@@ -4,131 +4,110 @@
   "path": "/recetas-de-sorbetes-y-frutas-naturales/sorbete-fresa-natural-sin-lacteos-sin-azucar-con-alulosa/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "sorbete de fresa 100% natural versión sin azúcar añadida (suave con alulosa)",
   "title": "Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa)",
-  "seoTitle": "Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa) | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa): medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa): receta de sorbete de fresa 100% natural (versión sin azúcar añadida (suave con alulosa)) adaptada a vasos Ninja y tazón Cuisinart.",
-  "quickAnswer": "Para aplicar con éxito Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa), adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta de sorbete de fresa 100% natural (versión sin azúcar añadida (suave con alulosa)) adaptada a vasos Ninja y tazón Cuisinart para lograr textura suave sin cristales.",
+  "seoTitle": "Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa) | heladoencasa.com",
+  "metaDescription": "Haz sorbete de fresa sin azúcar añadida suave con alulosa en Ninja CREAMi o Cuisinart: medidas exactas en gramos para evitar bloques duros de hielo.",
+  "excerpt": "Prepara sorbete de fresa sin azúcar añadida usando alulosa para evitar bloques duros: dosis exactas en gramos para Ninja CREAMi y tazón Cuisinart ICE-21 o ICE-100.",
+  "quickAnswer": "Usa 65 g de alulosa pura para una pinta Ninja CREAMi de 16 oz (o 190 g en Cuisinart de 1.4 L) junto con fresas frescas y limón. La alulosa replica la depresión del punto de congelación del azúcar, logrando un sorbete sin azúcar añadida suave y sin textura arenosa.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Overhead flat-lay knolling view showcasing the ice cream maker, compatible pints and fresh ingredients (35mm lens): bright fruit sorbet bowl of Sorbete de Fresa 100% Natural garnished with fresh sliced fruit in sunlit kitchen, next to an open apartment freezer drawer showing pint and bowl space clearance, cozy warm evening dessert bar lighting with natural contrast. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa)' (sorbete de fresa 100% natural versión sin azúcar añadida (suave con alulosa)) for heladoencasa.com, featuring equipment in graphite gray with subtle amber indicator details, inside a bright contemporary apartment with minimalist decor, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa)** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta de sorbete de fresa 100% natural (versión sin azúcar añadida (suave con alulosa)) adaptada a vasos Ninja y tazón Cuisinart** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Sustituir el azúcar por eritritol o stevia en un sorbete de fresa suele terminar en una **piedra impenetrable** que dobla cucharas y deja sensación arenosa al derretirse. La **alulosa** resuelve este problema porque posee una depresión del punto de congelación casi idéntica a la sacarosa, logrando una textura suave tanto en **Ninja CREAMi NC301** como en **Cuisinart ICE-100**. Descubre más opciones ligeras en el [hub de recetas de sorbetes y frutas naturales](/recetas-de-sorbetes-y-frutas-naturales/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa) (Ninja CREAMi vs Cuisinart)"
-    },
-    {
-      "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Por qué la alulosa supera a otros endulzantes en sorbetes caseros"
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa)",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Endulzante sin azúcar",
+        "Poder endulzante vs azúcar",
+        "Efecto anticongelante",
+        "Resultado en freezer (-18 °C)"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "360 g fresas maduras + 50 g azúcar + 15 ml limón + 40 ml agua",
-          "24 h a -18 °C + 2–3 min (Sorbet)",
-          "2 a 3 bolas por pinta"
+          "Alulosa cristalina",
+          "70 % (requiere ~130 g por cada 100 g de azúcar)",
+          "Alto (similar a sacarosa)",
+          "Suave y fácil de bolear sin cristales duros"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Sorbet)",
-          "4 a 5 bolas por vaso XL"
+          "Eritritol puro",
+          "70 %",
+          "Muy alto pero recristaliza en frío",
+          "Duro como roca y sensación granular fría"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "800 g fresas trituradas + 150 g azúcar + 30 ml limón + 100 ml agua",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Stevia / Monk Fruit puros",
+          "200–300x (dosis mínima)",
+          "Nulo (no aporta sólidos)",
+          "Bloque de hielo sólido sin cuerpo"
         ]
+      ],
+      "caption": "Comportamiento técnico de endulzantes sin azúcar en sorbete de fresa"
+    },
+    {
+      "type": "h2",
+      "text": "Receta equilibrada con alulosa para Ninja CREAMi y Cuisinart"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Para 1 pinta Ninja CREAMi (473 ml)**: licúa **350 g de fresas maduras**, **80 ml de agua**, **65 g de alulosa** y **10 ml de jugo de limón** hasta disolver bien los cristales antes de congelar **24 horas**.",
+        "**Para tazón Cuisinart (1.4 L / ICE-21)**: disuelve **190 g de alulosa** en **200 ml de agua tibia**, enfría a **4 °C**, mezcla con **600 g de fresas** y **25 ml de limón**, y bate **22 minutos**.",
+        "**Ajuste de dulzor sin alterar la textura**: como la alulosa endulza un **30 % menos** que el azúcar común, añade **2 o 3 gotas de stevia líquida** si buscas sabor más dulce sin añadir volumen sólido extra.",
+        "**Control de temperatura de servido**: la alulosa mantiene el sorbete algo más blando que el azúcar tradicional; en **Cuisinart** madura **3 horas** en freezer antes de servir bolas definidas."
       ]
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      "text": "No sustituyas la alulosa por eritritol en la misma proporción para tazones Cuisinart: el eritritol no es soluble a bajas temperaturas y precipita formando microcristales rasposos en la lengua.",
+      "title": "Cuidado con las mezclas comerciales de alulosa"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa)"
+      "text": "Cómo evitar cristales si guardas el sorbete varios días"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Sorbet. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "p",
+      "text": "Aunque la alulosa protege muy bien el punto de congelación, las fresas aportan abundante agua libre que conviene estabilizar si no vas a consumir toda la tanda el mismo día. Aprende a reforzar la estructura consultando nuestra guía de [proporción de azúcar y goma guar sin cristales](/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-truco-textura-sedosa-sin-cristales/). Si en cambio buscas una alternativa rápida sin endulzantes para tu vaso de **16 oz**, revisa el método de [sorbete de piña y hierbabuena en Ninja CREAMi](/recetas-de-sorbetes-y-frutas-naturales/sorbete-pina-hierbabuena-limon-solo-fruta-en-ninja-creami/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Consulta las tarjetas de Amazon de esta página para comparar disponibilidad de máquinas Ninja CREAMi y Cuisinart, o conversa con nuestro Asesor IA sobre la capacidad ideal para tu cocina."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Sorbete de Fresa 100% Natural: Versión Sin Azúcar Añadida (Suave con Alulosa) sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Por qué la alulosa deja el sorbete tan suave como el azúcar normal?",
+      "a": "Porque su peso molecular es idéntico al de la fructosa, lo que impide que las moléculas de agua se agrupen en cristales grandes al congelarse. A diferencia de la stevia pura, aporta masa sólida real y mantiene el sorbete manejable con cuchara."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Necesito cambiar el programa en la Ninja CREAMi si uso alulosa?",
+      "a": "Sí, el programa Sorbet de la Ninja CREAMi NC301 o NC501 funciona perfectamente con alulosa; de hecho, suele salir cremoso desde el primer ciclo sin necesidad de repetir un Re-Spin adicional."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Cualquier bolsa etiquetada como alulosa sirve para hacer sorbete?",
+      "a": "Revisa la etiqueta de ingredientes: muchas marcas económicas venden mezclas con un 80 % de eritritol y apenas alulosa o monk fruit. Para heladería casera necesitas alulosa 100 % pura sin alcoholes de azúcar añadidos."
     }
   ],
   "related": [
-    "/recetas-de-sorbetes-y-frutas-naturales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-frutos-del-bosque-mix-truco-textura-sedosa-sin-cristales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-frutos-del-bosque-mix-combinacion-gourmet-con-hierbas-o-citricos/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-frutos-del-bosque-mix-preparacion-conservacion-y-raciones/"
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-truco-textura-sedosa-sin-cristales/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-melon-cantalupo-jengibre-solo-fruta-en-ninja-creami/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-melon-cantalupo-jengibre-truco-textura-sedosa-sin-cristales/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-pina-hierbabuena-limon-solo-fruta-en-ninja-creami/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/sorbete-fresa-natural-sin-lacteos-sin-azucar-con-alulosa.webp"
 }

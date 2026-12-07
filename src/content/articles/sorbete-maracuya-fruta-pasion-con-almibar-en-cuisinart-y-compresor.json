@@ -4,131 +4,126 @@
   "path": "/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-con-almibar-en-cuisinart-y-compresor/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "sorbete tropical de maracuyá versión con almíbar para tazón cuisinart",
   "title": "Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart",
-  "seoTitle": "Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart: receta de sorbete tropical de maracuyá (versión con almíbar para tazón cuisinart) adaptada a vasos Ninja y tazón Cuisinart.",
-  "quickAnswer": "Para aplicar con éxito Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta de sorbete tropical de maracuyá (versión con almíbar para tazón cuisinart) adaptada a vasos Ninja y tazón Cuisinart para lograr textura suave sin cristales.",
+  "seoTitle": "Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart | heladoencasa.com",
+  "metaDescription": "Sorbete tropical de maracuyá con almíbar para tazón Cuisinart ICE-21, ICE-70 y compresor ICE-100: proporciones exactas, tiempos de enfriado y batido.",
+  "excerpt": "Receta calibrada de sorbete tropical de maracuyá con almíbar para Cuisinart ICE-21, ICE-70 e ICE-100: cantidades exactas, enfriado a 4 °C y control de semillas.",
+  "quickAnswer": "Para preparar sorbete de maracuyá en Cuisinart, hierve 300 ml de agua con 240 g de azúcar, enfría y mezcla con 350 ml de pulpa colada y 150 ml de agua fría. Refrigera a 4 °C y manteca 20–24 min en tazón congelable o 32–40 min en ICE-100.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Eye-level realistic home kitchen action photo scooping smooth homemade dessert: bright fruit sorbet bowl of Sorbete Tropical de Maracuyá garnished with fresh sliced fruit in sunlit kitchen, on a bright modern apartment counter beside a freezer thermometer and clean microfiber cloth, cozy warm evening dessert bar lighting with natural contrast. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart' (sorbete tropical de maracuyá versión con almíbar para tazón cuisinart) for heladoencasa.com, featuring equipment in sleek titanium silver with carbon-gray texture, inside a bright contemporary apartment with minimalist decor, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta de sorbete tropical de maracuyá (versión con almíbar para tazón cuisinart) adaptada a vasos Ninja y tazón Cuisinart** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "El maracuyá puro tiene tanta acidez natural que, al entrar en contacto con las paredes heladas de un tazón mantecador, tiende a separarse del agua si no va acompañado de un jarabe bien concentrado. Preparar un **sorbete tropical de maracuyá versión con almíbar para tazón cuisinart** requiere calibrar el jarabe base para que el batidor incorpore aire fino y evite que la acidez corte o cristalice la tanda durante los **20 a 35 minutos** de proceso continuo."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart (Ninja CREAMi vs Cuisinart)"
+      "text": "Calibración del almíbar tropical para tazones de 1.4 y 2 litros"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
-    },
-    {
-      "type": "table",
-      "caption": "Proporciones exactas para Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart",
-      "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
-      ],
-      "rows": [
-        [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "160 ml pulpa maracuyá + 180 ml agua + 80 g azúcar + pizca sal",
-          "24 h a -18 °C + 2–3 min (Sorbet)",
-          "2 a 3 bolas por pinta"
-        ],
-        [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Sorbet)",
-          "4 a 5 bolas por vaso XL"
-        ],
-        [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "380 ml pulpa maracuyá + 420 ml agua + 200 g azúcar + 1/4 cdta goma guar",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
-        ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
-    },
-    {
-      "type": "h2",
-      "text": "Preparación paso a paso: Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart"
+      "text": "Para un lote estándar compatible con **Cuisinart ICE-21** (**1.4 litros**) o **ICE-100** con compresor, hierve **300 ml de agua** con **240 g de azúcar** durante **3 minutos** hasta obtener un almíbar transparente. Retira del fuego y deja enfriar por completo antes de incorporar **350 ml de pulpa de maracuyá fresca colada** y **150 ml de agua fría** adicional. En modelos de mayor capacidad como la **Cuisinart ICE-30BC** o **ICE-70** (**2 litros**), multiplica la receta por **1,35** para aprovechar el volumen útil sin rebasar el borde al expandirse el aireado. Refrigera toda la mezcla a **4 °C** durante **3 horas** antes de verterla en la máquina."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Cocción y enfriado del almíbar base",
+          "text": "Hierve agua y azúcar solo lo justo para disolver los cristales; nunca mezcles la pulpa de maracuyá en caliente para no oxidar su aroma floral."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Precongelado o encendido del compresor",
+          "text": "Si usas ICE-21 o ICE-70, saca el tazón del freezer tras 24 horas y enciende el motor antes de verter el líquido frío."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Sorbet. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Control del punto de extracción",
+          "text": "Detén el batido cuando el sorbete suba de volumen y forme ondas firmes alrededor de la paleta, normalmente entre 20 y 25 minutos en tazón."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Rendimiento entre tazón congelable y compresor ICE-100"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "p",
+      "text": "En la **Cuisinart ICE-21**, el tazón de doble pared entrega una tanda rápida en **20 minutos**, pero pierde capacidad térmica tras el primer uso y exige volver al congelador otras **24 horas**. En cambio, la **Cuisinart ICE-100** mantiene una temperatura constante gracias a su compresor autónomo, permitiendo encadenar tandas seguidas de sorbete de maracuyá para reuniones o eventos sin ocupar espacio en el freezer. Si te interesa adaptar esta fórmula para personas que evitan el azúcar tradicional, revisa nuestra guía de [sorbete combinado mango y maracuyá sin azúcar con alulosa](/recetas-de-sorbetes-y-frutas-naturales/sorbete-mango-maracuya-mix-sin-azucar-con-alulosa/) o explora el [hub de recetas de sorbetes y frutas naturales](/recetas-de-sorbetes-y-frutas-naturales/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Modelo Cuisinart",
+        "Pulpa colada + Agua",
+        "Almíbar (Agua + Azúcar)",
+        "Tiempo de mantecado"
+      ],
+      "rows": [
+        [
+          "ICE-21 (1.4 L)",
+          "350 ml + 150 ml",
+          "300 ml + 240 g",
+          "20–24 minutos"
+        ],
+        [
+          "ICE-30BC / ICE-70 (2 L)",
+          "470 ml + 200 ml",
+          "400 ml + 325 g",
+          "24–28 minutos"
+        ],
+        [
+          "ICE-100 (Compresor)",
+          "350 ml + 150 ml",
+          "300 ml + 240 g",
+          "32–40 minutos"
+        ]
+      ],
+      "caption": "Proporciones y tiempos de mantecado para sorbete de maracuyá con almíbar en Cuisinart"
+    },
+    {
+      "type": "h2",
+      "text": "Semillas, conservación y errores habituales al mantecar"
+    },
+    {
+      "type": "p",
+      "text": "Un error común es verter la pulpa sin colar en la **Cuisinart ICE-70**, lo que provoca que las semillas se acumulen en el fondo o rayen el recubrimiento antiadherente del tazón. Si te gusta el contraste visual, reserva **2 cucharadas de semillas limpias** y agrégalas por la abertura superior solo en los últimos **2 minutos** de batido. Para almacenar sobras en óptimas condiciones, aplica las pautas de [conservación y raciones para sorbete de arándanos y limón](/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-preparacion-conservacion-y-raciones/)."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si la pulpa de maracuyá que compraste ya viene azucarada de fábrica, reduce a la mitad el azúcar del almíbar (120 g en lugar de 240 g) para evitar que el exceso de sólidos impida que el sorbete alcance firmeza en el tazón Cuisinart.",
+      "title": "Ojo con las pulpas comerciales endulzadas"
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Dudas sobre si te conviene más una Cuisinart de tazón de 2 litros o un compresor continuo? Consulta al Asesor IA de heladoencasa.com o revisa las tarjetas de Amazon integradas en esta página para consultar disponibilidad actual."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Sorbete Tropical de Maracuyá: Versión con Almíbar para Tazón Cuisinart sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Debo hervir la pulpa de maracuyá junto con el azúcar y el agua?",
+      "a": "No, nunca añadas la pulpa de maracuyá al almíbar hirviendo; el calor apaga los compuestos aromáticos frescos y vuelve el sabor plano y cocido. Espera a que el almíbar esté a temperatura ambiente o frío antes de mezclar."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Por qué mi sorbete de maracuyá no espesa después de 25 minutos en la Cuisinart ICE-21?",
+      "a": "Normalmente ocurre cuando el tazón de Cuisinart no pasó 24 horas a -18 °C o cuando la mezcla entró tibia. Asegúrate de refrigerar la base a 4 °C al menos 3 horas antes de iniciar el mantecado."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Es normal que en la Cuisinart ICE-100 tarde más en espesar que en un tazón precongelado?",
+      "a": "Sí, en los modelos con compresor como la ICE-100 el batido dura entre 32 y 40 minutos porque el recipiente parte de temperatura ambiente y enfría progresivamente mientras mezcla."
     }
   ],
   "related": [
-    "/recetas-de-sorbetes-y-frutas-naturales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-durazno-melocoton-maduro-sin-azucar-con-alulosa/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-durazno-melocoton-maduro-truco-textura-sedosa-sin-cristales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-durazno-melocoton-maduro-combinacion-gourmet-con-hierbas-o-citricos/"
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-mango-maracuya-mix-sin-azucar-con-alulosa/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-mango-maracuya-mix-preparacion-conservacion-y-raciones/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-sin-azucar-con-alulosa/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-preparacion-conservacion-y-raciones/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/sorbete-maracuya-fruta-pasion-con-almibar-en-cuisinart-y-compresor.webp"
 }

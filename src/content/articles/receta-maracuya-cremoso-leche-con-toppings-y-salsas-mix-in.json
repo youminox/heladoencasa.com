@@ -4,131 +4,114 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-maracuya-cremoso-leche-con-toppings-y-salsas-mix-in/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado cremoso de maracuyá (mousse helado) versión con toppings, swirl y mix-ins crujientes",
   "title": "Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes",
-  "seoTitle": "Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes: receta casera paso a paso de helado cremoso de maracuyá (mousse helado) (versión con toppings, swirl y mix-ins crujientes) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado cremoso de maracuyá (mousse helado) (versión con toppings, swirl y mix-ins crujientes) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes | heladoencasa.com",
+  "metaDescription": "Helado cremoso de maracuyá con toppings, swirl y mix-ins crujientes: cómo hacer salsa sin cristales, dosificación en Ninja CREAMi NC301, NC701 y Cuisinart.",
+  "excerpt": "Cómo combinar helado cremoso de maracuyá con swirl ácido-dulce sin cristales, chocolate blanco, coco tostado y galleta en Ninja CREAMi, Swirl NC701 y Cuisinart.",
+  "quickAnswer": "Para elevar el helado cremoso de maracuyá sin crear cristales, hierve 60 ml de pulpa colada con 55 g de azúcar durante 5 minutos para hacer un swirl espeso, enfríalo a 4 °C e intégralo manualmente al servir. En la fase Mix-In añade 25 g de mini chispas de chocolate blanco y 30 g de galleta de mantequilla por pinta.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Oblique dessert bar shot with crisp natural frost condensation on glassware: rich artisan scoop of Helado Cremoso de Maracuyá (Mousse Helado) served in a chilled bowl with garnish, on a white quartz kitchen countertop beside stainless steel scoops and measuring cups, cozy warm evening dessert bar lighting with natural contrast. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes' (receta helado cremoso de maracuyá (mousse helado) versión con toppings, swirl y mix-ins crujientes) for heladoencasa.com, featuring equipment in graphite gray with subtle amber indicator details, in a bright family home interior with clean architectural lines, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado cremoso de maracuyá (mousse helado) (versión con toppings, swirl y mix-ins crujientes) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "La acidez punzante del **helado cremoso de maracuyá** lo convierte en uno de los mejores lienzos para jugar con texturas crujientes y salsas contrastantes. Sin embargo, añadir ingredientes húmedos o chocolates sin control de temperatura genera trozos endurecidos como piedra o vetas acuosas dentro del vaso. Combinar **semillas de maracuyá caramelizadas**, **galleta de mantequilla (shortbread)**, **chocolate blanco** o **coco tostado** exige conocer exactamente cuándo y cómo integrarlos según tu máquina. Descubre más combinaciones en el [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes (Ninja CREAMi vs Cuisinart)"
+      "text": "Mejores toppings, swirls y mix-ins que equilibran la acidez del maracuyá"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Para redondear el perfil tropical del mousse helado de maracuyá, el contraste ideal combina **dulzor lácteo** (chocolate blanco o leche condensada cocida), **crocancia seca** (merengue horneado en trozos pequeños, coco en láminas tostado o galleta tipo María/shortbread) y **acidez visual** (un swirl concentrado de pulpa de maracuyá con azúcar). Si buscas inspiración adicional en bases neutras para dominar el uso de salsas y trozos, revisa nuestra guía de [gelato fior di latte con toppings, swirl y mix-ins crujientes](/recetas-de-helados-cremosos-y-gelatos/receta-fior-di-latte-puro-con-toppings-y-salsas-mix-in/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Topping / Swirl",
+        "Dosis por pinta (16 oz)",
+        "Efecto en textura y sabor"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "90 ml pulpa maracuyá + 160 ml leche condensada/entera + 140 ml nata + 25 g azúcar",
-          "24 h a -18 °C + 2–3 min (Ice Cream)",
-          "2 a 3 bolas por pinta"
+          "Swirl de maracuyá reducido (pulpa + azúcar 1:1)",
+          "30 g (2 cucharadas)",
+          "Vetas ácidas brillantes de color ámbar intenso"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Ice Cream)",
-          "4 a 5 bolas por vaso XL"
+          "Chispas de chocolate blanco o rubio",
+          "25 g",
+          "Dulzor cremoso que suaviza la acidez cítrica"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "220 ml maracuyá + 380 ml leche + 340 ml nata + 100 g azúcar",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Galleta de mantequilla troceada (8 mm)",
+          "30 g",
+          "Aporte crujiente tipo base de pie de maracuyá"
+        ],
+        [
+          "Láminas de coco tostado sin azúcar",
+          "15 g",
+          "Aroma tostado y ligereza al servir en copa o cono"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Guía de dosificación y momento de uso para mix-ins y swirls en helado de maracuyá (base 16 oz)"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Ice Cream. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Cómo integrar salsas y mix-ins en Ninja CREAMi, Swirl NC701 y Cuisinart"
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "**Ninja CREAMi NC301, NC300 y NC501 Deluxe:** Tras procesar la base de maracuyá en modo *Ice Cream* o *Gelato*, cava un pozo central hasta el fondo, añade el chocolate blanco y la galleta troceada, y ejecuta **Mix-In**. Reserva el **swirl de maracuyá frío (4 °C)** para incorporarlo manualmente en espiral al servir y conservar vetas definidas.",
+        "**Ninja Swirl by CREAMi NC701 (Soft Serve):** Para servir conos suaves con la palanca lateral sin atascar la boquilla, procesa una base lisa de maracuyá y utiliza los **3 compartimentos integrados de toppings** para espolvorear coco tostado, trocitos de galleta y perlas de chocolate al momento.",
+        "**Cuisinart ICE-21 e ICE-100:** Vierte las chispas de chocolate blanco en los últimos **60 segundos** de mantecado y alterna capas de helado con el swirl de maracuyá frío dentro del envase final usando una espátula."
       ]
     },
     {
+      "type": "h2",
+      "text": "Preparación del swirl ácido-dulce sin cristales de hielo"
+    },
+    {
+      "type": "p",
+      "text": "Nunca uses pulpa de maracuyá cruda directamente como salsa dentro del helado, ya que su alto porcentaje de agua se congelará en esquirlas duras. Hierve **60 ml de pulpa colada con 55 g de azúcar** durante **5 minutos** hasta obtener un almíbar espeso (**104 °C**), agrega si deseas **1 cucharadita de semillas lavadas** para dar estética artesanal y refrigera a **4 °C** antes de usar. Si disfrutas contrastes frutales y herbales, también puedes explorar el [gelato de té verde matcha con toppings, swirl y mix-ins crujientes](/recetas-de-helados-cremosos-y-gelatos/receta-matcha-te-verde-japones-con-toppings-y-salsas-mix-in/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Los merengues secos se disuelven rápido si pasan muchas horas dentro de un helado de fruta húmedo. Si usas merengue troceado para recrear un pie de maracuyá, agrégalo solo en el ciclo Mix-In para consumo inmediato o como topping superior al servir.",
+      "title": "Precaución con merengues y galletas higroscópicas"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Consulta la disponibilidad actual de Ninja CREAMi NC301, Deluxe NC501, Ninja Swirl NC701 y heladeras Cuisinart en las tarjetas de Amazon integradas, o pide ideas personalizadas al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado Cremoso de Maracuyá (Mousse Helado): Versión Con Toppings, Swirl y Mix-Ins Crujientes sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Puedo dejar las semillas del maracuyá en el swirl o en el mix-in?",
+      "a": "Sí, pero debes lavarlas primero con agua para retirar el mucílago y secarlas bien. Añade solo 1 cucharadita en el swirl cocido o espolvorea al final; si pones demasiadas, resultan molestas al masticar en frío."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Qué tipo de chocolate combina mejor sin quedar duro como piedra?",
+      "a": "Porque las chispas estándar de chocolate blanco suelen llevar más azúcar y manteca de cacao blanda, pero a -18 °C quedan muy duras en trozos grandes. Usa mini chispas o ralla el chocolate en virutas finas para que se fundan rápido en boca."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿La galleta de mantequilla se ablanda dentro del helado de maracuyá?",
+      "a": "En Ninja CREAMi puedes añadir galleta troceada en el modo Mix-In; se mantendrá firme al servir y durante las primeras horas, aunque tras 2 días en el congelador absorberá algo de humedad de la base de fruta."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-almendra-tostada-amaretto-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-almendra-tostada-amaretto-en-heladera-con-compresor-y-tazon-1-5-qt/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-almendra-tostada-amaretto-con-toppings-y-salsas-mix-in/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-fior-di-latte-puro-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-fior-di-latte-puro-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-matcha-te-verde-japones-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-matcha-te-verde-japones-con-toppings-y-salsas-mix-in/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-maracuya-cremoso-leche-con-toppings-y-salsas-mix-in.webp"
 }

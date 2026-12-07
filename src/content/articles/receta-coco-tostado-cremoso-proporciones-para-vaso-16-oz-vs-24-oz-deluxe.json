@@ -3,132 +3,130 @@
   "pillar": "recetas-de-helados-cremosos-y-gelatos",
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado cremoso de coco tostado proporciones exactas para vaso 16 oz vs deluxe 24 oz",
   "title": "Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz",
-  "seoTitle": "Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz: receta casera paso a paso de helado cremoso de coco tostado (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado cremoso de coco tostado (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz | heladoencasa.com",
+  "metaDescription": "Proporciones exactas de helado de coco tostado para vaso Ninja CREAMi 16 oz vs Deluxe 24 oz (NC501). Tabla de medidas en ml/g, Dual-Processing y trucos…",
+  "excerpt": "Proporciones exactas de helado cremoso de coco tostado para vasos Ninja CREAMi de 16 oz (NC301/NC300) frente a vasos Deluxe de 24 oz (NC501), con tiempos de Re-Spin y Dual-Processing.",
+  "quickAnswer": "Para adaptar el helado de coco tostado del vaso de **16 oz (NC301/NC300)** al **Deluxe 24 oz (NC501)**, multiplica por **1.5**: usa **360 ml de leche de coco**, **225 ml de leche fluida**, **105 g de azúcar**, **22 g de miel** y **68 g de coco tostado** colado, licuando antes de congelar para evitar separación de capas.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Detailed close-up focusing on pint locking notches, snap-on lids and double-walled freezer bowl: rich artisan scoop of Helado Cremoso de Coco Tostado served in a chilled bowl with garnish, on a warm walnut island beside colorful BPA-free pint containers with snap lids, bright balanced sunlit apartment kitchen illumination with gentle highlights. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz' (receta helado cremoso de coco tostado proporciones exactas para vaso 16 oz vs deluxe 24 oz) for heladoencasa.com, featuring equipment in sleek titanium silver with carbon-gray texture, in a well-organized domestic utility area with natural plants nearby, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado cremoso de coco tostado (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Al escalar la receta de helado de coco tostado desde el vaso estándar de **16 oz (473 ml)** al vaso XL de la **Ninja CREAMi Deluxe NC501 (24 oz / 709 ml)**, el error habitual es dejar demasiado coco sin colar o pasarse de la marca **MAX FILL** al sumar leche de coco en lata. Cada milímetro extra por encima del límite puede bloquear la tapa durante el centrifugado."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz (Ninja CREAMi vs Cuisinart)"
+      "text": "Medidas exactas para 16 oz (NC301 / NC300) vs 24 oz Deluxe (NC501)"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "La fórmula de coco tostado requiere considerar que una lata estándar de leche de coco suele traer **400 ml**. Para el vaso de **16 oz** de la **NC301**, **NC300**, **NC299AMZ** o **Breeze NC201**, basta con **240 ml de leche de coco**, mientras que el vaso **Deluxe de 24 oz** de la **NC501** aprovecha casi la lata entera (**360 ml**), reduciendo desperdicios en la cocina. Puedes comparar estas escalas con las [proporciones de lúcuma cremosa para 16 oz vs 24 oz](/recetas-de-helados-cremosos-y-gelatos/receta-lucuma-peruana-cremosa-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Ingrediente (base colada)",
+        "Vaso 16 oz (NC301 / NC300 / NC299AMZ)",
+        "Vaso Deluxe 24 oz (NC501)",
+        "Notas de llenado"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "240 ml leche coco entera + 120 ml leche + 55 g azúcar + 25 g coco rallado tostado",
-          "24 h a -18 °C + 2–3 min (Ice Cream + Mix-In)",
-          "2 a 3 bolas por pinta"
+          "Coco rallado para infusionar",
+          "45 g (colar tras 30 min)",
+          "68 g (colar tras 30 min)",
+          "Exprimir bien el aceite tostado"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Ice Cream + Mix-In)",
-          "4 a 5 bolas por vaso XL"
+          "Leche de coco entera en lata",
+          "240 ml",
+          "360 ml (casi 1 lata)",
+          "Agitar antes de abrir"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "600 ml leche coco + 300 ml nata + 140 g azúcar + 60 g coco tostado",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Leche entera o vegetal fluida",
+          "150 ml",
+          "225 ml",
+          "Completar sin pasar MAX FILL"
+        ],
+        [
+          "Azúcar + miel neutra",
+          "70 g + 15 g",
+          "105 g + 22 g",
+          "Disolver en tibio"
+        ],
+        [
+          "Extracto de vainilla + sal",
+          "5 ml + 1 pizca",
+          "7.5 ml + 1/4 cdta",
+          "Realza el tostado del coco"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Conversión exacta de ingredientes para helado de coco tostado en Ninja CREAMi 16 oz vs Deluxe 24 oz"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz"
+      "text": "Cómo gestionar el procesamiento parcial Top / Bottom en la Deluxe NC501"
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Ice Cream + Mix-In. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "p",
+      "text": "Cuando preparas **709 ml** de helado de coco tostado en la **NC501**, no estás obligado a procesar todo el bote si solo quieres dos porciones después de cenar. Selecciona el botón **Top** para que las cuchillas bajen únicamente hasta la mitad del vaso, dejando el bloque inferior congelado e intacto para otra ocasión. Si en cambio usas una **NC301** o **NC300** de **16 oz**, procesas la pinta completa en **2 minutos** y guardas cualquier sobrante bien nivelado. Revisa también cómo mantener esa suavidad en nuestra guía de [conservación de café espresso en congelador](/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-como-conservar-suave-en-congelador/)."
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "Congela el vaso de **16 oz** o **24 oz** totalmente plano en la bandeja del freezer; la base de coco es densa y forma picos si se inclina.",
+        "Reserva **20 g** (en **16 oz**) o **30 g** (en **24 oz**) de coco tostado seco para añadirlos después con el programa **Mix-In**.",
+        "Si tras el primer giro en **Ice Cream** la textura luce firme, agrega **15 ml** (para **16 oz**) o **22 ml** (para **24 oz**) de leche de coco y pulsa **Re-Spin**."
       ]
     },
     {
+      "type": "h2",
+      "text": "Qué formato de Ninja CREAMi conviene según el tamaño de tu congelador"
+    },
+    {
+      "type": "p",
+      "text": "Los vasos de **16 oz** ocupan menos altura y ancho, lo que facilita almacenar **3 o 4 sabores** simultáneos en congeladores pequeños, especialmente con la **NC299AMZ** o la **NC300**. El vaso **Deluxe de 24 oz** requiere un estante algo más alto, pero compensa entregando hasta **6 bolas** por ciclo. Explora más opciones de escalado en la guía de [menta granizada para 16 oz vs 24 oz](/recetas-de-helados-cremosos-y-gelatos/receta-menta-granizada-chips-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/) o vuelve al [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "La leche de coco tiende a separarse en dos capas durante las primeras **3 horas** de congelación: crema arriba y agua abajo. Licuar la base fría **15 segundos** justo antes de llenar el vaso evita una base helada en el fondo.",
+      "title": "Evita la separación de fases al congelar"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Compara las capacidades, paquetes de vasos extra y disponibilidad actual de la Ninja CREAMi NC301, NC300 y Deluxe NC501 en las tarjetas de Amazon integradas, o pregunta al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado Cremoso de Coco Tostado: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Cuánto más rinde el vaso Deluxe de 24 oz frente al vaso estándar de 16 oz?",
+      "a": "La proporción es exactamente **1.5 veces** mayor en la **Deluxe NC501** (**709 ml** frente a **473 ml**), lo que te permite aprovechar casi una lata completa de **400 ml** de leche de coco en cada tanda."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Puedo hacer solo la mitad del helado de coco tostado en la Ninja CREAMi NC501?",
+      "a": "Sí, selecciona el modo **Top** para procesar solo la mitad superior del vaso de **24 oz** y vuelve a guardar el bloque inferior intacto en el freezer para procesarlo otro día con el modo **Bottom**."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Hasta dónde debo llenar el vaso con la base de coco tostado antes de congelar?",
+      "a": "Para evitar derrames por expansión de la grasa de coco al congelar a **-18 °C**, llena hasta **1 cm** por debajo de la línea **MAX FILL** grabada en el lateral del vaso."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-mantequilla-mani-chocolate-paso-a-paso-ninja-creami-y-cuisinart/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-mantequilla-mani-chocolate-version-estilo-gelato-italiano-cremoso/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-mantequilla-mani-chocolate-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-como-conservar-suave-en-congelador/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-menta-granizada-chips-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-menta-granizada-chips-como-conservar-suave-en-congelador/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-lucuma-peruana-cremosa-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-coco-tostado-cremoso-proporciones-para-vaso-16-oz-vs-24-oz-deluxe.webp"
 }

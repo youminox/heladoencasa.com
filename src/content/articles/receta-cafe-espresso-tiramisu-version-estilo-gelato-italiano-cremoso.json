@@ -4,131 +4,137 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-version-estilo-gelato-italiano-cremoso/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado de café espresso y mascarpone versión gelato italiano sin cristales",
   "title": "Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales",
-  "seoTitle": "Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales: receta casera paso a paso de helado de café espresso y mascarpone (versión gelato italiano sin cristales) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado de café espresso y mascarpone (versión gelato italiano sin cristales) con pesos exactos para lograr textura suave sin cristales.",
-  "readingMinutes": 6,
+  "seoTitle": "Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales | heladoencasa.com",
+  "metaDescription": "Gelato italiano de Café Espresso y Mascarpone sin cristales: fórmula con dextrosa, leche en polvo y crema inglesa para Ninja CREAMi y Cuisinart.",
+  "excerpt": "Fórmula de gelato italiano de Café Espresso y Mascarpone sin cristales: balance de agua del espresso con leche en polvo, dextrosa y crema inglesa a 82 °C.",
+  "quickAnswer": "Para un gelato italiano de café y mascarpone sin cristales, combina 250 ml de leche, 85 g de mascarpone, 2 yemas, 20 g de leche en polvo descremada y 25 g de dextrosa por vaso de 16 oz. Cocina la crema inglesa a 82 °C, integra el mascarpone en frío y procesa en modo Gelato.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Overhead flat-lay knolling view showcasing the ice cream maker, compatible pints and fresh ingredients (35mm lens): rich artisan scoop of Helado de Café Espresso y Mascarpone served in a chilled bowl with garnish, beside a marble dessert station with insulated double-wall storage containers, warm golden-hour afternoon sunlight illuminating natural wood and quartz. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Eye-level 35mm editorial documentary photograph: realistic scene illustrating 'Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales' (receta helado de café espresso y mascarpone versión gelato italiano sin cristales) for heladoencasa.com, featuring equipment in arctic white with warm stone-gray details, on a light terrazzo surface in a contemporary living space, clean indoor architectural lighting with natural wood warmth. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado de café espresso y mascarpone (versión gelato italiano sin cristales) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Un **gelato italiano de café y mascarpone** se distingue del helado americano por su menor porcentaje de grasa total y una textura elástica, densa y libre de microcristales de hielo. Al llevar mascarpone —un queso muy rico en lípidos— junto con agua procedente del espresso, resulta indispensable equilibrar la fórmula con **sólidos lácteos no grasos** y **yemas**."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales (Ninja CREAMi vs Cuisinart)"
+      "text": "Balance de agua libre del espresso frente a los sólidos del gelato"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Cada shot de espresso aporta cerca de **98 % de agua**, un enemigo directo de la suavidad si no se atrapa molecularmente. Combinando **leche en polvo descremada**, **dextrosa** y **2 yemas de huevo** por pinta en la **Ninja CREAMi NC301** o **NC501**, estabilizas la fase acuosa sin recurrir a exceso de crema pesada. Encuentra más fórmulas de textura artesanal en el [hub de recetas de helados cremosos](/recetas-de-helados-cremosos-y-gelatos/) y compara este equilibrio con el [gelato italiano de turrón de almendra](/recetas-de-helados-cremosos-y-gelatos/receta-turron-almendra-cremoso-version-estilo-gelato-italiano-cremoso/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Componente",
+        "Medida exacta",
+        "Aporte al gelato sin cristales"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "220 ml leche + 120 ml nata + 45 ml espresso + 60 g azúcar + 2 cdas queso crema",
-          "24 h a -18 °C + 2–3 min (Gelato)",
-          "2 a 3 bolas por pinta"
+          "Leche entera (3.5 % grasa)",
+          "250 ml",
+          "Base fluida principal con proteínas hidratantes"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Gelato)",
-          "4 a 5 bolas por vaso XL"
+          "Queso mascarpone",
+          "85 g",
+          "Sustituye la crema espesa aportando untuosidad láctea"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "500 ml leche + 350 ml nata + 110 ml espresso + 150 g azúcar + 80 g mascarpone",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Yemas de huevo pasteurizadas",
+          "2 unidades (36 g)",
+          "Emulsionante natural para unir agua del café y grasa"
+        ],
+        [
+          "Café espresso doble concentrado",
+          "55 ml",
+          "Sabor intenso con mínimo aporte de agua libre"
+        ],
+        [
+          "Azúcar blanco + dextrosa",
+          "35 g + 25 g",
+          "Dulzor contenido y descenso del punto de congelación"
+        ],
+        [
+          "Leche en polvo descremada",
+          "20 g",
+          "Absorbe el agua del espresso evitando cristales duros"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Fórmula técnica estilo gelato italiano de Café Espresso y Mascarpone para 16 oz (473 ml)"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales"
+      "text": "Técnica de cocción controlada y procesado en modo Gelato"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Crema inglesa ligera de café a 82 °C",
+          "text": "Calienta la leche con la leche en polvo y el espresso a 70 °C; templa las yemas batidas con azúcar y dextrosa, y cocina suavemente hasta 82 °C sin hervir."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Emulsión en frío con el mascarpone",
+          "text": "Enfría la crema inglesa en baño de hielo hasta bajar de 25 °C; entonces incorpora los 85 g de mascarpone con batidor de mano hasta lograr una crema brillante."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Gelato. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Maduración y congelación plana",
+          "text": "Reposa 4 horas en nevera y congela 24 horas en el vaso de 16 oz o 24 oz a -18 °C completamente nivelado."
+        },
+        {
+          "name": "Procesado lento en modo Gelato",
+          "text": "Selecciona el programa Gelato de tu Ninja CREAMi; la máquina aplica un perfil de giro diseñado para emulsiones densas y bajo overrun."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Ajustes de textura si procesas con compresor o en tarrina Deluxe"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "p",
+      "text": "Si preparas esta base en una **Cuisinart ICE-100**, coloca la **pala específica de gelato** para limitar la entrada de aire y lograr la misma densidad sedosa de vitrina italiana. Por otro lado, si te atraen los contrastes frutales con base igual de sedosa, revisa el [gelato de chocolate blanco y frambuesa sin cristales](/recetas-de-helados-cremosos-y-gelatos/receta-chocolate-blanco-frambuesa-version-estilo-gelato-italiano-cremoso/) o explora ideas para decorar en [toppings y mix-ins para turrón de almendra](/recetas-de-helados-cremosos-y-gelatos/receta-turron-almendra-cremoso-con-toppings-y-salsas-mix-in/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "El café muy ácido (tuestes claros extremos) puede reaccionar con las proteínas de la leche caliente durante la cocción a 82 °C. Elige un espresso de tueste medio u oscuro para asegurar estabilidad y notas de cacao.",
+      "title": "Elección del grano de café para evitar grumos"
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Quieres comprobar qué modelo Ninja CREAMi o heladera con compresor Cuisinart ofrece programa dedicado de Gelato? Consulta disponibilidad actual en las tarjetas de Amazon integradas o habla con el Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado de Café Espresso y Mascarpone: Versión Gelato Italiano Sin Cristales sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Cómo infusionar granos de café en lugar de usar espresso líquido?",
+      "a": "Para conservar sabor de café sin añadir agua extra, puedes infusionar 20 g de granos de café ligeramente machacados en la leche tibia durante 30 minutos y colar antes de hacer la crema inglesa, eliminando el líquido del espresso."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Qué función cumple la leche en polvo descremada en esta receta?",
+      "a": "La leche en polvo descremada aporta proteínas y lactosa sin sumar agua. Esas proteínas atrapan el agua libre del café espresso, impidiendo que forme agujas de hielo durante las 24 horas de congelación."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Por qué usar el botón Gelato en lugar de Ice Cream en Ninja CREAMi?",
+      "a": "El programa Ice Cream gira más rápido para bases americanas con más grasa y aire, mientras que el modo Gelato optimiza la velocidad de descenso de la cuchilla para bases con yemas y menor grasa, logrando una textura más elástica y densa."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-fresa-natural-cremosa-como-conservar-suave-en-congelador/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-dulce-de-leche-argentino-paso-a-paso-ninja-creami-y-cuisinart/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-dulce-de-leche-argentino-version-estilo-gelato-italiano-cremoso/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-chocolate-blanco-frambuesa-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-chocolate-blanco-frambuesa-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-turron-almendra-cremoso-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-turron-almendra-cremoso-con-toppings-y-salsas-mix-in/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-cafe-espresso-tiramisu-version-estilo-gelato-italiano-cremoso.webp"
 }

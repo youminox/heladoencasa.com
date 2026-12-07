@@ -3,132 +3,120 @@
   "pillar": "recetas-de-helados-cremosos-y-gelatos",
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-ron-con-pasas-tradicional-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado clásico de ron con pasas proporciones exactas para vaso 16 oz vs deluxe 24 oz",
   "title": "Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz",
-  "seoTitle": "Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz: receta casera paso a paso de helado clásico de ron con pasas (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado clásico de ron con pasas (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz | heladoencasa.com",
+  "metaDescription": "Proporciones exactas de helado de ron con pasas para vaso 16 oz (NC301/NC300/NC299AMZ) vs Deluxe 24 oz (NC501): gramos, ml de ron y límite MAX FILL.",
+  "excerpt": "Calcula las proporciones exactas de leche, crema, ron y pasas maceradas para vasos Ninja CREAMi de 16 oz frente al vaso XL de 24 oz de la Deluxe NC501 sin desbordar el Mix-In.",
+  "quickAnswer": "Para el vaso de 16 oz (NC301, NC300, NC299AMZ) mezcla 210 ml de leche, 130 ml de crema, 55 g de azúcar, 15 ml de ron y 50 g de pasas en Mix-In; en la Ninja CREAMi Deluxe NC501 de 24 oz escala a 315 ml de leche, 195 ml de crema, 82 g de azúcar, 22 ml de ron y 75 g de pasas sin superar la línea MAX FILL.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Eye-level realistic home kitchen action photo scooping smooth homemade dessert: rich artisan scoop of Helado Clásico de Ron con Pasas served in a chilled bowl with garnish, on a dark slate pastry mat beside a 0.1g digital precision scale and glass jar, clean bright culinary studio daylight highlighting authentic ice cream textures. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz' (receta helado clásico de ron con pasas proporciones exactas para vaso 16 oz vs deluxe 24 oz) for heladoencasa.com, featuring equipment in warm sand beige with matte black hardware, on a warm walnut table beside a sunlit window, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado clásico de ron con pasas (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Al escalar un **helado de ron con pasas** desde una pinta de **16 oz (473 ml)** hasta el vaso XL de **24 oz (709 ml)** de la **Ninja CREAMi Deluxe NC501**, el error más peligroso no es quedarte corto de azúcar, sino multiplicar el **ron** sin respetar el margen de espacio para las **pasas maceradas**. Si llenas la base líquida hasta el borde, al agregar las pasas en el ciclo **Mix-In** la crema rebalsará hacia el eje de la tapa exterior."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz (Ninja CREAMi vs Cuisinart)"
+      "text": "Proporciones exactas: Vaso estándar 16 oz vs Deluxe XL 24 oz"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "En los modelos de **16 oz** (**Ninja CREAMi NC301**, **NC300**, **NC299AMZ** y **Breeze NC201/NC101**), la capacidad útil antes de congelar se ubica en **390 a 400 ml** de base líquida, dejando margen para **50 g de pasas** en el **Mix-In**. En la **Deluxe NC501** (**50 % más capacidad**), subes a **585–600 ml** de base y **75 g de pasas**, manteniendo exactamente el mismo porcentaje de alcohol (máximo **3.5 %** del volumen líquido) para que la masa congele firme a **-18 °C**. Si te interesa comparar escalados similares con frutos secos o caramelo, revisa las [proporciones para vaso 16 oz vs Deluxe 24 oz en coco tostado](/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Ingrediente / Parámetro",
+        "Vaso 16 oz (NC301 / NC300 / NC299AMZ)",
+        "Vaso Deluxe 24 oz (NC501)"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "220 ml leche + 140 ml nata + 60 g azúcar + 2 cdas ron oscuro + 40 g pasas",
-          "24 h a -18 °C + 2–3 min (Ice Cream + Mix-In)",
-          "2 a 3 bolas por pinta"
+          "Leche entera + crema espesa",
+          "210 ml leche + 130 ml crema",
+          "315 ml leche + 195 ml crema"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Ice Cream + Mix-In)",
-          "4 a 5 bolas por vaso XL"
+          "Azúcar blanca + vainilla + nuez moscada",
+          "55 g azúcar + 1 cdta vainilla + pizca",
+          "82 g azúcar + 1.5 cdtas vainilla + pizca"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "520 ml leche + 350 ml nata + 150 g azúcar + 50 ml ron + 100 g pasas",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Ron añejo en la base líquida",
+          "15 ml (1 cucharada medida)",
+          "22 ml (1.5 cucharadas medidas)"
+        ],
+        [
+          "Pasas maceradas escurridas (Mix-In)",
+          "50 g (maceradas en 25 ml de ron)",
+          "75 g (maceradas en 38 ml de ron)"
+        ],
+        [
+          "Volumen libre bajo MAX FILL",
+          "Dejar 1.5 cm libres antes de congelar",
+          "Dejar 2 cm libres antes de congelar"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Escalado exacto para helado clásico de ron con pasas en Ninja CREAMi 16 oz vs Deluxe 24 oz"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Ice Cream + Mix-In. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Uso del modo Dual-Processing y elección del modelo adecuado"
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "**Para 1 o 2 porciones diarias**: la **NC301**, la **NC300** (5 programas esenciales con idéntico motor de **800 W**) o la compacta **NC299AMZ** te permiten tener varios sabores congelados en vasos de **16 oz** ocupando el mínimo espacio vertical en el freezer.",
+        "**Para familias o tandas compartidas**: la **Deluxe NC501** de **24 oz** rinde **3 a 4 bolas generosas extra** por vaso y te permite usar **Dual-Processing (TOP)** para procesar solo la mitad superior con **38 g de pasas**, dejando la mitad inferior intacta.",
+        "**Gestión de pasas en Mix-In**: tras el ciclo **Ice Cream**, abre un hueco cónico de **4 cm** hasta el fondo antes de volcar las pasas escurridas; así se reparten desde la base hasta la superficie sin quedar amontonadas arriba."
       ]
     },
     {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Nunca superes los 22 ml de ron líquido en el vaso de 24 oz de la Deluxe NC501; si quieres sabor más intenso sin ablandar la base, añade 1/2 cucharadita de extracto concentrado de ron sin alcohol junto con las pasas maceradas.",
+      "title": "Límite de alcohol en el vaso XL de 24 oz"
+    },
+    {
+      "type": "h2",
+      "text": "Conservación de sobrantes y enlace con otras guías de porciones"
+    },
+    {
+      "type": "p",
+      "text": "Si no terminas el vaso de **24 oz** de la **NC501** tras añadir las pasas, alisa la parte superior con cuchara, sella con film plástico y aplica un **Re-Spin** breve la próxima vez que lo saques del congelador. Recuerda que los vasos de **16 oz** y **24 oz** no son intercambiables entre máquinas. Puedes consultar otras recetas escaladas en las [proporciones para vaso 16 oz vs Deluxe 24 oz de caramelo salado](/recetas-de-helados-cremosos-y-gelatos/receta-caramelo-salado-tostado-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/) o volver al [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Compara la disponibilidad y características actuales de la Ninja CREAMi NC301, NC300, NC299AMZ y Deluxe NC501 en las tarjetas de Amazon integradas en esta página, o consulta al Asesor IA para elegir el tamaño ideal para tu cocina."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado Clásico de Ron con Pasas: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Por qué en el vaso de 24 oz de la NC501 se usan solo 22 ml de ron y no más?",
+      "a": "Porque el alcohol y los sólidos del ron reducen la firmeza de la crema; 22 ml es el techo seguro para 600 ml de base líquida si quieres que congele sólido a -18 °C y no quede líquido en el fresado."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Necesito ajustar la receta si uso la Ninja CREAMi NC300 en lugar de la NC301?",
+      "a": "No, porque la Ninja CREAMi NC300 comparte exactamente los mismos vasos de 16 oz y el motor de 800 W que la NC301; incluye los 5 programas esenciales (entre ellos Ice Cream y Mix-In) necesarios para esta receta."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Cómo evito que la mezcla se salga por arriba al hacer el ciclo Mix-In con pasas?",
+      "a": "Deja al menos 1.5 cm en el vaso de 16 oz y 2 cm en el de 24 oz bajo la marca MAX FILL antes de añadir las pasas en Mix-In, o retira 1 cucharada de helado antes de abrir el hueco para el topping."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-matcha-te-verde-japones-paso-a-paso-ninja-creami-y-cuisinart/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-matcha-te-verde-japones-version-estilo-gelato-italiano-cremoso/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-matcha-te-verde-japones-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-mantequilla-mani-chocolate-como-conservar-suave-en-congelador/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-caramelo-salado-tostado-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-caramelo-salado-tostado-como-conservar-suave-en-congelador/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-ron-con-pasas-tradicional-proporciones-para-vaso-16-oz-vs-24-oz-deluxe.webp"
 }

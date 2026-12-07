@@ -3,132 +3,130 @@
   "pillar": "recetas-de-helados-cremosos-y-gelatos",
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-fior-di-latte-puro-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "receta gelato fior di latte clásico italiano proporciones exactas para vaso 16 oz vs deluxe 24 oz",
   "title": "Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz",
-  "seoTitle": "Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz: receta casera paso a paso de gelato fior di latte clásico italiano (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de gelato fior di latte clásico italiano (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz | heladoencasa.com",
+  "metaDescription": "Proporciones exactas en gramos para gelato fior di latte en vaso 16 oz (NC301, NC300, NC299AMZ) vs 24 oz Deluxe (NC501) sin desbordes ni errores.",
+  "excerpt": "Tabla exacta en gramos para preparar gelato fior di latte en vasos Ninja CREAMi de 16 oz (NC301/NC300) frente a vasos Deluxe de 24 oz (NC501).",
+  "quickAnswer": "Para llenar correctamente hasta la línea MAX FILL sin forzar el motor, utiliza 407 g de mezcla fior di latte en vasos de 16 oz (NC301, NC300, NC299AMZ) y escala a 612 g en el vaso de 24 oz de la Ninja CREAMi Deluxe NC501. Mantén siempre la superficie plana y congela 24 horas a -18 °C.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Three-quarter editorial kitchen angle slightly from above (50mm lens): rich artisan scoop of Gelato Fior di Latte Clásico Italiano served in a chilled bowl with garnish, on a dark slate pastry mat beside a 0.1g digital precision scale and glass jar, refreshing cool daylight showcasing fruit sorbet colors and frost droplets. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz' (receta gelato fior di latte clásico italiano proporciones exactas para vaso 16 oz vs deluxe 24 oz) for heladoencasa.com, featuring equipment in graphite gray with subtle amber indicator details, on a light terrazzo surface in a contemporary living space, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de gelato fior di latte clásico italiano (proporciones exactas para vaso 16 oz vs deluxe 24 oz) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Escalar una receta láctea a ojo entre el vaso estándar de **16 oz (473 ml)** y el vaso XL de **24 oz (709 ml)** suele terminar en derrames sobre la tapa del motor o en bases mal procesadas por debajo de la línea mínima. Cuando preparas **gelato fior di latte** en equipos **Ninja CREAMi**, respetar el margen de dilatación térmica y el peso neto en gramos define tanto la cremosidad como la vida útil de la cuchilla. Encuentra más equivalencias calibradas en nuestro [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz (Ninja CREAMi vs Cuisinart)"
+      "text": "Diferencias volumétricas: vasos de 16 oz frente a Deluxe de 24 oz"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Los modelos compactos **Ninja CREAMi NC301**, **NC300**, **NC299AMZ** y la serie **Breeze NC201 / NC101** emplean tarrinas de **16 oz**, cuya marca **MAX FILL** se sitúa en torno a los **400 g a 420 g** de base líquida. Por su parte, la **Ninja CREAMi Deluxe NC501** ofrece un **50 % más de capacidad** en vasos de **24 oz**, admitiendo hasta **620 g a 640 g** de mezcla antes de congelar. Además, la **NC501** permite activar el modo **Dual-Processing (Top / Bottom)** para triturar únicamente la mitad superior cuando solo deseas servir dos porciones individuales, una ventaja práctica que también detallamos en las [proporciones de avellana gianduja para 16 oz y 24 oz](/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Ingrediente base",
+        "Vaso 16 oz (NC301 / NC300 / NC299AMZ)",
+        "Vaso Deluxe 24 oz (NC501)"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "260 ml leche entera fresca + 120 ml nata + 65 g azúcar + 20 g leche en polvo",
-          "24 h a -18 °C + 2–3 min (Gelato)",
-          "2 a 3 bolas por pinta"
+          "Leche entera (3.5 % grasa)",
+          "275 g",
+          "415 g"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Gelato)",
-          "4 a 5 bolas por vaso XL"
+          "Crema para batir (35 % grasa)",
+          "60 g",
+          "90 g"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "650 ml leche entera + 300 ml nata + 160 g azúcar + 45 g leche en polvo",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Leche en polvo descremada",
+          "18 g",
+          "27 g"
+        ],
+        [
+          "Azúcar blanco (sacarosa)",
+          "38 g",
+          "57 g"
+        ],
+        [
+          "Dextrosa o jarabe de glucosa",
+          "15 g",
+          "22 g"
+        ],
+        [
+          "Estabilizante (goma guar)",
+          "0.8 g",
+          "1.2 g"
+        ],
+        [
+          "Peso total recomendado",
+          "406.8 g (por debajo de MAX FILL)",
+          "612.2 g (por debajo de MAX FILL)"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Conversión exacta de ingredientes para fior di latte según tamaño de vaso Ninja CREAMi"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Gelato. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Reglas de llenado, congelación y elección del equipo adecuado"
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "**Deja siempre 1.5 cm libres bajo el borde**: al congelarse a **-18 °C**, la base láctea se expande y puede formar un pico central que fuerza la varilla de la **NC301** o **NC501**.",
+        "**Usa vasos originales compatibles**: las tarrinas de **16 oz** de la **NC301** y **NC300** no encajan en la **NC501**, ni las de la serie **Breeze NC201** son intercambiables con la **NC299AMZ**.",
+        "**Prioriza NC300 o NC299AMZ para 1–2 personas**: entregan **2 pintas** completas con menor altura en encimera; elige **Deluxe NC501** si preparas tandas familiares de **4 a 5 bolas grandes** o quieres procesar medias tarrinas."
       ]
     },
     {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "El fior di latte en vaso de 24 oz requiere al menos 24 horas de congelación continua porque el núcleo central de 709 ml tarda más en estabilizarse a -18 °C que el de 16 oz. Si buscas otro sabor con la misma escala exacta, revisa las [proporciones de cheesecake con frutos rojos para 16 oz vs 24 oz](/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/).",
+      "title": "Tiempo de congelación en el vaso Deluxe NC501"
+    },
+    {
+      "type": "h2",
+      "text": "Qué modelo Ninja CREAMi conviene según tu consumo semanal"
+    },
+    {
+      "type": "p",
+      "text": "Si buscas versatilidad diaria en poco espacio de congelador, las unidades de **16 oz** (**NC301**, **NC300** o **NC299AMZ**) permiten almacenar varios sabores distintos en el mismo cajón. En cambio, si consumes gelato a diario o compartes en familia, el formato de **24 oz** de la **NC501** reduce a la mitad la frecuencia con la que debes disolver y enfriar bases nuevas."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Consulta la disponibilidad actual, packs de vasos adicionales y características técnicas de la **Ninja CREAMi NC301**, **NC300**, **NC299AMZ** y **Deluxe NC501** en las tarjetas de Amazon de esta página, o pregunta al Asesor IA cuál encaja en tu cocina."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Gelato Fior di Latte Clásico Italiano: Proporciones Exactas para Vaso 16 oz vs Deluxe 24 oz sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Puedo usar los vasos de 16 oz de mi NC301 en una Ninja CREAMi Deluxe NC501?",
+      "a": "No son intercambiables. La NC501 utiliza vasos más altos y anchos de 24 oz (709 ml) con su propia tapa y cuchilla dedicada, mientras que las NC301, NC300 y NC299AMZ emplean tarrinas estándar de 16 oz (473 ml)."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Funciona hacer media receta de fior di latte en el vaso de 24 oz?",
+      "a": "Sí, siempre que rellenes como mínimo hasta la mitad del vaso (aproximadamente 300 g de mezcla) y mantengas la superficie completamente plana tras congelar; luego selecciona el botón Top en la NC501."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Qué diferencia práctica hay entre la NC300 y la NC301 para hacer gelato?",
+      "a": "La NC300 comparte el motor de 800 W y los mismos vasos de 16 oz que la NC301, pero ofrece 5 programas esenciales (Ice Cream, Sorbet, Gelato, Milkshake y Lite) ideales para el fior di latte clásico sin funciones extra que no vayas a usar."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-paso-a-paso-ninja-creami-y-cuisinart/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-version-estilo-gelato-italiano-cremoso/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-lucuma-peruana-cremosa-como-conservar-suave-en-congelador/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-como-conservar-suave-en-congelador/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-fior-di-latte-puro-proporciones-para-vaso-16-oz-vs-24-oz-deluxe.webp"
 }

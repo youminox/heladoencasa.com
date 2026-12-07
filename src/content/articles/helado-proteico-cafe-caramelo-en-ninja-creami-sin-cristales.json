@@ -4,131 +4,128 @@
   "path": "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cafe-caramelo-en-ninja-creami-sin-cristales/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "helado proteico de café y caramelo fórmula cremosa para ninja creami",
   "title": "Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi",
-  "seoTitle": "Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi: guía nutricional y receta práctica de helado proteico de café y caramelo (fórmula cremosa para ninja creami).",
-  "quickAnswer": "Para aplicar con éxito Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta guía nutricional y receta práctica de helado proteico de café y caramelo (fórmula cremosa para ninja creami) para lograr textura suave sin cristales.",
+  "seoTitle": "Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi | heladoencasa.com",
+  "metaDescription": "Receta de helado proteico de café y caramelo para Ninja CREAMi sin cristales de hielo, con dosis exactas para vasos de 16 oz y 24 oz.",
+  "excerpt": "Fórmula técnica para preparar helado proteico de café y caramelo en Ninja CREAMi sin cristales de hielo, controlando el agua del espresso y usando pudding sin azúcar.",
+  "quickAnswer": "Para evitar cristales en el helado proteico de café y caramelo en Ninja CREAMi, limita el espresso frío a 60 ml por cada 240 ml de leche, añade 30 g de proteína, 8 g de pudding mix sin azúcar y 15 g de alulosa, congela 24 horas y termina con Re-Spin.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Detailed close-up focusing on pint locking notches, snap-on lids and double-walled freezer bowl: creamy healthy low-sugar homemade scoop of Helado Proteico de Café y Caramelo on a minimalist bright kitchen table, on an outdoor summer terrace table with iced bowls, metal spoons and fresh tropical fruit, refreshing cool daylight showcasing fruit sorbet colors and frost droplets. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Over-the-shoulder hands-on demonstration perspective in natural light: realistic scene illustrating 'Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi' (helado proteico de café y caramelo fórmula cremosa para ninja creami) for heladoencasa.com, featuring equipment in olive sage green with anodized silver accents, on a solid oak workbench in a tidy modern home space, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **guía nutricional y receta práctica de helado proteico de café y caramelo (fórmula cremosa para ninja creami)** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "El café espresso o soluble aporta amargor aromático y agua pura sin grasa, una combinación que tiende a generar escarcha dura si se congela directamente en los vasos de **16 oz (473 ml)** de la **Ninja CREAMi NC301** o **NC299AMZ**. Al combinarlo con sabor caramelo sin azúcar y proteína, el secreto para evitar cristales está en reforzar los sólidos lácteos antes de llevar el vaso a **-18 °C**."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi (Ninja CREAMi vs Cuisinart)"
-    },
-    {
-      "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Fórmula equilibrada de café y caramelo para una pinta de 473 ml"
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Ingrediente",
+        "Medida exacta",
+        "Aporte técnico a la emulsión"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "300 ml leche + 45 ml espresso + 32 g proteína caramelo/vainilla + goma guar",
-          "24 h a -18 °C + 2–3 min (Lite Ice Cream)",
-          "2 a 3 bolas por pinta"
+          "Leche entera o descremada alta en proteína",
+          "240 ml",
+          "Base láctea rica en caseína natural"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Lite Ice Cream)",
-          "4 a 5 bolas por vaso XL"
+          "Café espresso frío o café americano concentrado",
+          "60 ml (1 shot doble)",
+          "Aroma intenso sin exceso de agua libre"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "720 ml leche + 110 ml café + 75 g proteína + 40 g alulosa + goma guar",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Proteína en polvo sabor caramelo salado o vainilla",
+          "30 g",
+          "Estructura sólida y perfil dulce"
+        ],
+        [
+          "Pudding mix sin azúcar sabor caramelo/butterscotch (en polvo)",
+          "8 g (1 cda rasa)",
+          "Espesante instantáneo anticristales"
+        ],
+        [
+          "Alulosa o sirope de caramelo sin azúcar + pizca de sal",
+          "15 g + 1 g",
+          "Suaviza el bloque helado y realza el caramelo"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Ingredientes exactos para vaso estándar de 16 oz (multiplica x1.5 para Deluxe NC501 de 24 oz)"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi"
+      "text": "Cómo congelar y procesar sin que el café se separe en capas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Enfriado previo del espresso",
+          "text": "Prepara el espresso doble y déjalo enfriar por completo antes de mezclarlo con la leche fría; verter café caliente sobre la proteína en polvo puede coagular parte del suero y dejar grumos."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Dispersión del pudding mix y la proteína",
+          "text": "Bate todos los ingredientes con batidora de inmersión durante **15 segundos** hasta que el polvo de caramelo quede suspendido de manera uniforme en el vaso de la **NC300 (800 W)** o **NC301**."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Lite Ice Cream. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Congelado horizontal por 24 horas",
+          "text": "Respeta la marca **MAX FILL** y congela sin tapa inclinada durante **24 horas**. En la **Ninja CREAMi Breeze NC201 / NC101**, verifica que la base esté completamente plana antes de acoplar el vaso translúcido."
+        },
+        {
+          "name": "Ciclo Lite Ice Cream + Re-Spin con chorrito de leche",
+          "text": "Procesa en **Lite Ice Cream**, añade **15 ml** de leche fría si observas textura de granizado en los bordes y ejecuta un **Re-Spin** de cierre. Si quieres dominar este paso en otras bases, revisa el [truco Re-Spin en cookies & cream](/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cookies-and-cream-truco-respin-y-leche-para-textura-perfecta/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "callout",
+      "variant": "tip",
+      "text": "No uses más de **60–80 ml** de café líquido por pinta de **473 ml**; si buscas un sabor de tueste más intenso sin añadir agua que cristalice, disuelve **1 cucharadita (2 g)** de café instantáneo liofilizado directamente en la leche fría.",
+      "title": "Café soluble liofilizado para más sabor sin hielo"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "h2",
+      "text": "Variaciones rápidas para máquina Deluxe XL y tazón Cuisinart"
+    },
+    {
+      "type": "p",
+      "text": "Si preparas este sabor en la **Ninja CREAMi Deluxe NC501** (**709 ml**), usa **90 ml** de café frío y **45 g** de proteína, aprovechando el modo **Dual-Processing** si solo quieres procesar la mitad superior tras entrenar. También puedes revisar cómo trasladar recetas proteicas a batido continuo en la [adaptación de mango y coco para tazón Cuisinart y compresor](/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-mango-coco-cremoso-adaptacion-para-tazon-cuisinart-y-compresor/) o explorar nuevas combinaciones en el [hub de helados saludables proteicos keto y sin lactosa](/helados-saludables-proteicos-keto-y-sin-lactosa/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Consulta la disponibilidad actualizada de los modelos Ninja CREAMi en las tarjetas de Amazon de esta página, o habla con el Asesor IA para comparar capacidades de 16 oz y 24 oz."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado Proteico de Café y Caramelo: Fórmula Cremosa para Ninja CREAMi sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Puedo preparar esta receta con café descafeinado?",
+      "a": "Sí, el café descafeinado liofilizado o espresso descafeinado mantiene exactamente la misma composición aromática y permite disfrutar el helado de noche sin alterar el sueño."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Qué uso si no consigo pudding mix sin azúcar sabor caramelo?",
+      "a": "Sustituye los 8 g de pudding mix por 1 g de goma guar o xantana más 1 cucharadita de extracto de caramelo o vainilla sin azúcar para lograr la misma retención de agua."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Puedo poner sirope de caramelo sin azúcar antes de congelar?",
+      "a": "No; primero congela la base limpia, procesa en Lite Ice Cream y añade el sirope frío en el hueco del programa Mix-In para crear vetas marmoladas sin hundir el azúcar en el fondo."
     }
   ],
   "related": [
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/",
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-chocolate-avena-adaptacion-para-tazon-cuisinart-y-compresor/",
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-chocolate-avena-macros-calorias-y-porciones-exactas/",
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-chocolate-avena-como-evitar-que-quede-duro-con-alulosa/"
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cookies-and-cream-adaptacion-para-tazon-cuisinart-y-compresor/",
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cookies-and-cream-truco-respin-y-leche-para-textura-perfecta/",
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-mango-coco-cremoso-adaptacion-para-tazon-cuisinart-y-compresor/",
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-mango-coco-cremoso-truco-respin-y-leche-para-textura-perfecta/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/helado-proteico-cafe-caramelo-en-ninja-creami-sin-cristales.webp"
 }

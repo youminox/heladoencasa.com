@@ -4,131 +4,111 @@
   "path": "/recetas-de-sorbetes-y-frutas-naturales/sorbete-kiwi-manzana-verde-truco-textura-sedosa-sin-cristales/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "sorbete ácido de kiwi y manzana verde proporción de azúcar y goma guar sin cristales",
   "title": "Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales",
-  "seoTitle": "Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales: receta de sorbete ácido de kiwi y manzana verde (proporción de azúcar y goma guar sin cristales) adaptada a vasos Ninja y tazón Cuisinart.",
-  "quickAnswer": "Para aplicar con éxito Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta de sorbete ácido de kiwi y manzana verde (proporción de azúcar y goma guar sin cristales) adaptada a vasos Ninja y tazón Cuisinart para lograr textura suave sin cristales.",
+  "seoTitle": "Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales | heladoencasa.com",
+  "metaDescription": "Proporción exacta de azúcar (20–24%) y goma guar (0.15%) para hacer sorbete de kiwi y manzana verde sedoso y sin cristales en Ninja CREAMi y Cuisinart.",
+  "excerpt": "Domina la proporción exacta de azúcar y goma guar para lograr un sorbete de kiwi y manzana verde sedoso, sin cristales de hielo ni grumos en Ninja CREAMi y Cuisinart.",
+  "quickAnswer": "Para un sorbete ácido de kiwi y manzana verde sedoso y sin cristales, combina entre 20% y 24% de azúcar (75 g por pinta de 16 oz) con un 0.15% de goma guar (0.7 g o 1/4 de cucharadita rasa). Mezcla siempre la goma con el azúcar en seco antes de licuar con la fruta y refrigera antes de congelar.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Eye-level realistic home kitchen action photo scooping smooth homemade dessert: bright fruit sorbet bowl of Sorbete Ácido de Kiwi y Manzana Verde garnished with fresh sliced fruit in sunlit kitchen, on a sunlit light oak dining table with chilled ceramic dessert bowls and waffle cones, cozy warm evening dessert bar lighting with natural contrast. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales' (sorbete ácido de kiwi y manzana verde proporción de azúcar y goma guar sin cristales) for heladoencasa.com, featuring equipment in olive sage green with anodized silver accents, in a bright family home interior with clean architectural lines, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta de sorbete ácido de kiwi y manzana verde (proporción de azúcar y goma guar sin cristales) adaptada a vasos Ninja y tazón Cuisinart** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Incluso con buena fruta, un sorbete de **kiwi** y **manzana verde** se separa en dos fases —un fondo dulce denso y una capa superior de hielo translúcido— cuando falta un hidrocoloide que atrape el agua libre. Ajustar con precisión la **proporción de azúcar** junto a una pizca medida de **goma guar** transforma un granizado áspero en una pasta sedosa que resiste días en el congelador sin escarcha."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales (Ninja CREAMi vs Cuisinart)"
-    },
-    {
-      "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Relación técnica entre grados Brix de azúcar y dosis de goma guar"
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Parámetro de formulación",
+        "Pinta Ninja CREAMi (16 oz / 473 ml)",
+        "Tazón Cuisinart (1.4 L / 1.5 qt)"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "320 g kiwi sin piel + manzana + 60 g azúcar + 45 ml agua + lima",
-          "24 h a -18 °C + 2–3 min (Sorbet)",
-          "2 a 3 bolas por pinta"
+          "Puré combinado kiwi + manzana verde",
+          "380 g",
+          "800 g"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Sorbet)",
-          "4 a 5 bolas por vaso XL"
+          "Azúcar blanco o invertido (20–24% total)",
+          "75 g",
+          "180 g"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "720 g kiwi/manzana + 155 g azúcar + 120 ml agua + 25 ml lima",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Goma guar alimentaria (0.15–0.20%)",
+          "0.7 g (1/4 cucharadita rasa)",
+          "1.8 g (1/2 cucharadita rasa)"
+        ],
+        [
+          "Tiempo de hidratación en frío (4 °C)",
+          "30 minutos antes de congelar",
+          "3 horas antes de mantecar"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Calibración de azúcar y goma guar para textura sedosa sin sensación gomosa"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Sorbet. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Cómo dispersar la goma guar sin formar grumos gelatinosos"
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "**Mezcla en seco obligatoria**: jamás viertas la goma guar directamente sobre el puré húmedo; mézclala primero durante 20 segundos con todo el azúcar seco en un bol aparte para separar las partículas.",
+        "**Hidratación a temperatura ambiente o tibia**: añade la mezcla de azúcar y goma guar al puré de kiwi y manzana mientras la licuadora gira a velocidad media durante 25 segundos para activar la viscosidad sin incorporar burbujas grandes.",
+        "**Reposo de estabilización**: deja reposar la base en nevera al menos 30 minutos si va a pinta **Ninja CREAMi NC301** o 3 horas si va a tazón **Cuisinart ICE-21P1**, permitiendo que la goma ligue el agua libre de la fruta.",
+        "**Control del límite máximo**: no superes **0.25% de goma guar** respecto al peso total de la mezcla, ya que el exceso genera una textura elástica o pegajosa al derretirse en boca."
       ]
     },
     {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "La enzima actinidina del kiwi no degrada la goma guar (a diferencia de lo que ocurre con la gelatina animal o los lácteos sin pasteurizar), por lo que este estabilizante vegetal mantiene la emulsión estable durante semanas en congelación.",
+      "title": "Compatibilidad química con el kiwi"
+    },
+    {
+      "type": "h2",
+      "text": "Ajuste fino según tu máquina y recursos complementarios"
+    },
+    {
+      "type": "p",
+      "text": "En una **Ninja CREAMi Deluxe NC501**, la goma guar reduce el tamaño de los microcristales tras el primer ciclo **Sorbet** y evita tener que recurrir a múltiples **Re-spin**, mientras que en la **Cuisinart ICE-100** de compresor permite extraer bolas limpias con cuchara heladera tras el reposo en freezer. Si buscas combinar esta base estabilizada con notas botánicas o probar otras frutas ácidas en tazón, revisa el [toque gourmet con cítricos y hierbas en sorbete de limón](/recetas-de-sorbetes-y-frutas-naturales/sorbete-limon-cremoso-menta-combinacion-gourmet-con-hierbas-o-citricos/), la receta de [sorbete de maracuyá con almíbar en Cuisinart](/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-con-almibar-en-cuisinart-y-compresor/) o el [hub de recetas de sorbetes y frutas naturales](/recetas-de-sorbetes-y-frutas-naturales/)."
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Consulta disponibilidad actual de máquinas Ninja CREAMi y Cuisinart en las tarjetas de Amazon de esta página, o pide al Asesor IA que calcule la dosis exacta de goma guar según el peso total de tu tanda."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Sorbete Ácido de Kiwi y Manzana Verde: Proporción de Azúcar y Goma Guar Sin Cristales sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Puedo reemplazar la goma guar por goma xantana en la misma proporción?",
+      "a": "Sí, la goma xantana funciona en dosis similares (0.15% del peso total), aunque tiende a dar un cuerpo ligeramente más fluido que la goma guar. Ambas se hidratan en frío y deben mezclarse primero con el azúcar seco para no formar grumos."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Por qué a veces el sorbete con goma guar queda con textura elástica o chicloso?",
+      "a": "Ocurre cuando la cantidad de goma supera el 0.25% del peso total de la mezcla o cuando no se pesó con báscula de precisión. Si te pasas de dosis, añade un poco más de puré de manzana y jugo cítrico antes de congelar para diluirla."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Es obligatorio usar goma guar si ya uso almíbar en Cuisinart?",
+      "a": "No es indispensable si bates en Cuisinart con suficiente almíbar y consumes el sorbete en el momento, pero la goma guar es clave cuando guardas el sobrante en el congelador o cuando procesas pintas de Ninja CREAMi con fruta muy acuosa."
     }
   ],
   "related": [
-    "/recetas-de-sorbetes-y-frutas-naturales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-pina-hierbabuena-limon-combinacion-gourmet-con-hierbas-o-citricos/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-pina-hierbabuena-limon-preparacion-conservacion-y-raciones/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-naranja-sanguina-italiana-solo-fruta-en-ninja-creami/"
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-limon-cremoso-menta-combinacion-gourmet-con-hierbas-o-citricos/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-con-almibar-en-cuisinart-y-compresor/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-combinacion-gourmet-con-hierbas-o-citricos/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-fresa-natural-sin-lacteos-con-almibar-en-cuisinart-y-compresor/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/sorbete-kiwi-manzana-verde-truco-textura-sedosa-sin-cristales.webp"
 }

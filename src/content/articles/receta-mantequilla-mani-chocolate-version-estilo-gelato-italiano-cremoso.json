@@ -4,131 +4,137 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-mantequilla-mani-chocolate-version-estilo-gelato-italiano-cremoso/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado de mantequilla de maní y chocolate versión gelato italiano sin cristales",
   "title": "Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales",
-  "seoTitle": "Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales: receta casera paso a paso de helado de mantequilla de maní y chocolate (versión gelato italiano sin cristales) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado de mantequilla de maní y chocolate (versión gelato italiano sin cristales) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales | heladoencasa.com",
+  "metaDescription": "Gelato italiano de mantequilla de maní y chocolate sin cristales. Fórmula equilibrada con leche en polvo, dextrosa y ajuste para Ninja CREAMi o Cuisinart…",
+  "excerpt": "Fórmula de gelato italiano de mantequilla de maní y chocolate sin exceso de grasa ni cristales: reduce la crema, equilibra con leche en polvo y dextrosa y procesa con bajo overrun.",
+  "quickAnswer": "Para lograr un gelato italiano de mantequilla de maní y chocolate sin cristales ni sensación grasosa, reduce la crema de leche a solo 55 ml por cada 420 ml de leche entera, estabiliza el agua libre con 25 g de leche en polvo descremada y 30 g de dextrosa, y procesa con bajo overrun en modo Gelato.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Macro close-up gastronomic shot with shallow depth of field (85mm f/2.8 lens): rich artisan scoop of Helado de Mantequilla de Maní y Chocolate served in a chilled bowl with garnish, on a white quartz kitchen countertop beside stainless steel scoops and measuring cups, cozy warm evening dessert bar lighting with natural contrast. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales' (receta helado de mantequilla de maní y chocolate versión gelato italiano sin cristales) for heladoencasa.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a light terrazzo surface in a contemporary living space, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado de mantequilla de maní y chocolate (versión gelato italiano sin cristales) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Convertir la clásica dupla de mantequilla de maní y chocolate en un gelato italiano auténtico implica un reto físico distinto al de los helados americanos: la mantequilla de maní aporta cerca de un **50 % de grasa**, mientras que la manteca de cacao del chocolate suma lípidos adicionales que saturan el paladar si usas demasiada crema espesa. Para conseguir una textura elástica, densa y sin cristales de hielo ni sensación grasosa, el secreto está en reducir la crema de leche, potenciar los sólidos lácteos y usar **dextrosa**. Explora más versiones artesanales en nuestro [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales (Ninja CREAMi vs Cuisinart)"
+      "text": "Equilibrio de grasas vegetales, cacao y sólidos lácteos sin hielo"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "En la formulación de gelato italiano, el exceso de lípidos se compensa bajando la crema (**35 % M.G.**) a favor de **leche entera** y **leche en polvo descremada**. Las proteínas lácteas de la leche en polvo capturan el agua libre para impedir la formación de escarcha, mientras que el azúcar invertido o dextrosa mantiene la plasticidad a **-13 °C** sin resultar empalagoso. Este mismo principio de control de sólidos es el que aplicamos en nuestro [gelato italiano Cookies & Cream sin cristales](/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-version-estilo-gelato-italiano-cremoso/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Componente de la base",
+        "Cantidad exacta",
+        "Rol técnico en el gelato"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "55 g mantequilla maní + 220 ml leche + 130 ml nata + 55 g azúcar + chispas",
-          "24 h a -18 °C + 2–3 min (Ice Cream)",
-          "2 a 3 bolas por pinta"
+          "Leche entera fluida",
+          "420 ml",
+          "Base acuosa principal con baja carga grasa"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Ice Cream)",
-          "4 a 5 bolas por vaso XL"
+          "Crema de leche (35 % M.G.)",
+          "55 ml",
+          "Aporte mínimo de grasa láctea para suavidad sin pesadez"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "140 g crema maní + 500 ml leche + 320 ml nata + 140 g azúcar + trozos",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Mantequilla de maní suave (sin azúcar)",
+          "95 g",
+          "Aporta lípidos vegetales y sabor intenso a cacahuate tostado"
+        ],
+        [
+          "Chocolate negro 70 % + cacao en polvo",
+          "45 g + 15 g",
+          "Sólidos de cacao que absorben humedad y dan estructura"
+        ],
+        [
+          "Azúcar blanco + dextrosa en polvo",
+          "75 g + 30 g",
+          "Controla el dulzor y baja el punto de congelación sin cristales"
+        ],
+        [
+          "Leche en polvo descremada + pizca de sal",
+          "25 g + 1.5 g",
+          "Fija el agua libre para eliminar microcristales de hielo"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Fórmula balanceada de gelato italiano de mantequilla de maní y chocolate (base ~700 ml)"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales"
+      "text": "Método de pasteurización ligera y procesado con bajo aireado"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Hidrata los sólidos secos en la leche tibia",
+          "text": "Mezcla el azúcar, la dextrosa, la leche en polvo y el cacao en un cazo; añade la leche entera poco a poco y calienta a **70 °C** durante **2 minutos** sin llegar a hervir."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Funde el chocolate y emulsiona la mantequilla de maní",
+          "text": "Vierte la leche caliente sobre el chocolate negro picado y la mantequilla de maní; tritura **45 segundos** con batidora de inmersión hasta lograr una crema brillante y uniforme."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Ice Cream. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Enfría y madura la mezcla 6 horas",
+          "text": "Incorpora la crema de leche fría, cubre y refrigera a **4 °C** durante al menos **6 horas** para que los sólidos de cacao y la leche en polvo hidraten por completo."
+        },
+        {
+          "name": "Procesa en modo Gelato o paleta lenta",
+          "text": "Congela **24 horas** si usas **Ninja CREAMi NC301/NC501** y selecciona **Gelato**; en **Cuisinart ICE-100**, coloca la paleta de gelato y manteca de **35 a 40 minutos** para limitar el aire incorporado."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Si empleas chocolate con leche en lugar de 70 %, reduce el azúcar blanco en 20 g; de lo contrario, el exceso de azúcar impedirá que el gelato tome cuerpo firme y se derretirá demasiado rápido al servir.",
+      "title": "Ajuste según el porcentaje de cacao"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "h2",
+      "text": "Temperatura de servicio y textura elástica en boca"
+    },
+    {
+      "type": "p",
+      "text": "A diferencia de un helado industrial aireado, este gelato de maní y chocolate alcanza su punto óptimo de degustación entre **-12 °C y -14 °C**, donde muestra una elasticidad sedosa que se funde limpio en la lengua. Si disfrutas sabores profundos con cacao y notas tostadas, te encantará comparar esta técnica con nuestro [gelato de café espresso y mascarpone sin cristales](/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-version-estilo-gelato-italiano-cremoso/). Revisa las tarjetas de Amazon integradas en esta página para consultar disponibilidad actual de equipos con modo **Gelato** dedicado."
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Quieres comparar qué máquina logra la textura de gelato más densa en casa? Pregunta a nuestro Asesor IA o revisa la disponibilidad actual en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado de Mantequilla de Maní y Chocolate: Versión Gelato Italiano Sin Cristales sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Por qué es indispensable la leche en polvo descremada en este gelato?",
+      "a": "La leche en polvo descremada aporta proteínas y lactosa sin añadir grasa extra, actuando como esponja para el agua libre de la leche fluida y eliminando la textura granulosa de hielo."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Puedo preparar esta versión gelato en una Cuisinart de tazón pre-congelado?",
+      "a": "Sí, en la Cuisinart ICE-21 de 1.5 Qt puedes hacerlo enfriando la base a 4 °C y batiendo durante 22 minutos. Incorporará un poco más de aire que la ICE-100 con paleta gelato, pero seguirá libre de cristales."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Qué aporta la dextrosa frente al azúcar tradicional?",
+      "a": "La dextrosa reduce el punto de congelación casi el doble que el azúcar común con menor dulzor percibido, permitiendo que el gelato de chocolate y maní sea fácil de servir sin quedar excesivamente dulce."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-lucuma-peruana-cremosa-como-conservar-suave-en-congelador/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-paso-a-paso-ninja-creami-y-cuisinart/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-version-estilo-gelato-italiano-cremoso/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-dulce-de-leche-argentino-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-version-estilo-gelato-italiano-cremoso/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-mantequilla-mani-chocolate-version-estilo-gelato-italiano-cremoso.webp"
 }

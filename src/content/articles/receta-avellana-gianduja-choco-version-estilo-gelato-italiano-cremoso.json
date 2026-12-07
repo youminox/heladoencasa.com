@@ -4,131 +4,115 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-version-estilo-gelato-italiano-cremoso/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta gelato de avellana gianduja versión gelato italiano sin cristales",
   "title": "Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales",
-  "seoTitle": "Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales: receta casera paso a paso de gelato de avellana gianduja (versión gelato italiano sin cristales) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de gelato de avellana gianduja (versión gelato italiano sin cristales) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales | heladoencasa.com",
+  "metaDescription": "Prepara gelato italiano de avellana gianduja sin cristales: ajusta grasa, leche en polvo, dextrosa y overrun en Ninja CREAMi o Cuisinart ICE-100.",
+  "excerpt": "Descubre cómo formular un gelato de avellana gianduja estilo italiano sin cristales de hielo, controlando el overrun, la leche en polvo y la temperatura de servicio.",
+  "quickAnswer": "Para conseguir gelato gianduja estilo italiano sin cristales, limita la grasa total al **8–10 %**, añade **40 g/L** de leche en polvo descremada y **45 g/L** de dextrosa, madura **12 horas** a **4 °C** y manteca con bajo *overrun* usando la paleta de gelato o el modo **Gelato**.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Side-profile countertop photograph highlighting height clearance under kitchen cabinets: rich artisan scoop of Gelato de Avellana Gianduja served in a chilled bowl with garnish, beside a marble dessert station with insulated double-wall storage containers, crisp natural morning kitchen window daylight with soft shadows. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales' (receta gelato de avellana gianduja versión gelato italiano sin cristales) for heladoencasa.com, featuring equipment in terracotta copper accent with matte slate body, inside a bright contemporary apartment with minimalist decor, warm afternoon daylight with crisp metallic and fabric textures. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de gelato de avellana gianduja (versión gelato italiano sin cristales) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "El gelato italiano auténtico se distingue del ice cream americano por tres cifras concretas: menos grasa láctea (**6–8 %**), apenas un **20–30 %** de aire incorporado (*overrun*) y una temperatura de servicio más cálida, entre **-12 °C** y **-14 °C**. Adaptar el sabor gianduja a este estándar requiere frenar la formación de microcristales de hielo sin recurrir a montañas de crema pesada, una técnica clave dentro de las [recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales (Ninja CREAMi vs Cuisinart)"
+      "text": "Ingeniería de sólidos para eliminar cristales de hielo"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "En el gelato gianduja, la pasta de avellana aporta su propia grasa vegetal, por lo que si añades demasiada nata para batir el resultado será pastoso en boca y opacará el aroma del fruto seco. Al reducir la nata y compensar con **40 g** de leche en polvo descremada más **45 g** de dextrosa por litro, las proteínas lácteas capturan el agua libre y bajan el punto de congelación. Este equilibrio técnico es muy similar al que aplicamos para lograr suavidad pura en el [gelato de fresa natural sin cristales](/recetas-de-helados-cremosos-y-gelatos/receta-fresa-natural-cremosa-version-estilo-gelato-italiano-cremoso/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Parámetro físico",
+        "Gelato Italiano Gianduja",
+        "Ice Cream Convencional"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "220 ml leche + 120 ml nata + 60 g crema avellana + 45 g azúcar + cacao",
-          "24 h a -18 °C + 2–3 min (Gelato)",
-          "2 a 3 bolas por pinta"
+          "Porcentaje de grasa total",
+          "8–10 % (incluyendo avellana)",
+          "14–18 % (principalmente nata)"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Gelato)",
-          "4 a 5 bolas por vaso XL"
+          "Aire incorporado (Overrun)",
+          "20–30 % (denso y elástico)",
+          "45–60 % (ligero y esponjoso)"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "520 ml leche + 300 ml nata + 150 g pasta avellana + 110 g azúcar + 20 g cacao",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Sólidos no grasos lácteos",
+          "10–11 % (leche en polvo extra)",
+          "7–8 %"
+        ],
+        [
+          "Temperatura ideal de servicio",
+          "-12 °C a -14 °C",
+          "-16 °C a -18 °C"
         ]
-      ]
+      ],
+      "caption": "Perfil técnico: Gelato Gianduja Italiano vs Ice Cream Americano"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar el exceso de aire según tu máquina"
     },
     {
       "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      "variant": "fabricante",
+      "text": "Selección de paleta y velocidad de giro",
+      "title": "La paleta plana marca la diferencia en la ICE-100"
+    },
+    {
+      "type": "p",
+      "text": "La **Cuisinart ICE-100** incluye dos paletas intercambiables: una con aspas inclinadas para helado aireado y una paleta plana diseñada específicamente para gelato, que raspa las paredes sin batir aire en exceso. Si usas la **Ninja CREAMi NC301** o **NC501**, selecciona siempre **Gelato** y evita repetir ciclos **Re-Spin** innecesarios, igual que al buscar la textura elástica del [dulce de leche estilo gelato italiano](/recetas-de-helados-cremosos-y-gelatos/receta-dulce-de-leche-argentino-version-estilo-gelato-italiano-cremoso/)."
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Gelato. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Claves para un acabado sedoso y elástico en boca"
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "**Pasteurización suave a 82 °C:** Calentar la base con una pizca de goma tara o xantana (**1.5 g/L**) activa el estabilizante y atrapa el agua libre antes de congelar.",
+        "**Reposo en frío de 12 horas:** La maduración prolongada permite que la manteca de cacao y las proteínas se alineen, reduciendo el tamaño de los cristales a menos de **25 micras**.",
+        "**Atemperado previo al servicio:** Si guardaste el gelato a **-18 °C**, pásalo al compartimento del refrigerador **15 minutos** antes de servir para que alcance los **-13 °C** y recupere su brillo elástico.",
+        "**Tostado fresco de la avellana:** Tostar las avellanas **12 minutos** a **150 °C** antes de triturarlas libera aceites aromáticos que suavizan la percepción térmica en el paladar."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Deseas saber qué máquina ofrece mejor control de overrun para gelato italiano en tu cocina? Consulta al Asesor IA o revisa las tarjetas de Amazon integradas en esta página para consultar disponibilidad actual."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Gelato de Avellana Gianduja: Versión Gelato Italiano Sin Cristales sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Por qué lleva leche en polvo descremada un gelato artesanal?",
+      "a": "La leche en polvo descremada aporta proteínas y lactosa sin añadir agua extra. Estas proteínas absorben el agua libre de la leche entera y evitan que forme cristales duros al congelarse, dando esa masticabilidad densa del gelato italiano."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Qué hago si mi gelato queda con textura espumosa en lugar de densa?",
+      "a": "Significa que la crema tiene un exceso de aire batido o que la base no maduró suficiente tiempo. En la Cuisinart ICE-100 cambia a la paleta de gelato y en la Ninja CREAMi asegúrate de usar el modo Gelato y no el de Lite Ice Cream."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Es indispensable hacer la pasta de avellana casera o sirve la comprada?",
+      "a": "Para lograr una pasta fluida en casa necesitas un procesador potente que triture avellanas tibias durante **5 a 8 minutos** hasta liberar su aceite. Si prefieres rapidez, puedes comprar pasta pura al **100 %** lista para usar."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-como-conservar-suave-en-congelador/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-menta-granizada-chips-paso-a-paso-ninja-creami-y-cuisinart/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-menta-granizada-chips-version-estilo-gelato-italiano-cremoso/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-chocolate-belga-intenso-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-fresa-natural-cremosa-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-fresa-natural-cremosa-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-dulce-de-leche-argentino-version-estilo-gelato-italiano-cremoso/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-avellana-gianduja-choco-version-estilo-gelato-italiano-cremoso.webp"
 }

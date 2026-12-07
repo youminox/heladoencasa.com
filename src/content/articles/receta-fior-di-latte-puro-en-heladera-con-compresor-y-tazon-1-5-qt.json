@@ -4,131 +4,133 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-fior-di-latte-puro-en-heladera-con-compresor-y-tazon-1-5-qt/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta gelato fior di latte clásico italiano adaptación para tazón 1.5 qt y compresor ice-100",
   "title": "Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100",
-  "seoTitle": "Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100 | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100: receta casera paso a paso de gelato fior di latte clásico italiano (adaptación para tazón 1.5 qt y compresor ice-100) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de gelato fior di latte clásico italiano (adaptación para tazón 1.5 qt y compresor ice-100) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100 | heladoencasa.com",
+  "metaDescription": "Cómo adaptar el gelato fior di latte a heladera con tazón 1.5 Qt (Cuisinart ICE-21, ICE-70) y compresor ICE-100 con control exacto de aireación.",
+  "excerpt": "Aprende a adaptar el gelato fior di latte a tazón de 1.5 Qt (Cuisinart ICE-21, ICE-70) y compresor ICE-100 controlando el overrun y la temperatura.",
+  "quickAnswer": "Para adaptar el fior di latte a tazón de 1.5 Qt o compresor ICE-100 limita la base a 950 ml, enfríala previamente a 4 °C durante 12 horas y utiliza la paleta de gelato (baja aireación) en la ICE-100 o el modo Gelato en la ICE-70 hasta alcanzar consistencia densa en 20 a 35 minutos.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Overhead flat-lay knolling view showcasing the ice cream maker, compatible pints and fresh ingredients (35mm lens): rich artisan scoop of Gelato Fior di Latte Clásico Italiano served in a chilled bowl with garnish, next to an open apartment freezer drawer showing pint and bowl space clearance, warm golden-hour afternoon sunlight illuminating natural wood and quartz. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Top-down flat-lay knolling arrangement with accessories: realistic scene illustrating 'Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100' (receta gelato fior di latte clásico italiano adaptación para tazón 1.5 qt y compresor ice-100) for heladoencasa.com, featuring equipment in olive sage green with anodized silver accents, on a matte dark-gray technical mat with measuring tools nearby, high-clarity editorial studio-natural illumination. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de gelato fior di latte clásico italiano (adaptación para tazón 1.5 qt y compresor ice-100) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Pasar una fórmula pensada para congelación estática a una heladera de mantecado continuo cambia por completo la dinámica del aire y la temperatura. En máquinas como la **Cuisinart ICE-100** con compresor integrado o los modelos de tazón pre-congelado de **1.5 Qt (1.4 litros)** como la **Cuisinart ICE-21** y la **ICE-70**, el **gelato fior di latte** se congela mientras gira, exigiendo un control estricto del frío previo para no incorporar demasiado aire. Descubre más adaptaciones en nuestro [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100 (Ninja CREAMi vs Cuisinart)"
+      "text": "Ajuste de volumen y aireación (overrun) en Cuisinart ICE-100 y 1.5 Qt"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Un error habitual al usar la **Cuisinart ICE-21** o **ICE-100** es verter la base tibia o llenar el tazón hasta el borde. Como el batido incorpora aire de forma progresiva, el volumen aumenta entre un **20 % y 30 %** en gelato y hasta un **45 %** en helado americano; por eso, en un tazón de **1.5 Qt (1.4 litros)** conviene limitar la mezcla líquida a **900–950 ml**. La **Cuisinart ICE-100** incluye dos paletas diferenciadas: la **paleta de gelato** empuja la crema contra las paredes frías reduciendo el *overrun* para lograr densidad artesanal, algo clave tanto en lácteos puros como en nuestra guía de [avellana gianduja en tazón 1.5 Qt y compresor ICE-100](/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-en-heladera-con-compresor-y-tazon-1-5-qt/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Parámetro / Ingrediente",
+        "Cuisinart ICE-21 / ICE-70 (1.5 Qt)",
+        "Cuisinart ICE-100 (Compresor)"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "260 ml leche entera fresca + 120 ml nata + 65 g azúcar + 20 g leche en polvo",
-          "24 h a -18 °C + 2–3 min (Gelato)",
-          "2 a 3 bolas por pinta"
+          "Leche entera + crema (ratio 4:1)",
+          "640 ml leche + 160 ml crema",
+          "640 ml leche + 160 ml crema"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Gelato)",
-          "4 a 5 bolas por vaso XL"
+          "Leche en polvo descremada",
+          "42 g",
+          "42 g"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "650 ml leche entera + 300 ml nata + 160 g azúcar + 45 g leche en polvo",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Sacarosa + dextrosa",
+          "95 g + 35 g",
+          "95 g + 35 g"
+        ],
+        [
+          "Preparación del tazón",
+          "Congelar tazón 24 h a -18 °C",
+          "Sin pre-congelar; enciende 5 min antes"
+        ],
+        [
+          "Paleta / Modo recomendado",
+          "Paleta estándar (ICE-70 en modo Gelato)",
+          "Paleta específica de Gelato (baja aireación)"
+        ],
+        [
+          "Tiempo de mantecado estimado",
+          "18 a 22 minutos",
+          "28 a 35 minutos en tandas seguidas"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Fórmula adaptada a 950 ml de base líquida para tazón 1.5 Qt y Cuisinart ICE-100"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100"
+      "text": "Protocolo de mantecado para evitar escarcha en las paredes"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Pre-enfriado obligatorio a 4 °C",
+          "text": "Refrigera la base madurada un mínimo de **6 a 12 horas** antes de usar la heladera; si entra a **12 °C** o más, el tazón de la **ICE-21** perderá capacidad frigorífica antes de cuajar el centro."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Arranque en marcha antes de verter",
+          "text": "Enciende la **Cuisinart ICE-100** o **ICE-70** antes de echar el líquido para que la mezcla no se pegue formando una costra de hielo en la pared del cilindro."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Gelato. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Extracción en pico suave (-5 °C)",
+          "text": "Detén el batido cuando el fior di latte adquiera cuerpo de merengue denso y transfiérelo a un recipiente hermético pre-enfriado para **2 horas** de endurecimiento en el congelador."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Ventaja térmica del compresor frente al tazón de 24 horas"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "p",
+      "text": "Mientras la **ICE-21** y la **ICE-70** ofrecen una sola tanda por ciclo de congelación del tazón, el compresor de la **Cuisinart ICE-100** mantiene temperatura constante para encadenar dos o tres sabores distintos en la misma tarde. Si prefieres alternar entre mantecado tradicional y triturado en vaso, compara ambos flujos en la receta de [cheesecake con frutos rojos paso a paso para Ninja CREAMi y Cuisinart](/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-paso-a-paso-ninja-creami-y-cuisinart/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "En la **Cuisinart ICE-100**, no dejes la máquina batiendo más allá de los **35–40 minutos** buscando firmeza de bola dura: el gelato auténtico debe salir cremoso para terminar de estabilizarse en un recipiente tapado dentro del freezer.",
+      "title": "Cuándo detener el compresor de la ICE-100"
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Revisa las especificaciones y disponibilidad actual de la **Cuisinart ICE-100**, **ICE-70** y **ICE-21** en las tarjetas de Amazon de esta página, o consulta con el Asesor IA qué sistema se adapta mejor al espacio de tu cocina."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Gelato Fior di Latte Clásico Italiano: Adaptación para Tazón 1.5 Qt y Compresor ICE-100 sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Qué paleta debo montar en la Cuisinart ICE-100 para el fior di latte?",
+      "a": "Para obtener una textura de gelato italiano denso y poco aireado, utiliza siempre la paleta de gelato en la Cuisinart ICE-100. La paleta de helado incorpora más aire (overrun) y vuelve el fior di latte más ligero y esponjoso."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Por qué mi base no espesa en la Cuisinart ICE-21 tras 20 minutos?",
+      "a": "Si escuchas la mezcla líquida chapotear a los 20 minutos, la base no estaba lo bastante fría (por encima de 6 °C) o el tazón no permaneció 24 horas en el fondo del congelador a -18 °C. Enfría la mezcla en nevera antes de intentarlo."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Puedo hacer dos tandas seguidas de gelato en la Cuisinart ICE-100?",
+      "a": "Sí, solo debes limpiar y secar el recipiente desmontable de 1.5 Qt y dejar reposar el compresor unos 10 minutos antes de iniciar la segunda tanda para proteger el motor."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-version-estilo-gelato-italiano-cremoso/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-en-heladera-con-compresor-y-tazon-1-5-qt/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-paso-a-paso-ninja-creami-y-cuisinart/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-en-heladera-con-compresor-y-tazon-1-5-qt/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-paso-a-paso-ninja-creami-y-cuisinart/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-en-heladera-con-compresor-y-tazon-1-5-qt/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-fior-di-latte-puro-en-heladera-con-compresor-y-tazon-1-5-qt.webp"
 }

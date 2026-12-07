@@ -4,155 +4,128 @@
   "path": "/maquinas-para-gelato-sorbete-y-soft-serve/granizados-slushi-y-cocteles-cuantas-porciones-y-tiempo-toma/",
   "isPillar": false,
   "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "granizados slushi, frappés y cócteles helados porciones reales y tiempo de preparación",
   "title": "Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación",
-  "seoTitle": "Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación | HeladoEnCasa.com",
-  "metaDescription": "Guía y comparativa de Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación en Amazon EE. UU.: precio (US$219–$329 · 4–8 vasos), tiempo (0h (SLUSHi) o 24h (Deluxe)), espacio en congelador y repuestos compatibles.",
-  "excerpt": "Análisis completo de Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación: precio, porciones, tiempo, espacio en congelador y vasos/tazones compatibles.",
-  "quickAnswer": "En nuestro análisis de Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación, el rango es US$219–$329 · 4–8 vasos con un tiempo de 0h (SLUSHi) o 24h (Deluxe) y un requerimiento de freezer de 0 cm³ (FS301) o 4.7\" (NC501). En repuestos utiliza Vasos XL 24 oz o Jarra 88 oz, siendo nuestra recomendación principal Ninja SLUSHi FS301 + Ninja Deluxe NC501.",
-  "readingMinutes": 7,
+  "seoTitle": "Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación | heladoencasa.com",
+  "metaDescription": "Calcula cuántas porciones reales rinden y cuánto tiempo toman los granizados slushi, frappés y cócteles en Ninja CREAMi, SLUSHi y Cuisinart.",
+  "excerpt": "Desglose exacto de mililitros útiles, vasos servidos por tanda y tiempos de espera frente a procesado activo según cada máquina de helados y granizados.",
+  "quickAnswer": "Un vaso de **Ninja CREAMi NC301** (**473 ml / 16 oz**) rinde **2 vasos cortos** tras **24 horas** de congelado y **3 minutos** de procesado, mientras que la **Deluxe NC501** sube a **709 ml (24 oz)** con opción **Dual-Processing** para la mitad superior. Con compresor, **Ninja SLUSHi** entrega granizados listos en **15–45 minutos** sin espera previa, y **Cuisinart ICE-30BC** alcanza **2 litros** en **25 minutos**.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Bright sunlit dining counter composition with chilled glass bowls and spoons: fresh homemade Granizados Slushi, Frappés y Cócteles Helados plated in chilled bowls next to a modern countertop ice cream maker, on a minimalist Scandinavian kitchen counter next to fresh berries, mango slices and mint, warm golden-hour afternoon sunlight illuminating natural wood and quartz. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación' (granizados slushi, frappés y cócteles helados porciones reales y tiempo de preparación) for heladoencasa.com, featuring equipment in deep navy blue with satin metallic trim, on a solid oak workbench in a tidy modern home space, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Evaluar **Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación** con datos medibles evita comprar un equipo demasiado grande para tu congelador o un repuesto que no encaja. En esta guía para **Amazon Estados Unidos (`amazon.com`)** desglosamos el **precio y porciones reales (US$219–$329 · 4–8 vasos)**, el **tiempo de preparación (0h (SLUSHi) o 24h (Deluxe))**, el **espacio que ocupa en el congelador (0 cm³ (FS301) o 4.7\" (NC501))** y los **vasos, tapas o tazones compatibles (Vasos XL 24 oz o Jarra 88 oz)**."
+      "text": "Calcular mal el rendimiento de un vaso de helado casero suele terminar con la mitad de los invitados esperando o con restos derretidos imposibles de volver a servir. Para planificar con exactitud litros y minutos, revisa antes los formatos disponibles en nuestra [guía general de máquinas para gelato y sorbete](/maquinas-para-gelato-sorbete-y-soft-serve/)."
     },
     {
       "type": "h2",
-      "text": "Análisis técnico: precio, porciones, tiempo y espacio en el congelador"
+      "text": "Rendimiento neto por vaso y expansión real de la bebida"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Modelo",
+        "Volumen útil por tanda",
+        "Vasos de 250 ml servidos",
+        "Espera previa en freezer",
+        "Tiempo activo en máquina"
+      ],
+      "rows": [
+        [
+          "Ninja CREAMi NC301 / NC300",
+          "473 ml (16 oz)",
+          "2 vasos medianos",
+          "24 horas",
+          "2–3 minutos"
+        ],
+        [
+          "Ninja CREAMi Deluxe NC501",
+          "709 ml (24 oz)",
+          "3 vasos medianos",
+          "24 horas",
+          "3–5 minutos"
+        ],
+        [
+          "Ninja SLUSHi",
+          "Hasta 1.8 litros útiles",
+          "6 a 7 vasos",
+          "0 horas (compresor)",
+          "15–45 minutos"
+        ],
+        [
+          "Cuisinart ICE-21",
+          "1.4 litros (máx. 1 L base)",
+          "4 a 5 vasos",
+          "16–24 horas",
+          "20 minutos"
+        ],
+        [
+          "Cuisinart ICE-30BC",
+          "2.0 litros (máx. 1.5 L base)",
+          "6 a 7 vasos",
+          "16–24 horas",
+          "25 minutos"
+        ]
+      ],
+      "caption": "Porciones reales y tiempos totales según modelo de máquina"
+    },
+    {
+      "type": "h2",
+      "text": "Tiempos de preparación: planificación 24h frente a respuesta inmediata"
     },
     {
       "type": "p",
-      "text": "Al revisar **Ninja SLUSHi FS301 + Ninja Deluxe NC501**, conviene separar dos métricas que a menudo confunden en las reseñas rápidas: el volumen nominal del recipiente frente a las bolas reales servidas, y el tiempo activo de batido frente a las horas de congelación previa. Con un rango ubicado en **US$219–$329 · 4–8 vasos** y un tiempo de **0h (SLUSHi) o 24h (Deluxe)**, esta selección responde exactamente a las exigencias domésticas actuales."
+      "text": "La diferencia operativa entre un sistema **CREAMi** y uno de compresor radica en cuándo ocurre el trabajo térmico. Con una **Ninja CREAMi NC301** o **NC501**, puedes dejar **4 tarrinas** preparadas el día anterior y servir frappés o cócteles en **3 minutos** exactos por vaso al momento de la visita. En cambio, **Ninja SLUSHi** elimina la previsión de **24 horas**, pero te pide entre **15 y 45 minutos** de espera activa mientras el compresor enfría la bebida desde temperatura de nevera, un esquema similar al que explicamos en [porciones y tiempos en açaí y smoothie bowls](/maquinas-para-gelato-sorbete-y-soft-serve/acai-bowls-y-smoothie-bowls-cuantas-porciones-y-tiempo-toma/)."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Llena solo hasta la marca máxima**: en **Cuisinart ICE-21** e **ICE-30BC**, el líquido no debe superar dos tercios del tazón para dar espacio a la expansión del hielo.",
+        "**Congela bases en rotación**: con **4 vasos de 24 oz** de la **NC501**, acumulas casi **2.8 litros** listos para triturar en menos de **15 minutos** totales.",
+        "**Controla la temperatura de partida**: introducir jugos a **4 °C** reduce en **10 minutos** el ciclo de la **Ninja SLUSHi** frente a bebidas a temperatura ambiente.",
+        "**Calcula la dilución en cócteles**: al servir en copa fría, cada porción de **250 ml** mantiene su espesor unos **12–15 minutos** antes de separarse."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo aprovechar Dual-Processing para porciones individuales"
     },
     {
       "type": "callout",
       "variant": "etiqueta",
-      "title": "Resumen Técnico para Comprar en Amazon: Ninja SLUSHi FS301",
-      "text": "• Precio y porciones reales: US$219–$329 · 4–8 vasos.\n• Tiempo de preparación y espera: 0h (SLUSHi) o 24h (Deluxe).\n• Espacio en el congelador: 0 cm³ (FS301) o 4.7\" (NC501).\n• Vasos, tapas y repuestos compatibles: Vasos XL 24 oz o Jarra 88 oz."
-    },
-    {
-      "type": "h2",
-      "text": "Tabla comparativa en Amazon EE. UU.: Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación"
-    },
-    {
-      "type": "p",
-      "text": "Compara nuestra recomendación principal frente a los tres formatos de referencia en Amazon Estados Unidos:"
-    },
-    {
-      "type": "table",
-      "caption": "Comparativa de precio, porciones, tiempo, freezer y compatibilidad para Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación",
-      "headers": [
-        "Modelo / Producto en Amazon",
-        "Precio y Porciones",
-        "Tiempo Total vs Activo",
-        "Espacio en Freezer y Repuestos"
-      ],
-      "rows": [
-        [
-          "**Selección Principal: Ninja SLUSHi FS301**",
-          "US$219–$329 · 4–8 vasos",
-          "0h (SLUSHi) o 24h (Deluxe)",
-          "0 cm³ (FS301) o 4.7\" (NC501) · Vasos XL 24 oz o Jarra 88 oz"
-        ],
-        [
-          "**Cuchilla 16 oz: [Ninja CREAMi NC301](/resenas-maquinas-de-helado/ninja-creami-nc301-resena-precio-porciones-espacio-freezer/)**",
-          "~US$189 · 2–3 bolas por vaso (16 oz)",
-          "24 h freezer + 2–3 min spin",
-          "4.4\"×4.5\" · Vasos 16 oz (4 muescas NC299/300/301)"
-        ],
-        [
-          "**Económica Tazón: [Cuisinart ICE-21P1](/resenas-maquinas-de-helado/cuisinart-ice-21p1-resena-precio-porciones-espacio/)**",
-          "~US$69 · 6–8 bolas por lote (1.5 Qt)",
-          "24 h tazón + 20 min batido",
-          "7.5\"×6.2\" · Tazón repuesto ICE-21RFB"
-        ],
-        [
-          "**Compresor 0 Freezer: [Cuisinart ICE-100](/resenas-maquinas-de-helado/cuisinart-ice-100-compresor-resena-gelato-helado-sin-freezer/)**",
-          "~US$289 · 6–8 bolas seguidas (1.5 Qt)",
-          "0 h freezer + 40–50 min",
-          "0 cm³ en congelador · 2 paletas (gelato e ice cream)"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Compatibilidad de vasos, tapas, tazones y recetas recomendadas"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Repuestos sin margen de error:** respeta la compatibilidad exacta **Vasos XL 24 oz o Jarra 88 oz**. Puedes comprobar el código impreso bajo la máquina en nuestra **[guía de compatibilidad de vasos y tazones](/guia-compatibilidad-vasos-tazones-y-repuestos/guia-compatibilidad-vasos-tapas-ninja-creami-nc301-nc501-breeze-swirl/)**.",
-        "**Multiplica sabores desde el primer envío:** sumar un pack extra de pintas o un segundo tazón te permite tener listos a la vez un **[helado cremoso de vainilla](/recetas-de-helados-cremosos-y-gelatos/receta-helado-vainilla-cremoso-ninja-cuisinart/)**, un **[sorbete de mango 100% fruta](/recetas-de-sorbetes-y-frutas-naturales/receta-sorbete-mango-natural-cremoso-ninja-cuisinart/)** y un **[helado proteico sin cristales](/helados-saludables-proteicos-keto-y-sin-lactosa/receta-helado-proteico-vainilla-chocolate-ninja-creami/)**.",
-        "**Conservación sin quemadura por frío:** si bates tandas grandes en tazón o compresor, traslada el sobrante a contenedores térmicos estrechos tipo Tovolo o SUMO."
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "3 pasos para acertar al comprar en Amazon EE. UU."
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mide el cajón o estante de tu congelador",
-          "text": "Confirma que dispones del volumen requerido (0 cm³ (FS301) o 4.7\" (NC501)) y que tu freezer enfría a -18 °C (0 °F) para que la congelación sea homogénea."
-        },
-        {
-          "name": "Verifica el enlace directo en nuestras tarjetas Amazon",
-          "text": "Consulta el precio del día, cupones activos y reseñas verificadas haciendo clic en las tarjetas de producto integradas en esta página."
-        },
-        {
-          "name": "Añade vasos extra o estabilizante en el mismo carrito",
-          "text": "Incluye Vasos XL 24 oz o Jarra 88 oz (y opcionalmente goma guar o alulosa si haces recetas ligeras/keto) para sacar todo el provecho desde el primer día."
-        }
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "aviso",
-      "title": "Nota sobre voltaje eléctrico si compras desde Latinoamérica (220V)",
-      "text": "Las máquinas vendidas en Amazon Estados Unidos funcionan a 110–120V / 60Hz. Si en tu país la red es de 220V, necesitarás un transformador reductor adecuado: ~100W para Cuisinart ICE-21, ~300W para compresor ICE-100 y ~1,500W para Ninja CREAMi (800W de pico motor)."
+      "text": "La función **Dual-Processing** exclusiva de la **Ninja CREAMi Deluxe NC501** permite seleccionar **Top** para procesar únicamente la mitad superior (**355 ml**, equivalente a una copa generosa de cóctel o frappé) y dejar intacta la mitad inferior en el congelador para el día siguiente.",
+      "title": "Modo Top y Bottom en vasos de 709 ml"
     },
     {
       "type": "cta",
-      "text": "¿Tienes dudas entre dos modelos o quieres verificar si unos vasos específicos le sirven a tu máquina? Pregúntale en vivo a nuestro Asesor IA."
+      "text": "Compara los formatos disponibles y consulta precios vigentes en las tarjetas de Amazon de esta página, o pregunta al Asesor IA cuántos vasos extra necesitas para tu hogar."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cuál es el precio y rendimiento de Granizados Slushi, Frappés y Cócteles Helados: Porciones Reales y Tiempo de Preparación en Amazon EE. UU.?",
-      "a": "El rango habitual se sitúa en US$219–$329 · 4–8 vasos, con un tiempo de preparación de 0h (SLUSHi) o 24h (Deluxe)."
+      "q": "¿Para cuántas personas alcanza una pinta de 16 oz de granizado en la NC301?",
+      "a": "Una sola tarrina de 16 oz (473 ml) en la Ninja CREAMi NC301 rinde dos vasos cortos de granizado o un frappé grande de cafetería. Para familias o reuniones frecuentes, conviene contar con un pack adicional de cuatro vasos o elegir la Deluxe NC501 de 24 oz."
     },
     {
-      "q": "¿Cuánto espacio ocupa realmente en el congelador?",
-      "a": "Requiere 0 cm³ (FS301) o 4.7\" (NC501). Ten en cuenta que debes colocar vasos y tazones en superficie plana y nunca en la puerta del congelador."
+      "q": "¿Por qué la Ninja SLUSHi tarda entre 15 y 45 minutos según la receta?",
+      "a": "Depende del contenido de azúcar y de la temperatura inicial del líquido. Refrescos o jugos fríos de nevera alcanzan textura slushi en unos 15–20 minutos, mientras que mezclas con alcohol o café recién enfriado pueden requerir hasta 40–45 minutos."
     },
     {
-      "q": "¿Qué vasos, tapas o tazones de repuesto son compatibles?",
-      "a": "La compatibilidad exacta corresponde a: Vasos XL 24 oz o Jarra 88 oz. Revisa siempre el código de serie debajo de tu equipo antes de pedir repuestos."
-    },
-    {
-      "q": "¿Los enlaces de esta página tienen garantía de Amazon Estados Unidos?",
-      "a": "Sí. Nuestros botones enlazan directamente a listados en Amazon.com (código heladoencasa-20) con selector automático a Amazon.es (heladoencasa-21) si navegas desde España."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Accessories",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Puedo hacer dos sabores seguidos de cóctel en la Cuisinart ICE-21?",
+      "a": "No de inmediato: tras batir 20 minutos, el tazón de la Cuisinart ICE-21 pierde su carga de frío y necesita volver al congelador al menos 16 horas, a menos que compres un segundo tazón de repuesto."
     }
   ],
   "related": [
-    "/maquinas-para-gelato-sorbete-y-soft-serve/",
-    "/maquinas-para-gelato-sorbete-y-soft-serve/sorbete-100-fruta-natural-kit-completo-vasos-e-ingredientes/",
-    "/maquinas-para-gelato-sorbete-y-soft-serve/soft-serve-cono-en-casa-mejores-maquinas-amazon/",
-    "/maquinas-para-gelato-sorbete-y-soft-serve/soft-serve-cono-en-casa-ninja-creami-vs-cuisinart/"
+    "/maquinas-para-gelato-sorbete-y-soft-serve/helado-keto-sin-azucar-kit-completo-vasos-e-ingredientes/",
+    "/maquinas-para-gelato-sorbete-y-soft-serve/frozen-yogurt-casero-con-compresor-vs-tazon/",
+    "/maquinas-para-gelato-sorbete-y-soft-serve/acai-bowls-y-smoothie-bowls-mejores-maquinas-amazon/",
+    "/maquinas-para-gelato-sorbete-y-soft-serve/acai-bowls-y-smoothie-bowls-cuantas-porciones-y-tiempo-toma/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/granizados-slushi-y-cocteles-cuantas-porciones-y-tiempo-toma.webp"
 }

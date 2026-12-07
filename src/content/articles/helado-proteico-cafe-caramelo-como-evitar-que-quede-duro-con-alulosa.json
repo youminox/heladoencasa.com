@@ -4,131 +4,128 @@
   "path": "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cafe-caramelo-como-evitar-que-quede-duro-con-alulosa/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "helado proteico de café y caramelo cómo evitar que endurezca usando alulosa y goma guar",
   "title": "Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar",
-  "seoTitle": "Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar: guía nutricional y receta práctica de helado proteico de café y caramelo (cómo evitar que endurezca usando alulosa y goma guar).",
-  "quickAnswer": "Para aplicar con éxito Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta guía nutricional y receta práctica de helado proteico de café y caramelo (cómo evitar que endurezca usando alulosa y goma guar) para lograr textura suave sin cristales.",
+  "seoTitle": "Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar | heladoencasa.com",
+  "metaDescription": "Evita que tu helado proteico de café y caramelo quede duro como piedra usando dosis exactas de alulosa y goma guar en Ninja CREAMi.",
+  "excerpt": "Aprende a dosificar alulosa y goma guar en tu helado proteico de café y caramelo para evitar bloques duros y obtener cremosidad real en vasos de 16 oz y 24 oz.",
+  "quickAnswer": "Para evitar que el helado proteico de café y caramelo endurezca, sustituye el eritritol por **28–32 g de alulosa** y añade **0.8–1 g de goma guar** por pinta de **473 ml**. La alulosa reduce el punto de congelación igual que el azúcar real y la goma guar inmoviliza el agua libre, permitiendo cucharear tras recongelar sin dañar la cuchilla de la Ninja CREAMi.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Macro close-up gastronomic shot with shallow depth of field (85mm f/2.8 lens): creamy healthy low-sugar homemade scoop of Helado Proteico de Café y Caramelo on a minimalist bright kitchen table, next to an open apartment freezer drawer showing pint and bowl space clearance, cozy warm evening dessert bar lighting with natural contrast. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar' (helado proteico de café y caramelo cómo evitar que endurezca usando alulosa y goma guar) for heladoencasa.com, featuring equipment in terracotta copper accent with matte slate body, in a well-organized domestic utility area with natural plants nearby, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **guía nutricional y receta práctica de helado proteico de café y caramelo (cómo evitar que endurezca usando alulosa y goma guar)** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Sacar una tarrina de café y caramelo alta en proteínas del congelador a **-18 °C** suele traducirse en un bloque sólido imposible de cucharear sin forzar la cuchilla. Al eliminar el azúcar tradicional y la grasa de la crema entera, el agua libre de la leche descremada o bebida vegetal se cristaliza en una malla rígida; combinar **alulosa** con una microdosis de **goma guar** resuelve esa dureza estructural desde la formulación previa y protege el motor de **800 W** de tu [guía de helados proteicos y keto](/helados-saludables-proteicos-keto-y-sin-lactosa/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar (Ninja CREAMi vs Cuisinart)"
-    },
-    {
-      "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Por qué la alulosa y la goma guar cambian el punto de congelación del café proteico"
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Ingrediente funcional",
+        "Dosis vaso 16 oz (473 ml)",
+        "Dosis vaso XL 24 oz (709 ml)",
+        "Función técnica en la mezcla"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "300 ml leche + 45 ml espresso + 32 g proteína caramelo/vainilla + goma guar",
-          "24 h a -18 °C + 2–3 min (Lite Ice Cream)",
-          "2 a 3 bolas por pinta"
+          "Alulosa en polvo o líquida",
+          "28–32 g (2 cdas.)",
+          "42–48 g (3 cdas.)",
+          "Deprime el punto de congelación como la sacarosa sin aportar carbohidratos netos"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Lite Ice Cream)",
-          "4 a 5 bolas por vaso XL"
+          "Goma guar (sin gluten)",
+          "0.8–1.0 g (1/4 cdta.)",
+          "1.2–1.5 g (3/8 cdta.)",
+          "Atrapa agua libre en frío e impide que forme microcristales duros al recongelar"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "720 ml leche + 110 ml café + 75 g proteína + 40 g alulosa + goma guar",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Café espresso o instantáneo disuelto",
+          "60 ml concentrado",
+          "90 ml concentrado",
+          "Aporta sólidos solubles y perfil tostado que equilibra el dulzor suave de la alulosa"
+        ],
+        [
+          "Extracto de caramelo salado + pizca de sal",
+          "3 ml + 0.5 g de sal",
+          "4.5 ml + 0.8 g de sal",
+          "La sal reduce ligeramente la temperatura de fusión y potencia el contraste dulce"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Proporciones recomendadas para vaso de 473 ml (NC301 / NC300) y 709 ml (NC501)"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar"
+      "text": "Protocolo paso a paso para batir sin grumos ni sobrecarga en Ninja CREAMi"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Disuelve primero en líquido templado",
+          "text": "Mezcla 1 cucharadita de café instantáneo en 60 ml de agua tibia y añade la alulosa para garantizar disolución total antes de enfriar."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Hidrata la goma guar con batidor de inmersión",
+          "text": "Agrega la proteína en polvo y la goma guar al final sobre 300 ml de leche fría; procesa 15 segundos con minipimer para evitar cápsulas gelatinosas."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Lite Ice Cream. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Congela en superficie nivelada 24 horas",
+          "text": "Vierte en el vaso de la Ninja CREAMi NC301 o NC299AMZ respetando la línea Max Fill y congela a -18 °C sin inclinaciones."
+        },
+        {
+          "name": "Centrifuga en Lite Ice Cream",
+          "text": "Ejecuta el programa Lite Ice Cream en un solo ciclo; si el centro queda ligeramente suelto, aplica la técnica del chorrito líquido."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "callout",
+      "variant": "tip",
+      "text": "El exceso de goma guar arruina la sensación en boca: superar 1.5 g por pinta vuelve la mezcla elástica y pegajosa. Mide con cuchara rasa o báscula de precisión de 0.1 g, y recuerda que en equipos como la Ninja CREAMi Breeze NC201 conviene no llenar hasta el borde si el café lleva espuma residual.",
+      "title": "Dosificación crítica de hidrocoloides"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "h2",
+      "text": "Recongelado de sobras y diferencias frente a otros edulcorantes keto"
+    },
+    {
+      "type": "p",
+      "text": "A diferencia del eritritol, que recristaliza en escamas arenosas al volver al freezer, la **alulosa** mantiene la tarrina maleable incluso tras **48 horas** de almacenamiento posterior. Si buscas afinar la cremosidad en el primer pase, revisa nuestro [truco Re-Spin para textura sedosa](/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cookies-and-cream-truco-respin-y-leche-para-textura-perfecta/), y si utilizas máquinas de tazón refrigerante o compresor continuo, consulta la [adaptación para tazón Cuisinart y compresor](/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-mango-coco-cremoso-adaptacion-para-tazon-cuisinart-y-compresor/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Quieres comparar qué capacidad de vaso o potencia se adapta mejor a tus tandas semanales? Consulta disponibilidad y especificaciones actualizadas en las tarjetas de Amazon integradas en esta página o pregúntale a nuestro Asesor IA qué modelo Ninja CREAMi o Cuisinart encaja con tu congelador."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado Proteico de Café y Caramelo: Cómo Evitar que Endurezca Usando Alulosa y Goma Guar sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Puedo sustituir la goma guar por goma xantana en esta receta de café y caramelo?",
+      "a": "Sí, la goma xantana funciona como reemplazo directo en la misma proporción de 1/4 de cucharadita por pinta de 473 ml. Sin embargo, la goma guar ofrece mejor hidratación en frío y una sensación menos elástica en mezclas ricas en proteína láctea."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Qué programa de la Ninja CREAMi NC301 debo usar cuando formulo con alulosa?",
+      "a": "El programa Lite Ice Cream gira a mayor velocidad y desciende la cuchilla más lento que Ice Cream clásico, triturando con seguridad mezclas bajas en grasa y azúcar sin forzar el eje del motor de 800 W."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Sirve usar eritritol puro en lugar de alulosa para evitar que endurezca?",
+      "a": "No es recomendable: el eritritol cristaliza en el congelador y deja la tarrina dura como piedra al recongelar. Si solo tienes eritritol, reduce la dosis a la mitad y añade una cucharada de glicerina vegetal alimentaria o queso crema ligero."
     }
   ],
   "related": [
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/",
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-chocolate-avena-truco-respin-y-leche-para-textura-perfecta/",
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-chocolate-avena-variaciones-con-proteina-whey-vs-vegetal/",
-    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-anacardos-caramelo-en-ninja-creami-sin-cristales/"
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-proteico-cookies-and-cream-truco-respin-y-leche-para-textura-perfecta/",
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-mango-coco-cremoso-adaptacion-para-tazon-cuisinart-y-compresor/",
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-vegano-mango-coco-cremoso-truco-respin-y-leche-para-textura-perfecta/",
+    "/helados-saludables-proteicos-keto-y-sin-lactosa/helado-keto-matcha-pistacho-adaptacion-para-tazon-cuisinart-y-compresor/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/helado-proteico-cafe-caramelo-como-evitar-que-quede-duro-con-alulosa.webp"
 }

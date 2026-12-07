@@ -4,131 +4,133 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-matcha-te-verde-japones-paso-a-paso-ninja-creami-y-cuisinart/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta gelado cremoso de té verde matcha receta paso a paso para ninja creami y cuisinart",
   "title": "Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart",
-  "seoTitle": "Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart: receta casera paso a paso de gelado cremoso de té verde matcha (receta paso a paso para ninja creami y cuisinart) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de gelado cremoso de té verde matcha (receta paso a paso para ninja creami y cuisinart) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart | heladoencasa.com",
+  "metaDescription": "Aprende a preparar helado cremoso de té verde matcha paso a paso para Ninja CREAMi y Cuisinart sin grumos ni amargor, con técnica de disolución a 65 °C.",
+  "excerpt": "Receta paso a paso de helado de té verde matcha sin grumos ni amargor, con medidas exactas para Ninja CREAMi 16 oz y Cuisinart 1.5 Qt.",
+  "quickAnswer": "Para evitar grumos y amargor en el helado de matcha, tamiza el polvo y bátelo primero con 50 ml de leche a 65 °C antes de unirlo a la crema y azúcares. Refrigera a 4 °C durante 6 horas y procesa en Ninja CREAMi (modo Ice Cream o Gelato) o durante 20 minutos en Cuisinart.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Detailed close-up focusing on pint locking notches, snap-on lids and double-walled freezer bowl: rich artisan scoop of Gelado Cremoso de Té Verde Matcha served in a chilled bowl with garnish, on a minimalist Scandinavian kitchen counter next to fresh berries, mango slices and mint, clean bright culinary studio daylight highlighting authentic ice cream textures. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart' (receta gelado cremoso de té verde matcha receta paso a paso para ninja creami y cuisinart) for heladoencasa.com, featuring equipment in graphite gray with subtle amber indicator details, in a bright family home interior with clean architectural lines, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de gelado cremoso de té verde matcha (receta paso a paso para ninja creami y cuisinart) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Preparar **helado cremoso de té verde matcha** suele fallar en el primer paso: si viertes el polvo directamente sobre la leche fría, obtendrás grumos amargos flotando; y si lo hierves junto con la nata, las catequinas del té se oxidan volviendo el color verde vibrante en un tono parduzco. Tanto en **Ninja CREAMi** como en **Cuisinart**, la clave está en dispersar el matcha a **65–70 °C** antes de emulsionar la base. Encuentra más bases detalladas en el [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart (Ninja CREAMi vs Cuisinart)"
+      "text": "Ingredientes calibrados y elección del grado de matcha"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Utiliza **matcha culinario premium o ceremonial** de primera cosecha; el té verde molido económico aporta astringencia excesiva y un color apagado. Para una pinta de **16 oz (NC301 / NC300 / NC299AMZ)** se emplean **7 g de matcha** tamizado, mientras que para un tazón de **1.5 Qt (Cuisinart ICE-21 / ICE-70 / ICE-100)** se escala a **15 g**. La combinación de leche entera, nata y azúcar suaviza el perfil vegetal de forma similar a como los lácteos equilibran la acidez en nuestro [helado de cheesecake con frutos rojos paso a paso](/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-paso-a-paso-ninja-creami-y-cuisinart/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Ingrediente",
+        "Ninja CREAMi (1 vaso 16 oz)",
+        "Cuisinart (tazón 1.5 Qt / 950 ml)"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "220 ml leche + 140 ml nata + 8 g matcha ceremonial + 60 g azúcar + 15 g leche polvo",
-          "24 h a -18 °C + 2–3 min (Gelato)",
-          "2 a 3 bolas por pinta"
+          "Té verde matcha tamizado",
+          "7 g (2.5 cucharaditas rasas)",
+          "15 g (2 cucharadas rasas)"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Gelato)",
-          "4 a 5 bolas por vaso XL"
+          "Leche entera fresca",
+          "250 ml",
+          "560 ml"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "520 ml leche + 340 ml nata + 20 g matcha + 150 g azúcar + 30 g leche polvo",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Crema para batir (35 % grasa)",
+          "110 ml",
+          "250 ml"
+        ],
+        [
+          "Azúcar blanco + miel o dextrosa",
+          "45 g azúcar + 15 g dextrosa",
+          "100 g azúcar + 35 g dextrosa"
+        ],
+        [
+          "Leche en polvo descremada",
+          "15 g",
+          "35 g"
+        ],
+        [
+          "Pizca de sal fina",
+          "0.5 g",
+          "1 g"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Proporciones de helado de té verde matcha para Ninja CREAMi (16 oz) y Cuisinart (1.5 Qt)"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart"
+      "text": "Elaboración paso a paso sin grumos ni amargor"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Tamizado y pasta madre de matcha",
+          "text": "Pasa el **matcha** por un colador fino sobre un bol seco. Añade **50 ml de leche tibia a 65 °C** y bate con batidor de bambú (*chasen*) o espumador eléctrico hasta formar una pasta lisa sin puntos secos."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Emulsión con lácteos y azúcares",
+          "text": "Calienta el resto de la leche con los azúcares y la leche en polvo a **70 °C** hasta disolver. Retira del fuego, integra la crema fría y la pasta de matcha, y mezcla con batidora de inmersión **15 segundos**."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Gelato. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Enfriado y procesado en tu máquina",
+          "text": "Refrigera a **4 °C** al menos **6 horas**. En **Ninja CREAMi NC301** o **NC299AMZ**, congela **24 horas** a **-18 °C** y procesa en **Ice Cream** o **Gelato**; en **Cuisinart ICE-21** o **ICE-70**, manteca **20 minutos**."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Diferencias de acabado entre Ninja CREAMi y Cuisinart"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "p",
+      "text": "La **Ninja CREAMi** entrega una textura sumamente compacta y aterciopelada tras el ciclo **Ice Cream** más un **Re-Spin**, resaltando el sabor intenso del té sin diluirlo con aire. Por su parte, la **Cuisinart ICE-70** o la **ICE-30BC** producen un helado más ligero y aireado con un verde pastel brillante, un contraste de densidades similar al que se observa en la receta de [helado de mantequilla de maní y chocolate paso a paso](/recetas-de-helados-cremosos-y-gelatos/receta-mantequilla-mani-chocolate-paso-a-paso-ninja-creami-y-cuisinart/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Guarda la base de matcha refrigerada en un recipiente opaco o cubierto: la exposición prolongada a la luz intensa de la nevera degrada la clorofila y apaga el color verde natural del té antes de congelar.",
+      "title": "Protección del color verde vibrante"
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "Consulta las especificaciones y disponibilidad actual de la **Ninja CREAMi NC301**, **NC299AMZ** y las heladeras **Cuisinart ICE-21**, **ICE-70** e **ICE-30BC** en las tarjetas de Amazon integradas, o pregunta al Asesor IA cuál se ajusta mejor a tu cocina."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Gelado Cremoso de Té Verde Matcha: Receta Paso a Paso para Ninja CREAMi y Cuisinart sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Por qué se forman grumos al mezclar el matcha directamente en la leche fría?",
+      "a": "Porque las partículas de matcha no son solubles en agua; quedan en suspensión. Si no se tamizan y baten primero con un poco de líquido tibio (65 °C), forman cápsulas secas imposibles de romper después."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Sirve el matcha culinario o es obligatorio usar matcha ceremonial?",
+      "a": "Sí, pero conviene usar un 15 % menos de cantidad y tamizarlo doble vez. El matcha de grado culinario alto suele tener un amargor más marcado que resiste muy bien frente a la crema de leche y el azúcar."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Qué programa debo usar en la Ninja CREAMi NC301 para el helado de matcha?",
+      "a": "El programa Ice Cream incorpora algo más de aireación ligera y deja una textura cremosa clásica; el programa Gelato gira con menor intensidad inicial para un cuerpo más denso y sedoso. Ambos funcionan excelente con esta base."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-con-toppings-y-salsas-mix-in/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-como-conservar-suave-en-congelador/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-stracciatella-italiana-paso-a-paso-ninja-creami-y-cuisinart/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-en-heladera-con-compresor-y-tazon-1-5-qt/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-paso-a-paso-ninja-creami-y-cuisinart/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cheesecake-frutos-rojos-en-heladera-con-compresor-y-tazon-1-5-qt/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-mantequilla-mani-chocolate-paso-a-paso-ninja-creami-y-cuisinart/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-matcha-te-verde-japones-paso-a-paso-ninja-creami-y-cuisinart.webp"
 }

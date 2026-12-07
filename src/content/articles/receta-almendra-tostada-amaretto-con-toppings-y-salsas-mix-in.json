@@ -4,131 +4,113 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-almendra-tostada-amaretto-con-toppings-y-salsas-mix-in/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta gelato de almendra tostada versión con toppings, swirl y mix-ins crujientes",
   "title": "Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes",
-  "seoTitle": "Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes: receta casera paso a paso de gelato de almendra tostada (versión con toppings, swirl y mix-ins crujientes) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de gelato de almendra tostada (versión con toppings, swirl y mix-ins crujientes) con pesos exactos para lograr textura suave sin cristales.",
-  "readingMinutes": 6,
+  "seoTitle": "Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes | heladoencasa.com",
+  "metaDescription": "Gelato de almendra tostada con toppings y swirl: cómo integrar praliné, ganache 70% y amaretti en Ninja CREAMi NC301/NC501, NC701 y Cuisinart.",
+  "excerpt": "Convierte tu gelato de almendra tostada y Amaretto en un postre gourmet con praliné crujiente, ganache 70% y galletas amaretti usando Mix-In en CREAMi o veteado en Cuisinart.",
+  "quickAnswer": "Para dar contraste crujiente al gelato de almendra tostada, añade 35 g de praliné picado mediante el ciclo Mix-In en Ninja CREAMi o en el último minuto de Cuisinart, e intercala 50 ml de ganache frío 70% en capas manuales. Usa los compartimentos de la NC701 para decorar conos al servir.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Eye-level realistic home kitchen action photo scooping smooth homemade dessert: rich artisan scoop of Gelato de Almendra Tostada served in a chilled bowl with garnish, beside a marble dessert station with insulated double-wall storage containers, crisp natural morning kitchen window daylight with soft shadows. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes' (receta gelato de almendra tostada versión con toppings, swirl y mix-ins crujientes) for heladoencasa.com, featuring equipment in graphite gray with subtle amber indicator details, beside a neat storage shelf in a sunlit modern room, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de gelato de almendra tostada (versión con toppings, swirl y mix-ins crujientes) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "El perfil floral y tostado del gelato de almendra con Amaretto admite contrastes de textura espectaculares, siempre que los añadidos no dominen el sabor delicado del fruto seco. Incorporar galletas *amaretti* húmedas o caramelo líquido muy caliente derrite los microcristales recién formados y arruina el equilibrio del postre."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes (Ninja CREAMi vs Cuisinart)"
+      "text": "Toppings y salsas diseñadas para realzar la almendra tostada"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "Tres inclusiones funcionan de maravilla sin opacar el Amaretto: **crocante de almendra caramelizada (praliné roto)**, **migas gruesas de galleta amaretti seca** y una **reducción fría de cerezas negras o ganache fluido de chocolate 70 %**. Si preparas la salsa de cereza o chocolate, llévala a **8 °C** antes de vetear para evitar bolsas de hielo derretido en el centro del vaso. Puedes explorar combinaciones equivalentes en la [guía de toppings y mix-ins para coco tostado](/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-con-toppings-y-salsas-mix-in/) o en el [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Topping o Swirl",
+        "Dosis recomendada",
+        "Preparación previa anti-humedad",
+        "Momento de incorporación"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "230 ml leche + 120 ml nata + 50 g crema almendra + 55 g azúcar + vainilla",
-          "24 h a -18 °C + 2–3 min (Gelato)",
-          "2 a 3 bolas por pinta"
+          "Almendras laminadas garapiñadas",
+          "35 g por pinta (16 oz)",
+          "Picar en trozos de 5 mm y enfriar",
+          "Ciclo Mix-In en Ninja o último minuto en ICE-21"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Gelato)",
-          "4 a 5 bolas por vaso XL"
+          "Galleta amaretti troceada",
+          "30 g en trozos grandes",
+          "Pincelar con manteca de cacao o servir encima",
+          "Al servir o en Mix-In suave"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "550 ml leche + 300 ml nata + 120 g crema almendra + 135 g azúcar",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Ganache fluido chocolate 70%",
+          "50 ml (crema + chocolate 1:1)",
+          "Enfriar en nevera hasta textura de miel densa",
+          "Veteado por capas en el recipiente final"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Guía de inclusión de toppings y swirls para 1 vaso de 16 oz (NC301) o tanda Cuisinart"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Gelato. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Uso de Mix-In en Ninja CREAMi y capas en Cuisinart o Swirl NC701"
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "En la **Ninja CREAMi NC301** o **Deluxe NC501**, realiza primero el ciclo **Gelato**, excava un cilindro central de **3 cm de ancho** hasta el fondo del vaso, introduce el praliné de almendra y pulsa **Mix-In** para repartir trozos visibles en toda la altura.",
+        "Si utilizas la **Ninja Swirl by CREAMi NC701**, dispensa el gelato suave en cono mediante la palanca lateral y decora al instante con almendras picadas y chispas de chocolate desde sus **3 compartimentos integrados**.",
+        "En la **Cuisinart ICE-21** o **ICE-100**, vierte la reducción de cereza o ganache frío en capas alternas dentro de un recipiente plano, trazando una espiral suave con un palillo de madera sin batir de más."
       ]
     },
     {
+      "type": "h2",
+      "text": "Por qué evitar almendras crudas o salsas calientes al montar"
+    },
+    {
+      "type": "p",
+      "text": "Las almendras crudas pierden su textura en contacto con la humedad láctea y adquieren un tacto gomoso en menos de doce horas; tostarlas con una fina capa de azúcar caramelizado sella la superficie. Si además disfrutas de los hilos finos de chocolate quebradizo dentro del gelato, aplica la técnica descrita en [Stracciatella italiana con toppings y salsas mix-in](/recetas-de-helados-cremosos-y-gelatos/receta-stracciatella-italiana-con-toppings-y-salsas-mix-in/) vertiendo chocolate fundido en hilo fino durante el último minuto de batido en tu Cuisinart."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Las galletas amaretti tradicionales absorben agua del gelato muy rápido. Si no vas a consumir todo el vaso el mismo día, espolvoréalas justo sobre la bola al servir en lugar de mezclarlas en toda la tanda.",
+      "title": "Protege el crujiente de los amaretti"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Quieres elegir la máquina que mejor integre toppings crujientes y salsas en tus recetas? Consulta al Asesor IA del sitio o verifica la disponibilidad actual de Ninja CREAMi y Cuisinart en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Gelato de Almendra Tostada: Versión Con Toppings, Swirl y Mix-Ins Crujientes sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Es mejor mezclar el praliné y el ganache juntos o en fases distintas?",
+      "a": "Conviene añadirlos al final: el praliné en el ciclo Mix-In de Ninja CREAMi o en el último minuto de Cuisinart, mientras que el ganache frío se distribuye mejor por capas manuales al envasar."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Qué porcentaje de chocolate funciona mejor para el swirl sin quedar duro?",
+      "a": "El chocolate con 70% de cacao y crema en proporción 1:1 mantiene una textura maleable a baja temperatura, mientras que una cobertura pura se vuelve demasiado dura y astillosa en el congelador."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Soporta el programa Mix-In de la NC301 trozos de caramelo de almendra?",
+      "a": "Sí, siempre que los trozos midan unos 4 a 5 mm y no superen los 35 g por pinta de 16 oz, permitiendo que la cuchilla de 800 W los reparta sin atascarse ni triturarlos por completo."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-platano-caramelizado-nuez-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-platano-caramelizado-nuez-en-heladera-con-compresor-y-tazon-1-5-qt/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-platano-caramelizado-nuez-con-toppings-y-salsas-mix-in/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-coco-tostado-cremoso-con-toppings-y-salsas-mix-in/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-stracciatella-italiana-version-estilo-gelato-italiano-cremoso/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-stracciatella-italiana-con-toppings-y-salsas-mix-in/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-almendra-tostada-amaretto-con-toppings-y-salsas-mix-in.webp"
 }

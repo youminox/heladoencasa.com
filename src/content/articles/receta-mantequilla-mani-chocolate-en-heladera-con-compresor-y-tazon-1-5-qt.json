@@ -4,131 +4,127 @@
   "path": "/recetas-de-helados-cremosos-y-gelatos/receta-mantequilla-mani-chocolate-en-heladera-con-compresor-y-tazon-1-5-qt/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "receta helado de mantequilla de maní y chocolate adaptación para tazón 1.5 qt y compresor ice-100",
   "title": "Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100",
-  "seoTitle": "Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100 | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100: medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100: receta casera paso a paso de helado de mantequilla de maní y chocolate (adaptación para tazón 1.5 qt y compresor ice-100) con pesos exactos.",
-  "quickAnswer": "Para aplicar con éxito Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100, adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta casera paso a paso de helado de mantequilla de maní y chocolate (adaptación para tazón 1.5 qt y compresor ice-100) con pesos exactos para lograr textura suave sin cristales.",
+  "seoTitle": "Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100 | heladoencasa.com",
+  "metaDescription": "Helado de mantequilla de maní y chocolate para tazón 1.5 Qt y compresor Cuisinart ICE-100. Temperaturas exactas, tiempos de mantecado y control de viscosidad.",
+  "excerpt": "Adapta el helado de mantequilla de maní y chocolate a tazón Cuisinart 1.5 Qt y compresor ICE-100 sin que la base se endurezca antes de airear ni bloquee las aspas.",
+  "quickAnswer": "Para adaptar el helado de mantequilla de maní y chocolate a Cuisinart 1.5 Qt o ICE-100, limita la mantequilla de maní a 135 g por litro de base, refrigera la mezcla emulsionada a 4 °C durante 6 horas, enciende la paleta antes de verter y manteca entre 18 y 35 minutos hasta lograr pliegues firmes.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Overhead flat-lay knolling view showcasing the ice cream maker, compatible pints and fresh ingredients (35mm lens): rich artisan scoop of Helado de Mantequilla de Maní y Chocolate served in a chilled bowl with garnish, on a minimalist Scandinavian kitchen counter next to fresh berries, mango slices and mint, crisp natural morning kitchen window daylight with soft shadows. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100' (receta helado de mantequilla de maní y chocolate adaptación para tazón 1.5 qt y compresor ice-100) for heladoencasa.com, featuring equipment in arctic white with warm stone-gray details, on a light terrazzo surface in a contemporary living space, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta casera paso a paso de helado de mantequilla de maní y chocolate (adaptación para tazón 1.5 qt y compresor ice-100) con pesos exactos** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Cuando preparas helado de mantequilla de maní y chocolate en una heladera continua —ya sea un tazón pre-congelado **Cuisinart de 1.5 Qt (1.4 L)** o una máquina con compresor integrado como la **Cuisinart ICE-100**— la viscosidad cambia mucho más rápido que en un helado de vainilla. La mantequilla de maní empieza a solidificarse alrededor de los **8 °C**, provocando que la mezcla espese antes de incorporar suficiente aire si el cacao no está bien hidratado. Descubre más técnicas de mantecado continuo en nuestro [hub de recetas de helados cremosos y gelatos](/recetas-de-helados-cremosos-y-gelatos/)."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100 (Ninja CREAMi vs Cuisinart)"
+      "text": "Comportamiento térmico en tazón 1.5 Qt vs compresor ICE-100"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
+      "text": "En el tazón de **1.5 Qt**, la transferencia de frío proviene únicamente de las paredes congeladas a **-18 °C**: si viertes una mezcla espesa de maní sin haberla refrigerado a **4 °C**, el gel interno perderá frío antes de llegar al centro de la masa. En cambio, el compresor de la **ICE-100** mantiene la temperatura constante durante todo el ciclo, permitiendo trabajar con bases más ricas en sólidos de cacao. Para comparar tiempos con otra receta densa de chocolate, revisa nuestra [adaptación de Cookies & Cream para tazón 1.5 Qt y compresor ICE-100](/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-en-heladera-con-compresor-y-tazon-1-5-qt/)."
     },
     {
       "type": "table",
-      "caption": "Proporciones exactas para Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100",
       "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
+        "Variable del proceso",
+        "Tazón 1.5 Qt (Cuisinart ICE-21)",
+        "Compresor (Cuisinart ICE-100)"
       ],
       "rows": [
         [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "55 g mantequilla maní + 220 ml leche + 130 ml nata + 55 g azúcar + chispas",
-          "24 h a -18 °C + 2–3 min (Ice Cream)",
-          "2 a 3 bolas por pinta"
+          "Carga máxima recomendada",
+          "900 ml a 950 ml (margen de aireado)",
+          "950 ml a 1050 ml"
         ],
         [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Ice Cream)",
-          "4 a 5 bolas por vaso XL"
+          "Temperatura inicial de la mezcla",
+          "2 °C a 4 °C (mínimo 6 h de nevera)",
+          "4 °C a 6 °C (mínimo 4 h de nevera)"
         ],
         [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "140 g crema maní + 500 ml leche + 320 ml nata + 140 g azúcar + trozos",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
+          "Tiempo de mantecado efectivo",
+          "18 a 22 minutos",
+          "28 a 35 minutos"
+        ],
+        [
+          "Riesgo de bloqueo de paleta",
+          "Alto si superas 150 g de mantequilla de maní",
+          "Bajo; el motor detecta carga y protege el eje"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
+      ],
+      "caption": "Parámetros de operación para lote de 950 ml de base cruda en Cuisinart"
     },
     {
       "type": "h2",
-      "text": "Preparación paso a paso: Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100"
+      "text": "Paso a paso para evitar que la crema se espese antes de tiempo"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
+          "name": "Hidrata el cacao en caliente y emulsiona el maní",
+          "text": "Disuelve **35 g** de cacao sin azúcar y **130 g** de azúcar en **480 ml** de leche entera a **65 °C**; procesa con **135 g** de mantequilla de maní cremosa hasta que no quede ningún grumo aceitoso."
         },
         {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
+          "name": "Enfría rápidamente con la crema y madura en nevera",
+          "text": "Agrega **250 ml** de crema fría (**35 % M.G.**) y **1 cucharadita** de vainilla; refrigera cubierto a **4 °C** durante **6 horas** para estabilizar los lípidos del maní."
         },
         {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Ice Cream. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
+          "name": "Enciende la paleta antes de verter la base",
+          "text": "Pon en marcha la **Cuisinart ICE-21** o **ICE-100** en vacío y vierte la crema líquida por la abertura superior: así evitas que el fondo se congele al instante y frene las aspas."
+        },
+        {
+          "name": "Detén en punto soft-serve denso y madura en envase",
+          "text": "Cuando el helado se despegue de la pared del tazón formando pliegues firmes (**-6 °C**), transfiere a un recipiente hermético y congela **3 horas** antes de bolear."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca viertas chocolate fundido caliente en hilo dentro de una mezcla de mantequilla de maní que ya está fría: se endurecerá en láminas gruesas que pueden trabar la paleta contra la pared del tazón. Si buscas stracciatella, hazlo en el último minuto de giro con chocolate templado.",
+      "title": "Precaución con el chocolate fundido"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
-      ]
+      "type": "h2",
+      "text": "Elección del equipo ideal para tandas repetidas de chocolate y maní"
+    },
+    {
+      "type": "p",
+      "text": "Si sueles preparar varios sabores en una misma tarde o buscas textura más compacta con la paleta de gelato incluida, la **Cuisinart ICE-100** ahorra esperar **24 horas** entre tandas de tazón, una ventaja que también destaca en nuestra [adaptación de café espresso y mascarpone para tazón 1.5 Qt y compresor](/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-en-heladera-con-compresor-y-tazon-1-5-qt/). Consulta las tarjetas de Amazon integradas en esta página para revisar disponibilidad actual tanto de los modelos de **1.5 Qt** como del compresor **ICE-100**."
     },
     {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Quieres saber si te conviene más la heladera Cuisinart de tazón 1.5 Qt o el compresor ICE-100 para recetas densas de chocolate? Pregunta al Asesor IA o revisa disponibilidad actual en las tarjetas de Amazon."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Helado de Mantequilla de Maní y Chocolate: Adaptación para Tazón 1.5 Qt y Compresor ICE-100 sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Por qué no debo poner demasiada mantequilla de maní en la Cuisinart de 1.5 Qt?",
+      "a": "Porque el alto contenido graso del maní y los sólidos del cacao espesan rápidamente en frío. Al superar los 150 g por litro de base, el motor del tazón 1.5 Qt puede patinar antes de completar el batido."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Qué paleta de la Cuisinart ICE-100 funciona mejor con esta receta?",
+      "a": "En la ICE-100 puedes usar ambas: la paleta de helado tradicional incorpora más aire para un resultado ligero, mientras que la de gelato entrega un bocado mucho más denso y concentrado en cacao y maní."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Qué hago si mi mezcla no espesa tras 25 minutos en el tazón de 1.5 Qt?",
+      "a": "Si el tazón se descongeló antes de completar el espesado, transfiere la mezcla a un recipiente hermético y congélala 3 horas removiendo cada 45 minutos con tenedor para romper cristales grandes."
     }
   ],
   "related": [
-    "/recetas-de-helados-cremosos-y-gelatos/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-version-estilo-gelato-italiano-cremoso/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-proporciones-para-vaso-16-oz-vs-24-oz-deluxe/",
-    "/recetas-de-helados-cremosos-y-gelatos/receta-avellana-gianduja-choco-en-heladera-con-compresor-y-tazon-1-5-qt/"
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-paso-a-paso-ninja-creami-y-cuisinart/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cookies-and-cream-galletas-en-heladera-con-compresor-y-tazon-1-5-qt/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-paso-a-paso-ninja-creami-y-cuisinart/",
+    "/recetas-de-helados-cremosos-y-gelatos/receta-cafe-espresso-tiramisu-en-heladera-con-compresor-y-tazon-1-5-qt/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/receta-mantequilla-mani-chocolate-en-heladera-con-compresor-y-tazon-1-5-qt.webp"
 }

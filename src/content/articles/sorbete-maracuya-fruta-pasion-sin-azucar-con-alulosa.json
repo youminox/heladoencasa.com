@@ -4,131 +4,124 @@
   "path": "/recetas-de-sorbetes-y-frutas-naturales/sorbete-maracuya-fruta-pasion-sin-azucar-con-alulosa/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "sorbete tropical de maracuyá versión sin azúcar añadida (suave con alulosa)",
   "title": "Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa)",
-  "seoTitle": "Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa) | HeladoEnCasa.com",
-  "metaDescription": "Guía práctica y paso a paso sobre Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa): medidas exactas para Ninja CREAMi y Cuisinart sin cristales de hielo.",
-  "excerpt": "Guía detallada sobre Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa): receta de sorbete tropical de maracuyá (versión sin azúcar añadida (suave con alulosa)) adaptada a vasos Ninja y tazón Cuisinart.",
-  "quickAnswer": "Para aplicar con éxito Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa), adapta las proporciones y tolerancias a tu máquina exacta (vasos 16/24 oz en Ninja CREAMi o tazón 1.5–2.0 Qt en Cuisinart), verifica que el congelador alcance -18 °C y sigue esta receta de sorbete tropical de maracuyá (versión sin azúcar añadida (suave con alulosa)) adaptada a vasos Ninja y tazón Cuisinart para lograr textura suave sin cristales.",
+  "seoTitle": "Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa) | heladoencasa.com",
+  "metaDescription": "Sorbete de maracuyá sin azúcar añadida con alulosa: receta técnica para Ninja CREAMi NC301/NC501 y Cuisinart sin cristales ni textura dura.",
+  "excerpt": "Prepara un sorbete tropical de maracuyá sin azúcar añadida usando alulosa pura y goma guar: medidas exactas para Ninja CREAMi y Cuisinart sin cristales duros.",
+  "quickAnswer": "Para hacer sorbete de maracuyá sin azúcar añadida y textura suave, mezcla 150 ml de pulpa colada, 220 ml de agua, 115 g de alulosa pura y 1 g de goma guar por cada pinta de 16 oz. La alulosa mantiene la base cuchareable a -18 °C sin formar arena.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial home kitchen and ice cream photography, Side-profile countertop photograph highlighting height clearance under kitchen cabinets: bright fruit sorbet bowl of Sorbete Tropical de Maracuyá garnished with fresh sliced fruit in sunlit kitchen, on a minimalist Scandinavian kitchen counter next to fresh berries, mango slices and mint, clean bright culinary studio daylight highlighting authentic ice cream textures. Photorealistic brushed stainless steel, creamy frozen textures and genuine home surfaces, no text, no letters, no logos, no watermarks.",
+    "prompt": "Wide environmental domestic interior shot on 24mm lens: realistic scene illustrating 'Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa)' (sorbete tropical de maracuyá versión sin azúcar añadida (suave con alulosa)) for heladoencasa.com, featuring equipment in matte charcoal black with brushed aluminum accents, on a warm walnut table beside a sunlit window, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa)** marca la diferencia entre un helado casero común y un resultado sedoso de heladería sin desperdiciar dinero ni espacio en el congelador. En **HeladoEnCasa.com** desarrollamos esta **receta de sorbete tropical de maracuyá (versión sin azúcar añadida (suave con alulosa)) adaptada a vasos Ninja y tazón Cuisinart** aplicable a los sistemas **Ninja CREAMi**, **Cuisinart** (tazón y compresor) y alternativas líderes en **Amazon Estados Unidos**."
+      "text": "Lograr un **sorbete tropical de maracuyá versión sin azúcar añadida (suave con alulosa)** representa un reto doble frente a otras frutas dulces: el maracuyá tiene muy pocos azúcares propios y una acidez marcada que exige mayor compensación para no resultar agresivo ni pétreo. Aprovechando la capacidad de la **alulosa** para bajar el punto de congelación del agua, es posible obtener un sorbete suave, cuchareable y sin regusto metálico en máquinas **Ninja CREAMi** y **Cuisinart**."
     },
     {
       "type": "h2",
-      "text": "Ingredientes exactos para Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa) (Ninja CREAMi vs Cuisinart)"
+      "text": "Equilibrio de acidez y dulzor con alulosa pura sin eritritol"
     },
     {
       "type": "p",
-      "text": "Hemos calibrado las proporciones exactas de líquidos, sólidos, fruta y estabilizantes tanto para **1 vaso de 16 oz (Ninja CREAMi NC301/NC300)** como para **1 tazón de 1.5 Qt (Cuisinart ICE-21 / ICE-100)**."
-    },
-    {
-      "type": "table",
-      "caption": "Proporciones exactas para Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa)",
-      "headers": [
-        "Sistema / Capacidad",
-        "Ingredientes y Pesos Exactos",
-        "Programa / Tiempo",
-        "Porciones Reales"
-      ],
-      "rows": [
-        [
-          "**Ninja CREAMi 16 oz (NC301 / NC300)**",
-          "160 ml pulpa maracuyá + 180 ml agua + 80 g azúcar + pizca sal",
-          "24 h a -18 °C + 2–3 min (Sorbet)",
-          "2 a 3 bolas por pinta"
-        ],
-        [
-          "**Ninja Deluxe 24 oz XL (NC501)**",
-          "Multiplicar ingredientes 16 oz × 1.5 respetando línea MAX FILL",
-          "24 h a -18 °C + 3 min (Sorbet)",
-          "4 a 5 bolas por vaso XL"
-        ],
-        [
-          "**Cuisinart 1.5 Qt / Compresor ICE-100**",
-          "380 ml pulpa maracuyá + 420 ml agua + 200 g azúcar + 1/4 cdta goma guar",
-          "20 min (ICE-21) o 45 min (ICE-100)",
-          "6 a 8 bolas familiares"
-        ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Secreto de heladería para textura cero cristales",
-      "text": "En Ninja CREAMi, deja el vaso destapado 10 minutos sobre la mesa antes de procesar o aplana la joroba central congelada con cuchara, y aplica un Re-Spin con 1 cucharada de líquido si queda polvoso. En Cuisinart, enfría la mezcla líquida 4 horas en nevera a 4 °C antes de verterla al tazón girando."
-    },
-    {
-      "type": "h2",
-      "text": "Preparación paso a paso: Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Mezcla e hidrata la base sin aire excesivo",
-          "text": "Disuelve bien azúcares, alulosa o goma guar en la fase líquida fría o tibia (usando batidor de mano 15–20 segundos) para evitar grumos."
-        },
-        {
-          "name": "Congela plano 24 h (Ninja) o pre-enfría 4 h (Cuisinart)",
-          "text": "Si usas vaso Ninja, congela sin tapa o nivelado a -18 °C durante 24 horas. Si usas Cuisinart ICE-21, asegúrate de que el tazón haya estado 24 h en el fondo del freezer."
-        },
-        {
-          "name": "Procesa, incorpora mix-ins y conserva",
-          "text": "Ejecuta el ciclo Sorbet. Añade trozos de fruta, galleta o chocolate en el último minuto (Mix-In) y guarda cualquier sobrante en contenedor térmico hermético."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores comunes que conviene evitar en casa"
+      "text": "Al carecer de sacarosa, un sorbete de maracuyá sin azúcar suele volverse un bloque impenetrable a **-18 °C** si se endulza con estevia o eritritol. La **alulosa granulada** resuelve este problema porque actúa físicamente igual que el azúcar sobre las moléculas de agua, pero con un **70 %** de dulzor y casi cero impacto glucémico. Para una pinta de **16 oz (473 ml)** de **Ninja CREAMi NC301** o **NC300**, bate **150 ml de pulpa de maracuyá colada**, **220 ml de agua fría**, **115 g de alulosa pura**, **1 g de goma guar** y, si deseas un dulzor tropical más redondo sin elevar carbohidratos, **3 gotas de fruto del monje líquido**."
     },
     {
       "type": "ul",
       "items": [
-        "**Comprar vasos sin revisar las muescas ni la serie:** los vasos de `16 oz` de NC301 no encajan en NC501 Deluxe (`24 oz`), Breeze ni Swirl.",
-        "**Congelar el vaso inclinado o en la puerta del freezer:** genera una joroba desigual que fuerza el eje metálico o impide que el tazón Cuisinart congele al 100%.",
-        "**Usar eritritol puro en recetas sin azúcar:** endurece la base como una piedra; sustitúyelo por **alulosa pura** y `1/4 cdta` de **goma guar**."
+        "**Cero cocción:** la alulosa se disuelve en frío en unos **25 segundos** con batidora de inmersión junto a la pulpa y el agua.",
+        "**Estabilizante clave:** mezcla el gramo de **goma guar** con la alulosa seca antes de verter al líquido para prevenir grumos y separación de fases.",
+        "**Programa en CREAMi:** congela **24 horas** en superficie plana y procesa en **Sorbet**; si queda ligeramente grumoso, aplica un **Re-spin** corto sin líquido extra.",
+        "**Versión Cuisinart:** multiplica por **2,5** la fórmula para llenar un tazón de **1.4 L (ICE-21)** y manteca **22 minutos** tras enfriar la base a **4 °C**."
       ]
     },
     {
+      "type": "h2",
+      "text": "Comportamiento en Ninja Deluxe NC501 y tazones Cuisinart"
+    },
+    {
+      "type": "p",
+      "text": "En la **Ninja CREAMi Deluxe NC501** con pinta de **24 oz (709 ml)**, escala la mezcla a **225 ml de pulpa colada**, **330 ml de agua** y **170 g de alulosa**, lo que te permitirá procesar solo la mitad superior con **Dual-Processing** cuando quieras una ración individual. En la **Cuisinart ICE-70** o **ICE-100**, la alulosa ofrece un beneficio adicional: las sobras guardadas en el freezer no se convierten en piedra, sino que conservan una consistencia firme pero fácil de servir con cuchara. Si buscas variar con otras frutas bajas en azúcar, revisa nuestra guía de [sorbete combinado mango y maracuyá sin cristales](/recetas-de-sorbetes-y-frutas-naturales/sorbete-mango-maracuya-mix-truco-textura-sedosa-sin-cristales/) o consulta el [hub de recetas de sorbetes y frutas naturales](/recetas-de-sorbetes-y-frutas-naturales/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Ingrediente",
+        "Pinta 16 oz (NC301/NC299AMZ)",
+        "Pinta 24 oz (Deluxe NC501)",
+        "Tazón 1.4 L (ICE-21/ICE-100)"
+      ],
+      "rows": [
+        [
+          "Pulpa maracuyá colada",
+          "150 ml",
+          "225 ml",
+          "375 ml"
+        ],
+        [
+          "Agua fría",
+          "220 ml",
+          "330 ml",
+          "550 ml"
+        ],
+        [
+          "Alulosa pura granulada",
+          "115 g",
+          "170 g",
+          "285 g"
+        ],
+        [
+          "Goma guar",
+          "1,0 g",
+          "1,5 g",
+          "2,5 g"
+        ]
+      ],
+      "caption": "Dosis exactas de alulosa y maracuyá según el formato de máquina"
+    },
+    {
+      "type": "h2",
+      "text": "Ajustes de sabor para suavizar la acidez sin añadir carbohidratos"
+    },
+    {
+      "type": "p",
+      "text": "Si el maracuyá fresco está especialmente verde o ácido, añadir **0,5 g de sal marina fina** por pinta suaviza la punzada ácida sin volver salado el sorbete. Otra alternativa es sustituir **40 ml de agua** por **leche de coco sin azúcar** para lograr un acabado ligeramente más cremoso manteniendo el perfil bajo en carbohidratos. Para explorar más combinaciones frutales rápidas en vasos de **16 oz**, revisa nuestro artículo de [sorbete de melón cantalupo y jengibre en Ninja CREAMi](/recetas-de-sorbetes-y-frutas-naturales/sorbete-melon-cantalupo-jengibre-solo-fruta-en-ninja-creami/)."
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Comprueba siempre el panel de ingredientes de tu edulcorante: muchas marcas etiquetadas como \"alulosa\" añaden eritritol como relleno barato, lo que provocará cristales arenosos en el congelador tras 24 horas.",
+      "title": "Verifica que sea alulosa 100 % pura"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA adapte esta receta o confirme qué vasos o máquina comprar en Amazon EE. UU.? Consulta gratis ahora."
+      "text": "¿Quieres comparar qué máquina Ninja o Cuisinart maneja mejor las recetas sin azúcar? Consulta al Asesor IA de heladoencasa.com o revisa las tarjetas de Amazon integradas en esta página para ver disponibilidad actual."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Sorbete Tropical de Maracuyá: Versión Sin Azúcar Añadida (Suave con Alulosa) sirve tanto para Ninja CREAMi como para Cuisinart?",
-      "a": "Sí. Siempre detallamos las diferencias de cantidad, tiempo y compatibilidad para pintas Ninja (16 oz y 24 oz XL) y tazones Cuisinart (1.5 Qt, 2.0 Qt y compresor ICE-100)."
+      "q": "¿Puedo usar alulosa líquida en lugar de granulada para este sorbete?",
+      "a": "Sí, puedes usar alulosa líquida comercial, pero ten en cuenta que contiene agua añadida. Reduce el agua de la receta en unos 30 ml por cada 100 g de alulosa líquida para no diluir el sabor del maracuyá."
     },
     {
-      "q": "¿Cuántas porciones rinde un lote estándar?",
-      "a": "Una pinta Ninja de 16 oz entrega 2 a 3 bolas, la Deluxe 24 oz rinde 4 a 5 porciones y un tazón Cuisinart de 1.5 Qt produce entre 6 y 8 bolas generosas."
+      "q": "¿Es necesario añadir fruto del monje además de la alulosa?",
+      "a": "No es obligatorio, pero como la alulosa endulza un 30 % menos que el azúcar y el maracuyá es muy ácido, unas gotas de fruto del monje equilibran el dulzor sin sumar gramos de edulcorante."
     },
     {
-      "q": "¿Dónde encuentro los vasos, tapas o ingredientes recomendados en Amazon EE. UU.?",
-      "a": "En las tarjetas integradas en esta misma página puedes consultar disponibilidad y precio directo en Amazon.com (y Amazon.es si navegas desde España)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Ice Cream Machines & Replacement Pints",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Ice-Cream-Machines/zgbs/kitchen/289923"
+      "q": "¿Queda duro el sorbete si lo guardo en el congelador para el día siguiente?",
+      "a": "Se conserva blando y cuchareable incluso después de 48 horas a -18 °C, gracias a que la alulosa deprime el punto de congelación igual que el azúcar tradicional."
     }
   ],
   "related": [
-    "/recetas-de-sorbetes-y-frutas-naturales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-durazno-melocoton-maduro-truco-textura-sedosa-sin-cristales/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-durazno-melocoton-maduro-combinacion-gourmet-con-hierbas-o-citricos/",
-    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-durazno-melocoton-maduro-preparacion-conservacion-y-raciones/"
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-mango-maracuya-mix-truco-textura-sedosa-sin-cristales/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-solo-fruta-en-ninja-creami/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-arandanos-azules-limon-truco-textura-sedosa-sin-cristales/",
+    "/recetas-de-sorbetes-y-frutas-naturales/sorbete-melon-cantalupo-jengibre-solo-fruta-en-ninja-creami/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/sorbete-maracuya-fruta-pasion-sin-azucar-con-alulosa.webp"
 }
